@@ -23,11 +23,11 @@
       },
       "id": 558506,
       "utcDate": "2026-12-07T17:30:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "matchday": 14,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-07T01:32:00Z",
+      "lastUpdated": "2026-12-07T18:22:34Z",
       "homeTeam": {
         "id": 454,
         "name": "Venezia FC",
@@ -43,11 +43,11 @@
         "crest": "https://crests.football-data.org/471.png"
       },
       "score": {
-        "winner": null,
+        "winner": "AWAY_TEAM",
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 1
         },
         "halfTime": {
           "home": null,
@@ -1033,7 +1033,14 @@
       "odds": {
         "msg": "Activate Odds-Package in User-Panel to retrieve odds."
       },
-      "referees": [],
+      "referees": [
+        {
+          "id": 214213,
+          "name": "Francisco Hernández Maeso",
+          "type": "REFEREE",
+          "nationality": "Spain"
+        }
+      ],
       "app_standings": {
         "filters": {
           "season": "2026"
@@ -1516,7 +1523,14 @@
       "odds": {
         "msg": "Activate Odds-Package in User-Panel to retrieve odds."
       },
-      "referees": [],
+      "referees": [
+        {
+          "id": 37655,
+          "name": "Anzhony Rodrigues",
+          "type": "REFEREE",
+          "nationality": "Portugal"
+        }
+      ],
       "app_standings": {
         "filters": {
           "season": "2026"
@@ -1903,5 +1917,5 @@
       ]
     }
   ],
-  "updated_at": "2026-12-07T17:51:30.220Z"
+  "updated_at": "2026-12-07T18:24:15.311Z"
 }
