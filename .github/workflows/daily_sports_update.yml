@@ -22,7 +22,7 @@ jobs:
 
       - name: Run Update Script
         env:
-          API_FOOTBALL_KEY: ${{ secrets.API_FOOTBALL_KEY }}
+          FOOTBALL_DATA_KEY: ${{ secrets.FOOTBALL_DATA_KEY }}
         run: node update_sports.js
 
       - name: Commit and Push changes
