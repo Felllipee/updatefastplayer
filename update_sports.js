@@ -191,9 +191,25 @@ async function updateSportsData() {
         // Ordena por horário
         filteredMatches.sort((a, b) => new Date(a.utcDate) - new Date(b.utcDate));
 
+        // Se os jogos nao mudaram, preserva o updated_at anterior.
+        // Assim execucoes frequentes nao geram commit quando nada mudou.
+        let updatedAt = new Date().toISOString();
+        try {
+            if (fs.existsSync(SPORTS_JSON_PATH)) {
+                const existing = JSON.parse(fs.readFileSync(SPORTS_JSON_PATH, 'utf8'));
+                if (existing && existing.updated_at &&
+                    JSON.stringify(existing.JOGOS_ESPORTES) === JSON.stringify(filteredMatches)) {
+                    updatedAt = existing.updated_at;
+                    console.log('Sem mudancas nos jogos; mantendo updated_at anterior.');
+                }
+            }
+        } catch (e) {
+            console.warn('Nao foi possivel comparar com o sports.json atual:', e.message);
+        }
+
         const updateData = {
             JOGOS_ESPORTES: filteredMatches,
-            updated_at: new Date().toISOString()
+            updated_at: updatedAt
         };
 
         fs.writeFileSync(SPORTS_JSON_PATH, JSON.stringify(updateData, null, 2), 'utf8');
