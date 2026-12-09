@@ -721,7 +721,7 @@
                   "id": 10233,
                   "name": "Sabah FK",
                   "shortName": "Sabah FK",
-                  "tla": null,
+                  "tla": "SAB",
                   "crest": "https://crests.football-data.org/10233.png"
                 },
                 "playedGames": 6,
@@ -1508,7 +1508,7 @@
                   "id": 10233,
                   "name": "Sabah FK",
                   "shortName": "Sabah FK",
-                  "tla": null,
+                  "tla": "SAB",
                   "crest": "https://crests.football-data.org/10233.png"
                 },
                 "playedGames": 6,
@@ -4456,7 +4456,7 @@
                   "id": 10233,
                   "name": "Sabah FK",
                   "shortName": "Sabah FK",
-                  "tla": null,
+                  "tla": "SAB",
                   "crest": "https://crests.football-data.org/10233.png"
                 },
                 "playedGames": 6,
@@ -5243,7 +5243,7 @@
                   "id": 10233,
                   "name": "Sabah FK",
                   "shortName": "Sabah FK",
-                  "tla": null,
+                  "tla": "SAB",
                   "crest": "https://crests.football-data.org/10233.png"
                 },
                 "playedGames": 6,
@@ -6030,7 +6030,7 @@
                   "id": 10233,
                   "name": "Sabah FK",
                   "shortName": "Sabah FK",
-                  "tla": null,
+                  "tla": "SAB",
                   "crest": "https://crests.football-data.org/10233.png"
                 },
                 "playedGames": 6,
@@ -6817,7 +6817,7 @@
                   "id": 10233,
                   "name": "Sabah FK",
                   "shortName": "Sabah FK",
-                  "tla": null,
+                  "tla": "SAB",
                   "crest": "https://crests.football-data.org/10233.png"
                 },
                 "playedGames": 6,
@@ -7604,7 +7604,7 @@
                   "id": 10233,
                   "name": "Sabah FK",
                   "shortName": "Sabah FK",
-                  "tla": null,
+                  "tla": "SAB",
                   "crest": "https://crests.football-data.org/10233.png"
                 },
                 "playedGames": 6,
@@ -8391,7 +8391,7 @@
                   "id": 10233,
                   "name": "Sabah FK",
                   "shortName": "Sabah FK",
-                  "tla": null,
+                  "tla": "SAB",
                   "crest": "https://crests.football-data.org/10233.png"
                 },
                 "playedGames": 6,
@@ -9178,7 +9178,7 @@
                   "id": 10233,
                   "name": "Sabah FK",
                   "shortName": "Sabah FK",
-                  "tla": null,
+                  "tla": "SAB",
                   "crest": "https://crests.football-data.org/10233.png"
                 },
                 "playedGames": 6,
@@ -9802,5 +9802,5 @@
       ]
     }
   ],
-  "updated_at": "2026-12-09T10:31:25.758Z"
+  "updated_at": "2026-12-09T10:38:15.862Z"
 }
