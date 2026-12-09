@@ -2,9 +2,18 @@ name: Daily Sports Schedule Update
 
 on:
   schedule:
-    # A cada 3 horas em UTC (8 vezes por dia)
-    - cron: '0 */3 * * *'
+    # A cada 3 horas em UTC (8 vezes por dia), fora do minuto 0 para reduzir atrasos/descartes do GitHub
+    - cron: '17 */3 * * *'
   workflow_dispatch: # Permite rodar manualmente pelo painel do GitHub
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/daily_sports_update.yml'
+      - 'update_sports.js'
+
+concurrency:
+  group: daily-sports-update
+  cancel-in-progress: false
 
 jobs:
   update-sports-json:
