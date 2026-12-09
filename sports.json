@@ -52,6 +52,22 @@
         "halfTime": {
           "home": null,
           "away": null
+        },
+        "halftime": {
+          "home": null,
+          "away": null
+        },
+        "fulltime": {
+          "home": null,
+          "away": null
+        },
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
         }
       },
       "odds": {
@@ -785,7 +801,57 @@
         "TNT Sports",
         "Max",
         "SBT"
-      ]
+      ],
+      "fixture": {
+        "id": 575422,
+        "referee": null,
+        "timezone": "UTC",
+        "date": "2026-12-09T17:45:00Z",
+        "timestamp": 1796838300,
+        "periods": {
+          "first": null,
+          "second": null
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "city": null
+        },
+        "status": {
+          "long": "Not Started",
+          "short": "NS",
+          "elapsed": null,
+          "extra": null
+        }
+      },
+      "league": {
+        "id": 2001,
+        "name": "UEFA Champions League",
+        "country": "Europe",
+        "logo": "https://crests.football-data.org/CL.png",
+        "flag": "https://crests.football-data.org/EUR.svg",
+        "season": 2026,
+        "round": "Regular Season - 6",
+        "standings": true
+      },
+      "teams": {
+        "home": {
+          "id": 90,
+          "name": "Real Betis Balompié",
+          "logo": "https://crests.football-data.org/90.png",
+          "winner": null
+        },
+        "away": {
+          "id": 7397,
+          "name": "Como 1907",
+          "logo": "https://crests.football-data.org/7397.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      }
     },
     {
       "area": {
@@ -839,6 +905,22 @@
         "halfTime": {
           "home": null,
           "away": null
+        },
+        "halftime": {
+          "home": null,
+          "away": null
+        },
+        "fulltime": {
+          "home": null,
+          "away": null
+        },
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
         }
       },
       "odds": {
@@ -1572,7 +1654,57 @@
         "TNT Sports",
         "Max",
         "SBT"
-      ]
+      ],
+      "fixture": {
+        "id": 575423,
+        "referee": null,
+        "timezone": "UTC",
+        "date": "2026-12-09T17:45:00Z",
+        "timestamp": 1796838300,
+        "periods": {
+          "first": null,
+          "second": null
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "city": null
+        },
+        "status": {
+          "long": "Not Started",
+          "short": "NS",
+          "elapsed": null,
+          "extra": null
+        }
+      },
+      "league": {
+        "id": 2001,
+        "name": "UEFA Champions League",
+        "country": "Europe",
+        "logo": "https://crests.football-data.org/CL.png",
+        "flag": "https://crests.football-data.org/EUR.svg",
+        "season": 2026,
+        "round": "Regular Season - 6",
+        "standings": true
+      },
+      "teams": {
+        "home": {
+          "id": 7509,
+          "name": "ŠK Slovan Bratislava",
+          "logo": "https://crests.football-data.org/7509.png",
+          "winner": null
+        },
+        "away": {
+          "id": 1887,
+          "name": "FK Shakhtar Donetsk",
+          "logo": "https://crests.football-data.org/1887.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      }
     },
     {
       "area": {
@@ -1624,6 +1756,22 @@
           "away": 0
         },
         "halfTime": {
+          "home": null,
+          "away": null
+        },
+        "halftime": {
+          "home": null,
+          "away": null
+        },
+        "fulltime": {
+          "home": 0,
+          "away": 0
+        },
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
           "home": null,
           "away": null
         }
@@ -2062,7 +2210,57 @@
         "ESPN",
         "Disney+",
         "CazéTV"
-      ]
+      ],
+      "fixture": {
+        "id": 564698,
+        "referee": "José Sánchez Martínez",
+        "timezone": "UTC",
+        "date": "2026-12-09T19:00:00Z",
+        "timestamp": 1796842800,
+        "periods": {
+          "first": null,
+          "second": null
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "city": null
+        },
+        "status": {
+          "long": "Not Started",
+          "short": "NS",
+          "elapsed": null,
+          "extra": null
+        }
+      },
+      "league": {
+        "id": 2014,
+        "name": "Primera Division",
+        "country": "Spain",
+        "logo": "https://crests.football-data.org/laliga.png",
+        "flag": "https://crests.football-data.org/760.svg",
+        "season": 2026,
+        "round": "Regular Season - 8",
+        "standings": true
+      },
+      "teams": {
+        "home": {
+          "id": 87,
+          "name": "Rayo Vallecano de Madrid",
+          "logo": "https://crests.football-data.org/87.png",
+          "winner": null
+        },
+        "away": {
+          "id": 77,
+          "name": "Athletic Club",
+          "logo": "https://crests.football-data.org/77.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": 0,
+        "away": 0
+      }
     },
     {
       "area": {
@@ -2116,6 +2314,22 @@
         "halfTime": {
           "home": null,
           "away": null
+        },
+        "halftime": {
+          "home": null,
+          "away": null
+        },
+        "fulltime": {
+          "home": null,
+          "away": null
+        },
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
         }
       },
       "odds": {
@@ -2619,7 +2833,57 @@
       "app_broadcast_br": [
         "ESPN",
         "Disney+"
-      ]
+      ],
+      "fixture": {
+        "id": 561998,
+        "referee": null,
+        "timezone": "UTC",
+        "date": "2026-12-09T19:45:00Z",
+        "timestamp": 1796845500,
+        "periods": {
+          "first": null,
+          "second": null
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "city": null
+        },
+        "status": {
+          "long": "Not Started",
+          "short": "NS",
+          "elapsed": null,
+          "extra": null
+        }
+      },
+      "league": {
+        "id": 2016,
+        "name": "Championship",
+        "country": "England",
+        "logo": "https://crests.football-data.org/ELC.png",
+        "flag": "https://crests.football-data.org/770.svg",
+        "season": 2026,
+        "round": "Regular Season - 20",
+        "standings": true
+      },
+      "teams": {
+        "home": {
+          "id": 1081,
+          "name": "Preston North End FC",
+          "logo": "https://crests.football-data.org/1081.png",
+          "winner": null
+        },
+        "away": {
+          "id": 325,
+          "name": "Portsmouth FC",
+          "logo": "https://crests.football-data.org/325.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      }
     },
     {
       "area": {
@@ -2673,6 +2937,22 @@
         "halfTime": {
           "home": null,
           "away": null
+        },
+        "halftime": {
+          "home": null,
+          "away": null
+        },
+        "fulltime": {
+          "home": null,
+          "away": null
+        },
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
         }
       },
       "odds": {
@@ -3176,7 +3456,57 @@
       "app_broadcast_br": [
         "ESPN",
         "Disney+"
-      ]
+      ],
+      "fixture": {
+        "id": 561999,
+        "referee": null,
+        "timezone": "UTC",
+        "date": "2026-12-09T19:45:00Z",
+        "timestamp": 1796845500,
+        "periods": {
+          "first": null,
+          "second": null
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "city": null
+        },
+        "status": {
+          "long": "Not Started",
+          "short": "NS",
+          "elapsed": null,
+          "extra": null
+        }
+      },
+      "league": {
+        "id": 2016,
+        "name": "Championship",
+        "country": "England",
+        "logo": "https://crests.football-data.org/ELC.png",
+        "flag": "https://crests.football-data.org/770.svg",
+        "season": 2026,
+        "round": "Regular Season - 20",
+        "standings": true
+      },
+      "teams": {
+        "home": {
+          "id": 1126,
+          "name": "Lincoln City FC",
+          "logo": "https://crests.football-data.org/1126.png",
+          "winner": null
+        },
+        "away": {
+          "id": 70,
+          "name": "Stoke City FC",
+          "logo": "https://crests.football-data.org/70.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      }
     },
     {
       "area": {
@@ -3230,6 +3560,22 @@
         "halfTime": {
           "home": null,
           "away": null
+        },
+        "halftime": {
+          "home": null,
+          "away": null
+        },
+        "fulltime": {
+          "home": null,
+          "away": null
+        },
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
         }
       },
       "odds": {
@@ -3733,7 +4079,57 @@
       "app_broadcast_br": [
         "ESPN",
         "Disney+"
-      ]
+      ],
+      "fixture": {
+        "id": 562000,
+        "referee": null,
+        "timezone": "UTC",
+        "date": "2026-12-09T19:45:00Z",
+        "timestamp": 1796845500,
+        "periods": {
+          "first": null,
+          "second": null
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "city": null
+        },
+        "status": {
+          "long": "Not Started",
+          "short": "NS",
+          "elapsed": null,
+          "extra": null
+        }
+      },
+      "league": {
+        "id": 2016,
+        "name": "Championship",
+        "country": "England",
+        "logo": "https://crests.football-data.org/ELC.png",
+        "flag": "https://crests.football-data.org/770.svg",
+        "season": 2026,
+        "round": "Regular Season - 20",
+        "standings": true
+      },
+      "teams": {
+        "home": {
+          "id": 342,
+          "name": "Derby County FC",
+          "logo": "https://crests.football-data.org/342.png",
+          "winner": null
+        },
+        "away": {
+          "id": 387,
+          "name": "Bristol City FC",
+          "logo": "https://crests.football-data.org/387.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      }
     },
     {
       "area": {
@@ -3787,6 +4183,22 @@
         "halfTime": {
           "home": null,
           "away": null
+        },
+        "halftime": {
+          "home": null,
+          "away": null
+        },
+        "fulltime": {
+          "home": null,
+          "away": null
+        },
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
         }
       },
       "odds": {
@@ -4520,7 +4932,57 @@
         "TNT Sports",
         "Max",
         "SBT"
-      ]
+      ],
+      "fixture": {
+        "id": 575280,
+        "referee": null,
+        "timezone": "UTC",
+        "date": "2026-12-09T20:00:00Z",
+        "timestamp": 1796846400,
+        "periods": {
+          "first": null,
+          "second": null
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "city": null
+        },
+        "status": {
+          "long": "Not Started",
+          "short": "NS",
+          "elapsed": null,
+          "extra": null
+        }
+      },
+      "league": {
+        "id": 2001,
+        "name": "UEFA Champions League",
+        "country": "Europe",
+        "logo": "https://crests.football-data.org/CL.png",
+        "flag": "https://crests.football-data.org/EUR.svg",
+        "season": 2026,
+        "round": "Regular Season - 6",
+        "standings": true
+      },
+      "teams": {
+        "home": {
+          "id": 57,
+          "name": "Arsenal FC",
+          "logo": "https://crests.football-data.org/57.png",
+          "winner": null
+        },
+        "away": {
+          "id": 86,
+          "name": "Real Madrid CF",
+          "logo": "https://crests.football-data.org/86.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      }
     },
     {
       "area": {
@@ -4574,6 +5036,22 @@
         "halfTime": {
           "home": null,
           "away": null
+        },
+        "halftime": {
+          "home": null,
+          "away": null
+        },
+        "fulltime": {
+          "home": null,
+          "away": null
+        },
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
         }
       },
       "odds": {
@@ -5307,7 +5785,57 @@
         "TNT Sports",
         "Max",
         "SBT"
-      ]
+      ],
+      "fixture": {
+        "id": 575286,
+        "referee": null,
+        "timezone": "UTC",
+        "date": "2026-12-09T20:00:00Z",
+        "timestamp": 1796846400,
+        "periods": {
+          "first": null,
+          "second": null
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "city": null
+        },
+        "status": {
+          "long": "Not Started",
+          "short": "NS",
+          "elapsed": null,
+          "extra": null
+        }
+      },
+      "league": {
+        "id": 2001,
+        "name": "UEFA Champions League",
+        "country": "Europe",
+        "logo": "https://crests.football-data.org/CL.png",
+        "flag": "https://crests.football-data.org/EUR.svg",
+        "season": 2026,
+        "round": "Regular Season - 6",
+        "standings": true
+      },
+      "teams": {
+        "home": {
+          "id": 4,
+          "name": "Borussia Dortmund",
+          "logo": "https://crests.football-data.org/4.png",
+          "winner": null
+        },
+        "away": {
+          "id": 108,
+          "name": "FC Internazionale Milano",
+          "logo": "https://crests.football-data.org/108.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      }
     },
     {
       "area": {
@@ -5361,6 +5889,22 @@
         "halfTime": {
           "home": null,
           "away": null
+        },
+        "halftime": {
+          "home": null,
+          "away": null
+        },
+        "fulltime": {
+          "home": null,
+          "away": null
+        },
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
         }
       },
       "odds": {
@@ -6094,7 +6638,57 @@
         "TNT Sports",
         "Max",
         "SBT"
-      ]
+      ],
+      "fixture": {
+        "id": 575290,
+        "referee": null,
+        "timezone": "UTC",
+        "date": "2026-12-09T20:00:00Z",
+        "timestamp": 1796846400,
+        "periods": {
+          "first": null,
+          "second": null
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "city": null
+        },
+        "status": {
+          "long": "Not Started",
+          "short": "NS",
+          "elapsed": null,
+          "extra": null
+        }
+      },
+      "league": {
+        "id": 2001,
+        "name": "UEFA Champions League",
+        "country": "Europe",
+        "logo": "https://crests.football-data.org/CL.png",
+        "flag": "https://crests.football-data.org/EUR.svg",
+        "season": 2026,
+        "round": "Regular Season - 6",
+        "standings": true
+      },
+      "teams": {
+        "home": {
+          "id": 674,
+          "name": "PSV",
+          "logo": "https://crests.football-data.org/674.png",
+          "winner": null
+        },
+        "away": {
+          "id": 78,
+          "name": "Club Atlético de Madrid",
+          "logo": "https://crests.football-data.org/78.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      }
     },
     {
       "area": {
@@ -6148,6 +6742,22 @@
         "halfTime": {
           "home": null,
           "away": null
+        },
+        "halftime": {
+          "home": null,
+          "away": null
+        },
+        "fulltime": {
+          "home": null,
+          "away": null
+        },
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
         }
       },
       "odds": {
@@ -6881,7 +7491,57 @@
         "TNT Sports",
         "Max",
         "SBT"
-      ]
+      ],
+      "fixture": {
+        "id": 575295,
+        "referee": null,
+        "timezone": "UTC",
+        "date": "2026-12-09T20:00:00Z",
+        "timestamp": 1796846400,
+        "periods": {
+          "first": null,
+          "second": null
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "city": null
+        },
+        "status": {
+          "long": "Not Started",
+          "short": "NS",
+          "elapsed": null,
+          "extra": null
+        }
+      },
+      "league": {
+        "id": 2001,
+        "name": "UEFA Champions League",
+        "country": "Europe",
+        "logo": "https://crests.football-data.org/CL.png",
+        "flag": "https://crests.football-data.org/EUR.svg",
+        "season": 2026,
+        "round": "Regular Season - 6",
+        "standings": true
+      },
+      "teams": {
+        "home": {
+          "id": 64,
+          "name": "Liverpool FC",
+          "logo": "https://crests.football-data.org/64.png",
+          "winner": null
+        },
+        "away": {
+          "id": 503,
+          "name": "FC Porto",
+          "logo": "https://crests.football-data.org/503.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      }
     },
     {
       "area": {
@@ -6935,6 +7595,22 @@
         "halfTime": {
           "home": null,
           "away": null
+        },
+        "halftime": {
+          "home": null,
+          "away": null
+        },
+        "fulltime": {
+          "home": null,
+          "away": null
+        },
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
         }
       },
       "odds": {
@@ -7668,7 +8344,57 @@
         "TNT Sports",
         "Max",
         "SBT"
-      ]
+      ],
+      "fixture": {
+        "id": 575315,
+        "referee": null,
+        "timezone": "UTC",
+        "date": "2026-12-09T20:00:00Z",
+        "timestamp": 1796846400,
+        "periods": {
+          "first": null,
+          "second": null
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "city": null
+        },
+        "status": {
+          "long": "Not Started",
+          "short": "NS",
+          "elapsed": null,
+          "extra": null
+        }
+      },
+      "league": {
+        "id": 2001,
+        "name": "UEFA Champions League",
+        "country": "Europe",
+        "logo": "https://crests.football-data.org/CL.png",
+        "flag": "https://crests.football-data.org/EUR.svg",
+        "season": 2026,
+        "round": "Regular Season - 6",
+        "standings": true
+      },
+      "teams": {
+        "home": {
+          "id": 546,
+          "name": "Racing Club de Lens",
+          "logo": "https://crests.football-data.org/546.png",
+          "winner": null
+        },
+        "away": {
+          "id": 5721,
+          "name": "FK Bodø/Glimt",
+          "logo": "https://crests.football-data.org/5721.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      }
     },
     {
       "area": {
@@ -7722,6 +8448,22 @@
         "halfTime": {
           "home": null,
           "away": null
+        },
+        "halftime": {
+          "home": null,
+          "away": null
+        },
+        "fulltime": {
+          "home": null,
+          "away": null
+        },
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
         }
       },
       "odds": {
@@ -8455,7 +9197,57 @@
         "TNT Sports",
         "Max",
         "SBT"
-      ]
+      ],
+      "fixture": {
+        "id": 575317,
+        "referee": null,
+        "timezone": "UTC",
+        "date": "2026-12-09T20:00:00Z",
+        "timestamp": 1796846400,
+        "periods": {
+          "first": null,
+          "second": null
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "city": null
+        },
+        "status": {
+          "long": "Not Started",
+          "short": "NS",
+          "elapsed": null,
+          "extra": null
+        }
+      },
+      "league": {
+        "id": 2001,
+        "name": "UEFA Champions League",
+        "country": "Europe",
+        "logo": "https://crests.football-data.org/CL.png",
+        "flag": "https://crests.football-data.org/EUR.svg",
+        "season": 2026,
+        "round": "Regular Season - 6",
+        "standings": true
+      },
+      "teams": {
+        "home": {
+          "id": 2016,
+          "name": "LASK Linz",
+          "logo": "https://crests.football-data.org/2016.png",
+          "winner": null
+        },
+        "away": {
+          "id": 613,
+          "name": "Fenerbahçe SK",
+          "logo": "https://crests.football-data.org/613.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      }
     },
     {
       "area": {
@@ -8509,6 +9301,22 @@
         "halfTime": {
           "home": null,
           "away": null
+        },
+        "halftime": {
+          "home": null,
+          "away": null
+        },
+        "fulltime": {
+          "home": null,
+          "away": null
+        },
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
         }
       },
       "odds": {
@@ -9242,7 +10050,57 @@
         "TNT Sports",
         "Max",
         "SBT"
-      ]
+      ],
+      "fixture": {
+        "id": 575322,
+        "referee": null,
+        "timezone": "UTC",
+        "date": "2026-12-09T20:00:00Z",
+        "timestamp": 1796846400,
+        "periods": {
+          "first": null,
+          "second": null
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "city": null
+        },
+        "status": {
+          "long": "Not Started",
+          "short": "NS",
+          "elapsed": null,
+          "extra": null
+        }
+      },
+      "league": {
+        "id": 2001,
+        "name": "UEFA Champions League",
+        "country": "Europe",
+        "logo": "https://crests.football-data.org/CL.png",
+        "flag": "https://crests.football-data.org/EUR.svg",
+        "season": 2026,
+        "round": "Regular Season - 6",
+        "standings": true
+      },
+      "teams": {
+        "home": {
+          "id": 10,
+          "name": "VfB Stuttgart",
+          "logo": "https://crests.football-data.org/10.png",
+          "winner": null
+        },
+        "away": {
+          "id": 521,
+          "name": "Lille OSC",
+          "logo": "https://crests.football-data.org/521.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      }
     },
     {
       "area": {
@@ -9294,6 +10152,22 @@
           "away": null
         },
         "halfTime": {
+          "home": null,
+          "away": null
+        },
+        "halftime": {
+          "home": null,
+          "away": null
+        },
+        "fulltime": {
+          "home": null,
+          "away": null
+        },
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
           "home": null,
           "away": null
         }
@@ -9799,8 +10673,58 @@
       "app_broadcast_br": [
         "ESPN",
         "Disney+"
-      ]
+      ],
+      "fixture": {
+        "id": 561997,
+        "referee": null,
+        "timezone": "UTC",
+        "date": "2026-12-09T20:00:00Z",
+        "timestamp": 1796846400,
+        "periods": {
+          "first": null,
+          "second": null
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "city": null
+        },
+        "status": {
+          "long": "Not Started",
+          "short": "NS",
+          "elapsed": null,
+          "extra": null
+        }
+      },
+      "league": {
+        "id": 2016,
+        "name": "Championship",
+        "country": "England",
+        "logo": "https://crests.football-data.org/ELC.png",
+        "flag": "https://crests.football-data.org/770.svg",
+        "season": 2026,
+        "round": "Regular Season - 20",
+        "standings": true
+      },
+      "teams": {
+        "home": {
+          "id": 340,
+          "name": "Southampton FC",
+          "logo": "https://crests.football-data.org/340.png",
+          "winner": null
+        },
+        "away": {
+          "id": 328,
+          "name": "Burnley FC",
+          "logo": "https://crests.football-data.org/328.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      }
     }
   ],
-  "updated_at": "2026-12-09T10:38:15.862Z"
+  "updated_at": "2026-12-09T11:04:29.381Z"
 }
