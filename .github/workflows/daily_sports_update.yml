@@ -2,8 +2,8 @@ name: Daily Sports Schedule Update
 
 on:
   schedule:
-    # A cada 3 horas em UTC (8 vezes por dia), fora do minuto 0 para reduzir atrasos/descartes do GitHub
-    - cron: '17 */3 * * *'
+    # A cada 30 minutos, nos minutos 17 e 47, fora do minuto 0; se o GitHub atrasar/descartar uma execucao, a proxima recupera em ate 30 minutos
+    - cron: '17,47 * * * *'
   workflow_dispatch: # Permite rodar manualmente pelo painel do GitHub
   push:
     branches: [main]
