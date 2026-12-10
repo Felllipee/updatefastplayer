@@ -9,8 +9,19 @@ const SPORTS_JSON_PATH = path.join(__dirname, 'sports.json');
 const WORKFLOWS_SPORTS_PATH = path.join(__dirname, '.github', 'workflows', 'sports.json');
 const APP_UPDATE_JSON_PATH = path.join(__dirname, '.github', 'workflows', 'update.json');
 
-// Competições disponíveis no plano gratuito da football-data.org
-const TARGET_COMPETITIONS = ['PL', 'PD', 'BL1', 'SA', 'FL1', 'CL', 'DED', 'PPL', 'ELC', 'BSA', 'WC', 'EC'];
+// Competições disponíveis no plano gratuito da football-data.org.
+// ATENÇÃO: o plano gratuito NÃO cobre Europa League (EL) nem Conference
+// League (ECL). Em quintas de rodada europeia isso gerava catalogo vazio
+// (ex.: 2026-12-10, 0 jogos). EL/ECL vem da fonte complementar ESPN abaixo.
+const FOOTBALL_DATA_COMPETITIONS = ['PL', 'PD', 'BL1', 'SA', 'FL1', 'CL', 'DED', 'PPL', 'ELC', 'BSA', 'WC', 'EC'];
+const TARGET_COMPETITIONS = [...FOOTBALL_DATA_COMPETITIONS, 'EL', 'ECL'];
+
+// Fonte complementar gratuita, sem chave: scoreboard publico da ESPN.
+// slug ESPN -> codigo interno do catalogo
+const ESPN_COMPETITIONS = [
+    { slug: 'uefa.europa', code: 'EL', name: 'UEFA Europa League' },
+    { slug: 'uefa.europa.conf', code: 'ECL', name: 'UEFA Conference League' }
+];
 
 // Onde assistir no Brasil, por competição.
 // A API football-data.org NÃO informa transmissão, então isso é uma tabela manual.
@@ -26,7 +37,9 @@ const BROADCAST_BR = {
     ELC: ['ESPN', 'Disney+'],
     BSA: ['Globo', 'SporTV', 'Premiere', 'CazéTV', 'Prime Video'],
     WC: ['Globo', 'SporTV', 'CazéTV'],
-    EC: ['Globo', 'SporTV', 'CazéTV']
+    EC: ['Globo', 'SporTV', 'CazéTV'],
+    EL: ['CazéTV'],
+    ECL: ['CazéTV']
 };
 
 if (!API_KEY) {
@@ -75,6 +88,88 @@ function fetchFootballData(endpoint) {
 }
 
 const delay = ms => new Promise(res => setTimeout(res, ms));
+
+// Busca jogos do dia na ESPN (sem chave) e converte para o mesmo formato
+// da football-data.org, para o restante do script nao precisar mudar.
+function fetchEspnMatches(dateStr) {
+    const dates = dateStr.replace(/-/g, '');
+    const fetchOne = ({ slug, code, name }) => new Promise((resolve) => {
+        const options = {
+            hostname: 'site.api.espn.com',
+            path: `/apis/site/v2/sports/soccer/${slug}/scoreboard?dates=${dates}&limit=100`,
+            method: 'GET',
+            headers: { 'User-Agent': 'Mozilla/5.0', 'Accept': 'application/json' }
+        };
+        const req = https.request(options, (res) => {
+            let data = '';
+            res.on('data', (chunk) => { data += chunk; });
+            res.on('end', () => {
+                try {
+                    if (res.statusCode !== 200) {
+                        console.warn(`ESPN ${slug}: status ${res.statusCode} — pulando.`);
+                        return resolve([]);
+                    }
+                    const json = JSON.parse(data);
+                    const league = (json.leagues && json.leagues[0]) || {};
+                    const emblem = (league.logos && league.logos[0] && league.logos[0].href) || null;
+                    const matches = (json.events || []).map((event) => {
+                        const comp = (event.competitions && event.competitions[0]) || {};
+                        const competitors = comp.competitors || [];
+                        const home = competitors.find(c => c.homeAway === 'home') || competitors[0] || {};
+                        const away = competitors.find(c => c.homeAway === 'away') || competitors[1] || {};
+                        const state = event.status && event.status.type && event.status.type.state;
+                        const statusName = event.status && event.status.type && event.status.type.name;
+                        const status = statusName === 'STATUS_HALFTIME' ? 'PAUSED'
+                            : state === 'in' ? 'IN_PLAY'
+                            : state === 'post' ? 'FINISHED' : 'TIMED';
+                        const started = state === 'in' || state === 'post';
+                        const team = (c) => ({
+                            id: c.team && c.team.id ? Number(c.team.id) : null,
+                            name: c.team && (c.team.displayName || c.team.name),
+                            shortName: c.team && (c.team.shortDisplayName || c.team.name),
+                            tla: c.team && c.team.abbreviation,
+                            crest: c.team && c.team.logo
+                        });
+                        const homeGoals = started && home.score != null ? Number(home.score) : null;
+                        const awayGoals = started && away.score != null ? Number(away.score) : null;
+                        return {
+                            id: Number(event.id) || event.id,
+                            utcDate: event.date,
+                            status,
+                            matchday: null,
+                            stage: null,
+                            area: { id: null, name: 'Europe', code: 'EUR', flag: null },
+                            competition: { id: slug, name: league.name || name, code, type: 'CUP', emblem },
+                            season: { id: null, startDate: `${dateStr.slice(0, 4)}-07-01`, endDate: null, currentMatchday: null },
+                            homeTeam: team(home),
+                            awayTeam: team(away),
+                            score: {
+                                winner: status === 'FINISHED'
+                                    ? (homeGoals > awayGoals ? 'HOME_TEAM' : awayGoals > homeGoals ? 'AWAY_TEAM' : 'DRAW')
+                                    : null,
+                                duration: 'REGULAR',
+                                fullTime: { home: homeGoals, away: awayGoals },
+                                halfTime: { home: null, away: null }
+                            },
+                            referees: []
+                        };
+                    }).filter(m => m.homeTeam.name && m.awayTeam.name && m.utcDate);
+                    console.log(`  ESPN ${code}: ${matches.length} jogos`);
+                    resolve(matches);
+                } catch (e) {
+                    console.warn(`ESPN ${slug}: erro ao ler resposta (${e.message}) — pulando.`);
+                    resolve([]);
+                }
+            });
+        });
+        req.on('error', (e) => {
+            console.warn(`ESPN ${slug}: erro de rede (${e.message}) — pulando.`);
+            resolve([]);
+        });
+        req.end();
+    });
+    return Promise.all(ESPN_COMPETITIONS.map(fetchOne)).then(lists => lists.flat());
+}
 
 
 // Compatibilidade com o formato antigo do aplicativo (api-sports):
@@ -152,7 +247,7 @@ async function updateSportsData() {
         // Por isso buscamos por competição: /v4/competitions/{code}/matches
         // Testado em 2026-12-07: global = 0, por competição SA=2, PD=1, PPL=1.
         const allMatches = [];
-        for (const code of TARGET_COMPETITIONS) {
+        for (const code of FOOTBALL_DATA_COMPETITIONS) {
             console.log(`Buscando jogos: ${code}`);
             const resp = await fetchFootballData(`/v4/competitions/${code}/matches?dateFrom=${dateStr}&dateTo=${dateStr}`);
             const matches = (resp && resp.matches) || [];
@@ -160,6 +255,10 @@ async function updateSportsData() {
             allMatches.push(...matches);
             await delay(6500); // limite free = 10 req/min
         }
+
+        // Europa/Conference League (fora do plano gratuito): fonte ESPN.
+        const espnMatches = await fetchEspnMatches(dateStr);
+        allMatches.push(...espnMatches);
 
         const filteredMatches = allMatches.filter(match =>
             TARGET_COMPETITIONS.includes(match.competition.code)
@@ -169,7 +268,7 @@ async function updateSportsData() {
 
         // Tabela de classificação: 1 requisição por competição que tem jogo hoje
         const standingsCache = {};
-        const competitionsToday = [...new Set(filteredMatches.map(m => m.competition.code))];
+        const competitionsToday = [...new Set(filteredMatches.map(m => m.competition.code))].filter(code => FOOTBALL_DATA_COMPETITIONS.includes(code));
 
         for (const code of competitionsToday) {
             console.log(`Buscando tabela: ${code}`);
