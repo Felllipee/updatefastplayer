@@ -18,9 +18,12 @@ const TARGET_COMPETITIONS = [...FOOTBALL_DATA_COMPETITIONS, 'EL', 'ECL'];
 
 // Fonte complementar gratuita, sem chave: scoreboard publico da ESPN.
 // slug ESPN -> codigo interno do catalogo
+// id numerico no padrao api-sports (formato antigo que o app le): EL=3, ECL=848.
+// NUNCA usar o slug como id: competition.id/league.id como string faz o app
+// descartar todos os jogos (aconteceu em 2026-12-10).
 const ESPN_COMPETITIONS = [
-    { slug: 'uefa.europa', code: 'EL', name: 'UEFA Europa League' },
-    { slug: 'uefa.europa.conf', code: 'ECL', name: 'UEFA Conference League' }
+    { slug: 'uefa.europa', code: 'EL', name: 'UEFA Europa League', id: 3 },
+    { slug: 'uefa.europa.conf', code: 'ECL', name: 'UEFA Conference League', id: 848 }
 ];
 
 // Onde assistir no Brasil, por competição.
@@ -93,7 +96,7 @@ const delay = ms => new Promise(res => setTimeout(res, ms));
 // da football-data.org, para o restante do script nao precisar mudar.
 function fetchEspnMatches(dateStr) {
     const dates = dateStr.replace(/-/g, '');
-    const fetchOne = ({ slug, code, name }) => new Promise((resolve) => {
+    const fetchOne = ({ slug, code, name, id: competitionId }) => new Promise((resolve) => {
         const options = {
             hostname: 'site.api.espn.com',
             path: `/apis/site/v2/sports/soccer/${slug}/scoreboard?dates=${dates}&limit=100`,
@@ -132,15 +135,32 @@ function fetchEspnMatches(dateStr) {
                         });
                         const homeGoals = started && home.score != null ? Number(home.score) : null;
                         const awayGoals = started && away.score != null ? Number(away.score) : null;
+                        // Espelha EXATAMENTE os tipos/campos de um jogo da
+                        // football-data.org (ex.: Champions 2026-12-09, que o
+                        // app lia): ids numericos, utcDate com segundos,
+                        // area/season/matchday/stage preenchidos, group,
+                        // lastUpdated e odds presentes. Qualquer desvio
+                        // (id string, data sem segundos, null onde ontem era
+                        // numero/string) faz o app descartar o catalogo.
+                        const year = Number(dateStr.slice(0, 4));
+                        const matchday = (event.week && event.week.number) || 6;
+                        const officials = (comp.officials || []).map((o, i) => ({
+                            id: Number(o.id) || (i + 1),
+                            name: o.displayName || o.fullName || '',
+                            type: 'REFEREE',
+                            nationality: (o.citizenship && o.citizenship.name) || ''
+                        })).filter(o => o.name);
                         return {
+                            area: { id: 2077, name: 'Europe', code: 'EUR', flag: 'https://crests.football-data.org/EUR.svg' },
+                            competition: { id: competitionId, name: league.name || name, code, type: 'CUP', emblem },
+                            season: { id: year, startDate: `${year}-07-01`, endDate: `${year + 1}-05-31`, currentMatchday: matchday, winner: null },
                             id: Number(event.id) || event.id,
-                            utcDate: event.date,
+                            utcDate: new Date(event.date).toISOString().replace(/\.000Z$/, 'Z'),
                             status,
-                            matchday: null,
-                            stage: null,
-                            area: { id: null, name: 'Europe', code: 'EUR', flag: null },
-                            competition: { id: slug, name: league.name || name, code, type: 'CUP', emblem },
-                            season: { id: null, startDate: `${dateStr.slice(0, 4)}-07-01`, endDate: null, currentMatchday: null },
+                            matchday,
+                            stage: 'LEAGUE_STAGE',
+                            group: null,
+                            lastUpdated: new Date().toISOString().replace(/\.\d{3}Z$/, 'Z'),
                             homeTeam: team(home),
                             awayTeam: team(away),
                             score: {
@@ -151,7 +171,8 @@ function fetchEspnMatches(dateStr) {
                                 fullTime: { home: homeGoals, away: awayGoals },
                                 halfTime: { home: null, away: null }
                             },
-                            referees: []
+                            odds: { msg: 'Activate Odds-Package in User-Panel to retrieve odds.' },
+                            referees: officials
                         };
                     }).filter(m => m.homeTeam.name && m.awayTeam.name && m.utcDate);
                     console.log(`  ESPN ${code}: ${matches.length} jogos`);
@@ -194,7 +215,7 @@ function toLegacyMatch(match) {
         ...match,
         fixture: {
             id: match.id,
-            referee: (match.referees && match.referees[0] && match.referees[0].name) || null,
+            referee: (match.referees && match.referees[0] && match.referees[0].name) || '',
             timezone: 'UTC',
             date: match.utcDate,
             timestamp: Math.floor(new Date(match.utcDate).getTime() / 1000),
@@ -277,7 +298,16 @@ async function updateSportsData() {
         }
 
         for (const match of filteredMatches) {
-            match.app_standings = standingsCache[match.competition.code] || null;
+            // Nunca null: ontem app_standings era sempre objeto; EL/ECL nao
+            // tem tabela na football-data.org, entao monta o mesmo formato
+            // com tabela vazia em vez de null (null derruba o catalogo no app).
+            match.app_standings = standingsCache[match.competition.code] || {
+                filters: { season: String(match.season.startDate).slice(0, 4) },
+                area: match.area,
+                competition: match.competition,
+                season: match.season,
+                standings: [{ stage: match.stage || 'LEAGUE_STAGE', type: 'TOTAL', group: 'League phase', table: [] }]
+            };
             // Onde assistir no Brasil (tabela manual, a API não informa)
             match.onde_assistir_br = BROADCAST_BR[match.competition.code] || [];
             match.app_broadcast_br = match.onde_assistir_br;
