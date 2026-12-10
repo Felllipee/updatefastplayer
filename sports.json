@@ -1,4 +1,4541 @@
 {
-  "JOGOS_ESPORTES": [],
-  "updated_at": "2026-12-10T04:11:40.895Z"
+  "JOGOS_ESPORTES": [
+    {
+      "id": 401915737,
+      "utcDate": "2026-12-10T15:30Z",
+      "status": "TIMED",
+      "matchday": null,
+      "stage": null,
+      "area": {
+        "id": null,
+        "name": "Europe",
+        "code": "EUR",
+        "flag": null
+      },
+      "competition": {
+        "id": "uefa.europa.conf",
+        "name": "UEFA Conference League",
+        "code": "ECL",
+        "type": "CUP",
+        "emblem": "https://a.espncdn.com/i/leaguelogos/soccer/500/20296.png"
+      },
+      "season": {
+        "id": null,
+        "startDate": "2026-07-01",
+        "endDate": null,
+        "currentMatchday": null
+      },
+      "homeTeam": {
+        "id": 2528,
+        "name": "Kairat Almaty",
+        "shortName": "Kairat Almaty",
+        "tla": "KAI",
+        "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/2528.png"
+      },
+      "awayTeam": {
+        "id": 8089,
+        "name": "Universitatea Craiova",
+        "shortName": "Craiova",
+        "tla": "CRA",
+        "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/8089.png"
+      },
+      "score": {
+        "winner": null,
+        "duration": "REGULAR",
+        "fullTime": {
+          "home": null,
+          "away": null
+        },
+        "halfTime": {
+          "home": null,
+          "away": null
+        },
+        "halftime": {
+          "home": null,
+          "away": null
+        },
+        "fulltime": {
+          "home": null,
+          "away": null
+        },
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      },
+      "referees": [],
+      "app_standings": null,
+      "onde_assistir_br": [
+        "CazéTV"
+      ],
+      "app_broadcast_br": [
+        "CazéTV"
+      ],
+      "fixture": {
+        "id": 401915737,
+        "referee": null,
+        "timezone": "UTC",
+        "date": "2026-12-10T15:30Z",
+        "timestamp": 1796916600,
+        "periods": {
+          "first": null,
+          "second": null
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "city": null
+        },
+        "status": {
+          "long": "Not Started",
+          "short": "NS",
+          "elapsed": null,
+          "extra": null
+        }
+      },
+      "league": {
+        "id": "uefa.europa.conf",
+        "name": "UEFA Conference League",
+        "country": "Europe",
+        "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/20296.png",
+        "flag": null,
+        "season": 2026,
+        "round": null,
+        "standings": true
+      },
+      "teams": {
+        "home": {
+          "id": 2528,
+          "name": "Kairat Almaty",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2528.png",
+          "winner": null
+        },
+        "away": {
+          "id": 8089,
+          "name": "Universitatea Craiova",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/8089.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 401915511,
+      "utcDate": "2026-12-10T17:45Z",
+      "status": "TIMED",
+      "matchday": null,
+      "stage": null,
+      "area": {
+        "id": null,
+        "name": "Europe",
+        "code": "EUR",
+        "flag": null
+      },
+      "competition": {
+        "id": "uefa.europa",
+        "name": "UEFA Europa League",
+        "code": "EL",
+        "type": "CUP",
+        "emblem": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png"
+      },
+      "season": {
+        "id": null,
+        "startDate": "2026-07-01",
+        "endDate": null,
+        "currentMatchday": null
+      },
+      "homeTeam": {
+        "id": 441,
+        "name": "Anderlecht",
+        "shortName": "Anderlecht",
+        "tla": "AND",
+        "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/441.png"
+      },
+      "awayTeam": {
+        "id": 7911,
+        "name": "TSG Hoffenheim",
+        "shortName": "Hoffenheim",
+        "tla": "TSG",
+        "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/7911.png"
+      },
+      "score": {
+        "winner": null,
+        "duration": "REGULAR",
+        "fullTime": {
+          "home": null,
+          "away": null
+        },
+        "halfTime": {
+          "home": null,
+          "away": null
+        },
+        "halftime": {
+          "home": null,
+          "away": null
+        },
+        "fulltime": {
+          "home": null,
+          "away": null
+        },
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      },
+      "referees": [],
+      "app_standings": null,
+      "onde_assistir_br": [
+        "CazéTV"
+      ],
+      "app_broadcast_br": [
+        "CazéTV"
+      ],
+      "fixture": {
+        "id": 401915511,
+        "referee": null,
+        "timezone": "UTC",
+        "date": "2026-12-10T17:45Z",
+        "timestamp": 1796924700,
+        "periods": {
+          "first": null,
+          "second": null
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "city": null
+        },
+        "status": {
+          "long": "Not Started",
+          "short": "NS",
+          "elapsed": null,
+          "extra": null
+        }
+      },
+      "league": {
+        "id": "uefa.europa",
+        "name": "UEFA Europa League",
+        "country": "Europe",
+        "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png",
+        "flag": null,
+        "season": 2026,
+        "round": null,
+        "standings": true
+      },
+      "teams": {
+        "home": {
+          "id": 441,
+          "name": "Anderlecht",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/441.png",
+          "winner": null
+        },
+        "away": {
+          "id": 7911,
+          "name": "TSG Hoffenheim",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7911.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 401915500,
+      "utcDate": "2026-12-10T17:45Z",
+      "status": "TIMED",
+      "matchday": null,
+      "stage": null,
+      "area": {
+        "id": null,
+        "name": "Europe",
+        "code": "EUR",
+        "flag": null
+      },
+      "competition": {
+        "id": "uefa.europa",
+        "name": "UEFA Europa League",
+        "code": "EL",
+        "type": "CUP",
+        "emblem": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png"
+      },
+      "season": {
+        "id": null,
+        "startDate": "2026-07-01",
+        "endDate": null,
+        "currentMatchday": null
+      },
+      "homeTeam": {
+        "id": 20024,
+        "name": "Ararat-Armenia",
+        "shortName": "Ararat-Armenia",
+        "tla": "ARA",
+        "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/20024.png"
+      },
+      "awayTeam": {
+        "id": 147,
+        "name": "NEC Nijmegen",
+        "shortName": "NEC",
+        "tla": "NEC",
+        "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/147.png"
+      },
+      "score": {
+        "winner": null,
+        "duration": "REGULAR",
+        "fullTime": {
+          "home": null,
+          "away": null
+        },
+        "halfTime": {
+          "home": null,
+          "away": null
+        },
+        "halftime": {
+          "home": null,
+          "away": null
+        },
+        "fulltime": {
+          "home": null,
+          "away": null
+        },
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      },
+      "referees": [],
+      "app_standings": null,
+      "onde_assistir_br": [
+        "CazéTV"
+      ],
+      "app_broadcast_br": [
+        "CazéTV"
+      ],
+      "fixture": {
+        "id": 401915500,
+        "referee": null,
+        "timezone": "UTC",
+        "date": "2026-12-10T17:45Z",
+        "timestamp": 1796924700,
+        "periods": {
+          "first": null,
+          "second": null
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "city": null
+        },
+        "status": {
+          "long": "Not Started",
+          "short": "NS",
+          "elapsed": null,
+          "extra": null
+        }
+      },
+      "league": {
+        "id": "uefa.europa",
+        "name": "UEFA Europa League",
+        "country": "Europe",
+        "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png",
+        "flag": null,
+        "season": 2026,
+        "round": null,
+        "standings": true
+      },
+      "teams": {
+        "home": {
+          "id": 20024,
+          "name": "Ararat-Armenia",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/20024.png",
+          "winner": null
+        },
+        "away": {
+          "id": 147,
+          "name": "NEC Nijmegen",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/147.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 401915494,
+      "utcDate": "2026-12-10T17:45Z",
+      "status": "TIMED",
+      "matchday": null,
+      "stage": null,
+      "area": {
+        "id": null,
+        "name": "Europe",
+        "code": "EUR",
+        "flag": null
+      },
+      "competition": {
+        "id": "uefa.europa",
+        "name": "UEFA Europa League",
+        "code": "EL",
+        "type": "CUP",
+        "emblem": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png"
+      },
+      "season": {
+        "id": null,
+        "startDate": "2026-07-01",
+        "endDate": null,
+        "currentMatchday": null
+      },
+      "homeTeam": {
+        "id": 140,
+        "name": "AZ Alkmaar",
+        "shortName": "AZ Alkmaar",
+        "tla": "AZ",
+        "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/140.png"
+      },
+      "awayTeam": {
+        "id": 3746,
+        "name": "SK Sturm Graz",
+        "shortName": "Sturm Graz",
+        "tla": "STG",
+        "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/3746.png"
+      },
+      "score": {
+        "winner": null,
+        "duration": "REGULAR",
+        "fullTime": {
+          "home": null,
+          "away": null
+        },
+        "halfTime": {
+          "home": null,
+          "away": null
+        },
+        "halftime": {
+          "home": null,
+          "away": null
+        },
+        "fulltime": {
+          "home": null,
+          "away": null
+        },
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      },
+      "referees": [],
+      "app_standings": null,
+      "onde_assistir_br": [
+        "CazéTV"
+      ],
+      "app_broadcast_br": [
+        "CazéTV"
+      ],
+      "fixture": {
+        "id": 401915494,
+        "referee": null,
+        "timezone": "UTC",
+        "date": "2026-12-10T17:45Z",
+        "timestamp": 1796924700,
+        "periods": {
+          "first": null,
+          "second": null
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "city": null
+        },
+        "status": {
+          "long": "Not Started",
+          "short": "NS",
+          "elapsed": null,
+          "extra": null
+        }
+      },
+      "league": {
+        "id": "uefa.europa",
+        "name": "UEFA Europa League",
+        "country": "Europe",
+        "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png",
+        "flag": null,
+        "season": 2026,
+        "round": null,
+        "standings": true
+      },
+      "teams": {
+        "home": {
+          "id": 140,
+          "name": "AZ Alkmaar",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/140.png",
+          "winner": null
+        },
+        "away": {
+          "id": 3746,
+          "name": "SK Sturm Graz",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3746.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 401915499,
+      "utcDate": "2026-12-10T17:45Z",
+      "status": "TIMED",
+      "matchday": null,
+      "stage": null,
+      "area": {
+        "id": null,
+        "name": "Europe",
+        "code": "EUR",
+        "flag": null
+      },
+      "competition": {
+        "id": "uefa.europa",
+        "name": "UEFA Europa League",
+        "code": "EL",
+        "type": "CUP",
+        "emblem": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png"
+      },
+      "season": {
+        "id": null,
+        "startDate": "2026-07-01",
+        "endDate": null,
+        "currentMatchday": null
+      },
+      "homeTeam": {
+        "id": 13083,
+        "name": "Hapoel Be'er",
+        "shortName": "Hapoel Be'er",
+        "tla": "HBE",
+        "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/13083.png"
+      },
+      "awayTeam": {
+        "id": 111,
+        "name": "Juventus",
+        "shortName": "Juventus",
+        "tla": "JUV",
+        "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/111.png"
+      },
+      "score": {
+        "winner": null,
+        "duration": "REGULAR",
+        "fullTime": {
+          "home": null,
+          "away": null
+        },
+        "halfTime": {
+          "home": null,
+          "away": null
+        },
+        "halftime": {
+          "home": null,
+          "away": null
+        },
+        "fulltime": {
+          "home": null,
+          "away": null
+        },
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      },
+      "referees": [],
+      "app_standings": null,
+      "onde_assistir_br": [
+        "CazéTV"
+      ],
+      "app_broadcast_br": [
+        "CazéTV"
+      ],
+      "fixture": {
+        "id": 401915499,
+        "referee": null,
+        "timezone": "UTC",
+        "date": "2026-12-10T17:45Z",
+        "timestamp": 1796924700,
+        "periods": {
+          "first": null,
+          "second": null
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "city": null
+        },
+        "status": {
+          "long": "Not Started",
+          "short": "NS",
+          "elapsed": null,
+          "extra": null
+        }
+      },
+      "league": {
+        "id": "uefa.europa",
+        "name": "UEFA Europa League",
+        "country": "Europe",
+        "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png",
+        "flag": null,
+        "season": 2026,
+        "round": null,
+        "standings": true
+      },
+      "teams": {
+        "home": {
+          "id": 13083,
+          "name": "Hapoel Be'er",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/13083.png",
+          "winner": null
+        },
+        "away": {
+          "id": 111,
+          "name": "Juventus",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/111.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 401915496,
+      "utcDate": "2026-12-10T17:45Z",
+      "status": "TIMED",
+      "matchday": null,
+      "stage": null,
+      "area": {
+        "id": null,
+        "name": "Europe",
+        "code": "EUR",
+        "flag": null
+      },
+      "competition": {
+        "id": "uefa.europa",
+        "name": "UEFA Europa League",
+        "code": "EL",
+        "type": "CUP",
+        "emblem": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png"
+      },
+      "season": {
+        "id": null,
+        "startDate": "2026-07-01",
+        "endDate": null,
+        "currentMatchday": null
+      },
+      "homeTeam": {
+        "id": 11505,
+        "name": "Jagiellonia Bialystok",
+        "shortName": "Jagiellonia ",
+        "tla": "JAG",
+        "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/11505.png"
+      },
+      "awayTeam": {
+        "id": 384,
+        "name": "Crystal Palace",
+        "shortName": "C Palace",
+        "tla": "CRY",
+        "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png"
+      },
+      "score": {
+        "winner": null,
+        "duration": "REGULAR",
+        "fullTime": {
+          "home": null,
+          "away": null
+        },
+        "halfTime": {
+          "home": null,
+          "away": null
+        },
+        "halftime": {
+          "home": null,
+          "away": null
+        },
+        "fulltime": {
+          "home": null,
+          "away": null
+        },
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      },
+      "referees": [],
+      "app_standings": null,
+      "onde_assistir_br": [
+        "CazéTV"
+      ],
+      "app_broadcast_br": [
+        "CazéTV"
+      ],
+      "fixture": {
+        "id": 401915496,
+        "referee": null,
+        "timezone": "UTC",
+        "date": "2026-12-10T17:45Z",
+        "timestamp": 1796924700,
+        "periods": {
+          "first": null,
+          "second": null
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "city": null
+        },
+        "status": {
+          "long": "Not Started",
+          "short": "NS",
+          "elapsed": null,
+          "extra": null
+        }
+      },
+      "league": {
+        "id": "uefa.europa",
+        "name": "UEFA Europa League",
+        "country": "Europe",
+        "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png",
+        "flag": null,
+        "season": 2026,
+        "round": null,
+        "standings": true
+      },
+      "teams": {
+        "home": {
+          "id": 11505,
+          "name": "Jagiellonia Bialystok",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/11505.png",
+          "winner": null
+        },
+        "away": {
+          "id": 384,
+          "name": "Crystal Palace",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 401915495,
+      "utcDate": "2026-12-10T17:45Z",
+      "status": "TIMED",
+      "matchday": null,
+      "stage": null,
+      "area": {
+        "id": null,
+        "name": "Europe",
+        "code": "EUR",
+        "flag": null
+      },
+      "competition": {
+        "id": "uefa.europa",
+        "name": "UEFA Europa League",
+        "code": "EL",
+        "type": "CUP",
+        "emblem": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png"
+      },
+      "season": {
+        "id": null,
+        "startDate": "2026-07-01",
+        "endDate": null,
+        "currentMatchday": null
+      },
+      "homeTeam": {
+        "id": 176,
+        "name": "Marseille",
+        "shortName": "Marseille",
+        "tla": "OLM",
+        "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/176.png"
+      },
+      "awayTeam": {
+        "id": 85,
+        "name": "Celta Vigo",
+        "shortName": "Celta Vigo",
+        "tla": "CEL",
+        "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/85.png"
+      },
+      "score": {
+        "winner": null,
+        "duration": "REGULAR",
+        "fullTime": {
+          "home": null,
+          "away": null
+        },
+        "halfTime": {
+          "home": null,
+          "away": null
+        },
+        "halftime": {
+          "home": null,
+          "away": null
+        },
+        "fulltime": {
+          "home": null,
+          "away": null
+        },
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      },
+      "referees": [],
+      "app_standings": null,
+      "onde_assistir_br": [
+        "CazéTV"
+      ],
+      "app_broadcast_br": [
+        "CazéTV"
+      ],
+      "fixture": {
+        "id": 401915495,
+        "referee": null,
+        "timezone": "UTC",
+        "date": "2026-12-10T17:45Z",
+        "timestamp": 1796924700,
+        "periods": {
+          "first": null,
+          "second": null
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "city": null
+        },
+        "status": {
+          "long": "Not Started",
+          "short": "NS",
+          "elapsed": null,
+          "extra": null
+        }
+      },
+      "league": {
+        "id": "uefa.europa",
+        "name": "UEFA Europa League",
+        "country": "Europe",
+        "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png",
+        "flag": null,
+        "season": 2026,
+        "round": null,
+        "standings": true
+      },
+      "teams": {
+        "home": {
+          "id": 176,
+          "name": "Marseille",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/176.png",
+          "winner": null
+        },
+        "away": {
+          "id": 85,
+          "name": "Celta Vigo",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/85.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 401915487,
+      "utcDate": "2026-12-10T17:45Z",
+      "status": "TIMED",
+      "matchday": null,
+      "stage": null,
+      "area": {
+        "id": null,
+        "name": "Europe",
+        "code": "EUR",
+        "flag": null
+      },
+      "competition": {
+        "id": "uefa.europa",
+        "name": "UEFA Europa League",
+        "code": "EL",
+        "type": "CUP",
+        "emblem": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png"
+      },
+      "season": {
+        "id": null,
+        "startDate": "2026-07-01",
+        "endDate": null,
+        "currentMatchday": null
+      },
+      "homeTeam": {
+        "id": 3362,
+        "name": "NK Celje",
+        "shortName": "NK Celje",
+        "tla": "NKC",
+        "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/3362.png"
+      },
+      "awayTeam": {
+        "id": 435,
+        "name": "Olympiacos",
+        "shortName": "Olympiacos",
+        "tla": "OLY",
+        "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/435.png"
+      },
+      "score": {
+        "winner": null,
+        "duration": "REGULAR",
+        "fullTime": {
+          "home": null,
+          "away": null
+        },
+        "halfTime": {
+          "home": null,
+          "away": null
+        },
+        "halftime": {
+          "home": null,
+          "away": null
+        },
+        "fulltime": {
+          "home": null,
+          "away": null
+        },
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      },
+      "referees": [],
+      "app_standings": null,
+      "onde_assistir_br": [
+        "CazéTV"
+      ],
+      "app_broadcast_br": [
+        "CazéTV"
+      ],
+      "fixture": {
+        "id": 401915487,
+        "referee": null,
+        "timezone": "UTC",
+        "date": "2026-12-10T17:45Z",
+        "timestamp": 1796924700,
+        "periods": {
+          "first": null,
+          "second": null
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "city": null
+        },
+        "status": {
+          "long": "Not Started",
+          "short": "NS",
+          "elapsed": null,
+          "extra": null
+        }
+      },
+      "league": {
+        "id": "uefa.europa",
+        "name": "UEFA Europa League",
+        "country": "Europe",
+        "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png",
+        "flag": null,
+        "season": 2026,
+        "round": null,
+        "standings": true
+      },
+      "teams": {
+        "home": {
+          "id": 3362,
+          "name": "NK Celje",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3362.png",
+          "winner": null
+        },
+        "away": {
+          "id": 435,
+          "name": "Olympiacos",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/435.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 401915498,
+      "utcDate": "2026-12-10T17:45Z",
+      "status": "TIMED",
+      "matchday": null,
+      "stage": null,
+      "area": {
+        "id": null,
+        "name": "Europe",
+        "code": "EUR",
+        "flag": null
+      },
+      "competition": {
+        "id": "uefa.europa",
+        "name": "UEFA Europa League",
+        "code": "EL",
+        "type": "CUP",
+        "emblem": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png"
+      },
+      "season": {
+        "id": null,
+        "startDate": "2026-07-01",
+        "endDate": null,
+        "currentMatchday": null
+      },
+      "homeTeam": {
+        "id": 617,
+        "name": "Omonia Nicosia",
+        "shortName": "Omonia",
+        "tla": "OMON",
+        "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/617.png"
+      },
+      "awayTeam": {
+        "id": 256,
+        "name": "Celtic",
+        "shortName": "Celtic",
+        "tla": "CEL",
+        "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/256.png"
+      },
+      "score": {
+        "winner": null,
+        "duration": "REGULAR",
+        "fullTime": {
+          "home": null,
+          "away": null
+        },
+        "halfTime": {
+          "home": null,
+          "away": null
+        },
+        "halftime": {
+          "home": null,
+          "away": null
+        },
+        "fulltime": {
+          "home": null,
+          "away": null
+        },
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      },
+      "referees": [],
+      "app_standings": null,
+      "onde_assistir_br": [
+        "CazéTV"
+      ],
+      "app_broadcast_br": [
+        "CazéTV"
+      ],
+      "fixture": {
+        "id": 401915498,
+        "referee": null,
+        "timezone": "UTC",
+        "date": "2026-12-10T17:45Z",
+        "timestamp": 1796924700,
+        "periods": {
+          "first": null,
+          "second": null
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "city": null
+        },
+        "status": {
+          "long": "Not Started",
+          "short": "NS",
+          "elapsed": null,
+          "extra": null
+        }
+      },
+      "league": {
+        "id": "uefa.europa",
+        "name": "UEFA Europa League",
+        "country": "Europe",
+        "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png",
+        "flag": null,
+        "season": 2026,
+        "round": null,
+        "standings": true
+      },
+      "teams": {
+        "home": {
+          "id": 617,
+          "name": "Omonia Nicosia",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/617.png",
+          "winner": null
+        },
+        "away": {
+          "id": 256,
+          "name": "Celtic",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/256.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 401915497,
+      "utcDate": "2026-12-10T17:45Z",
+      "status": "TIMED",
+      "matchday": null,
+      "stage": null,
+      "area": {
+        "id": null,
+        "name": "Europe",
+        "code": "EUR",
+        "flag": null
+      },
+      "competition": {
+        "id": "uefa.europa",
+        "name": "UEFA Europa League",
+        "code": "EL",
+        "type": "CUP",
+        "emblem": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png"
+      },
+      "season": {
+        "id": null,
+        "startDate": "2026-07-01",
+        "endDate": null,
+        "currentMatchday": null
+      },
+      "homeTeam": {
+        "id": 169,
+        "name": "Stade Rennais",
+        "shortName": "Rennes",
+        "tla": "REN",
+        "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/169.png"
+      },
+      "awayTeam": {
+        "id": 597,
+        "name": "Dinamo Zagreb",
+        "shortName": "Dinamo Zagreb",
+        "tla": "DZG",
+        "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/597.png"
+      },
+      "score": {
+        "winner": null,
+        "duration": "REGULAR",
+        "fullTime": {
+          "home": null,
+          "away": null
+        },
+        "halfTime": {
+          "home": null,
+          "away": null
+        },
+        "halftime": {
+          "home": null,
+          "away": null
+        },
+        "fulltime": {
+          "home": null,
+          "away": null
+        },
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      },
+      "referees": [],
+      "app_standings": null,
+      "onde_assistir_br": [
+        "CazéTV"
+      ],
+      "app_broadcast_br": [
+        "CazéTV"
+      ],
+      "fixture": {
+        "id": 401915497,
+        "referee": null,
+        "timezone": "UTC",
+        "date": "2026-12-10T17:45Z",
+        "timestamp": 1796924700,
+        "periods": {
+          "first": null,
+          "second": null
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "city": null
+        },
+        "status": {
+          "long": "Not Started",
+          "short": "NS",
+          "elapsed": null,
+          "extra": null
+        }
+      },
+      "league": {
+        "id": "uefa.europa",
+        "name": "UEFA Europa League",
+        "country": "Europe",
+        "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png",
+        "flag": null,
+        "season": 2026,
+        "round": null,
+        "standings": true
+      },
+      "teams": {
+        "home": {
+          "id": 169,
+          "name": "Stade Rennais",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/169.png",
+          "winner": null
+        },
+        "away": {
+          "id": 597,
+          "name": "Dinamo Zagreb",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/597.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 401915800,
+      "utcDate": "2026-12-10T17:45Z",
+      "status": "TIMED",
+      "matchday": null,
+      "stage": null,
+      "area": {
+        "id": null,
+        "name": "Europe",
+        "code": "EUR",
+        "flag": null
+      },
+      "competition": {
+        "id": "uefa.europa.conf",
+        "name": "UEFA Conference League",
+        "code": "ECL",
+        "type": "CUP",
+        "emblem": "https://a.espncdn.com/i/leaguelogos/soccer/500/20296.png"
+      },
+      "season": {
+        "id": null,
+        "startDate": "2026-07-01",
+        "endDate": null,
+        "currentMatchday": null
+      },
+      "homeTeam": {
+        "id": 909,
+        "name": "F.C. København",
+        "shortName": "København",
+        "tla": "KBH",
+        "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/909.png"
+      },
+      "awayTeam": {
+        "id": 7672,
+        "name": "FC Lugano",
+        "shortName": "FC Lugano",
+        "tla": "LUG",
+        "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/7672.png"
+      },
+      "score": {
+        "winner": null,
+        "duration": "REGULAR",
+        "fullTime": {
+          "home": null,
+          "away": null
+        },
+        "halfTime": {
+          "home": null,
+          "away": null
+        },
+        "halftime": {
+          "home": null,
+          "away": null
+        },
+        "fulltime": {
+          "home": null,
+          "away": null
+        },
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      },
+      "referees": [],
+      "app_standings": null,
+      "onde_assistir_br": [
+        "CazéTV"
+      ],
+      "app_broadcast_br": [
+        "CazéTV"
+      ],
+      "fixture": {
+        "id": 401915800,
+        "referee": null,
+        "timezone": "UTC",
+        "date": "2026-12-10T17:45Z",
+        "timestamp": 1796924700,
+        "periods": {
+          "first": null,
+          "second": null
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "city": null
+        },
+        "status": {
+          "long": "Not Started",
+          "short": "NS",
+          "elapsed": null,
+          "extra": null
+        }
+      },
+      "league": {
+        "id": "uefa.europa.conf",
+        "name": "UEFA Conference League",
+        "country": "Europe",
+        "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/20296.png",
+        "flag": null,
+        "season": 2026,
+        "round": null,
+        "standings": true
+      },
+      "teams": {
+        "home": {
+          "id": 909,
+          "name": "F.C. København",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/909.png",
+          "winner": null
+        },
+        "away": {
+          "id": 7672,
+          "name": "FC Lugano",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7672.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 401915736,
+      "utcDate": "2026-12-10T17:45Z",
+      "status": "TIMED",
+      "matchday": null,
+      "stage": null,
+      "area": {
+        "id": null,
+        "name": "Europe",
+        "code": "EUR",
+        "flag": null
+      },
+      "competition": {
+        "id": "uefa.europa.conf",
+        "name": "UEFA Conference League",
+        "code": "ECL",
+        "type": "CUP",
+        "emblem": "https://a.espncdn.com/i/leaguelogos/soccer/500/20296.png"
+      },
+      "season": {
+        "id": null,
+        "startDate": "2026-07-01",
+        "endDate": null,
+        "currentMatchday": null
+      },
+      "homeTeam": {
+        "id": 2922,
+        "name": "Getafe",
+        "shortName": "Getafe",
+        "tla": "GET",
+        "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/2922.png"
+      },
+      "awayTeam": {
+        "id": 20703,
+        "name": "Inter D'Escaldes",
+        "shortName": "Inter D'Escaldes",
+        "tla": "IDE",
+        "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/20703.png"
+      },
+      "score": {
+        "winner": null,
+        "duration": "REGULAR",
+        "fullTime": {
+          "home": null,
+          "away": null
+        },
+        "halfTime": {
+          "home": null,
+          "away": null
+        },
+        "halftime": {
+          "home": null,
+          "away": null
+        },
+        "fulltime": {
+          "home": null,
+          "away": null
+        },
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      },
+      "referees": [],
+      "app_standings": null,
+      "onde_assistir_br": [
+        "CazéTV"
+      ],
+      "app_broadcast_br": [
+        "CazéTV"
+      ],
+      "fixture": {
+        "id": 401915736,
+        "referee": null,
+        "timezone": "UTC",
+        "date": "2026-12-10T17:45Z",
+        "timestamp": 1796924700,
+        "periods": {
+          "first": null,
+          "second": null
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "city": null
+        },
+        "status": {
+          "long": "Not Started",
+          "short": "NS",
+          "elapsed": null,
+          "extra": null
+        }
+      },
+      "league": {
+        "id": "uefa.europa.conf",
+        "name": "UEFA Conference League",
+        "country": "Europe",
+        "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/20296.png",
+        "flag": null,
+        "season": 2026,
+        "round": null,
+        "standings": true
+      },
+      "teams": {
+        "home": {
+          "id": 2922,
+          "name": "Getafe",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2922.png",
+          "winner": null
+        },
+        "away": {
+          "id": 20703,
+          "name": "Inter D'Escaldes",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/20703.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 401915799,
+      "utcDate": "2026-12-10T17:45Z",
+      "status": "TIMED",
+      "matchday": null,
+      "stage": null,
+      "area": {
+        "id": null,
+        "name": "Europe",
+        "code": "EUR",
+        "flag": null
+      },
+      "competition": {
+        "id": "uefa.europa.conf",
+        "name": "UEFA Conference League",
+        "code": "ECL",
+        "type": "CUP",
+        "emblem": "https://a.espncdn.com/i/leaguelogos/soccer/500/20296.png"
+      },
+      "season": {
+        "id": null,
+        "startDate": "2026-07-01",
+        "endDate": null,
+        "currentMatchday": null
+      },
+      "homeTeam": {
+        "id": 20025,
+        "name": "Iberia 1999",
+        "shortName": "Iberia 1999",
+        "tla": "IBE",
+        "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/20025.png"
+      },
+      "awayTeam": {
+        "id": 2290,
+        "name": "Red Star Belgrade",
+        "shortName": "Red Star",
+        "tla": "RSB",
+        "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/2290.png"
+      },
+      "score": {
+        "winner": null,
+        "duration": "REGULAR",
+        "fullTime": {
+          "home": null,
+          "away": null
+        },
+        "halfTime": {
+          "home": null,
+          "away": null
+        },
+        "halftime": {
+          "home": null,
+          "away": null
+        },
+        "fulltime": {
+          "home": null,
+          "away": null
+        },
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      },
+      "referees": [],
+      "app_standings": null,
+      "onde_assistir_br": [
+        "CazéTV"
+      ],
+      "app_broadcast_br": [
+        "CazéTV"
+      ],
+      "fixture": {
+        "id": 401915799,
+        "referee": null,
+        "timezone": "UTC",
+        "date": "2026-12-10T17:45Z",
+        "timestamp": 1796924700,
+        "periods": {
+          "first": null,
+          "second": null
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "city": null
+        },
+        "status": {
+          "long": "Not Started",
+          "short": "NS",
+          "elapsed": null,
+          "extra": null
+        }
+      },
+      "league": {
+        "id": "uefa.europa.conf",
+        "name": "UEFA Conference League",
+        "country": "Europe",
+        "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/20296.png",
+        "flag": null,
+        "season": 2026,
+        "round": null,
+        "standings": true
+      },
+      "teams": {
+        "home": {
+          "id": 20025,
+          "name": "Iberia 1999",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/20025.png",
+          "winner": null
+        },
+        "away": {
+          "id": 2290,
+          "name": "Red Star Belgrade",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2290.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 401915735,
+      "utcDate": "2026-12-10T17:45Z",
+      "status": "TIMED",
+      "matchday": null,
+      "stage": null,
+      "area": {
+        "id": null,
+        "name": "Europe",
+        "code": "EUR",
+        "flag": null
+      },
+      "competition": {
+        "id": "uefa.europa.conf",
+        "name": "UEFA Conference League",
+        "code": "ECL",
+        "type": "CUP",
+        "emblem": "https://a.espncdn.com/i/leaguelogos/soccer/500/20296.png"
+      },
+      "season": {
+        "id": null,
+        "startDate": "2026-07-01",
+        "endDate": null,
+        "currentMatchday": null
+      },
+      "homeTeam": {
+        "id": 8169,
+        "name": "KuPS Kuopio",
+        "shortName": "KuPS Kuopio",
+        "tla": "KUPS",
+        "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/8169.png"
+      },
+      "awayTeam": {
+        "id": 10834,
+        "name": "CSKA Sofia",
+        "shortName": "CSKA Sofia",
+        "tla": "CSKA",
+        "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/10834.png"
+      },
+      "score": {
+        "winner": null,
+        "duration": "REGULAR",
+        "fullTime": {
+          "home": null,
+          "away": null
+        },
+        "halfTime": {
+          "home": null,
+          "away": null
+        },
+        "halftime": {
+          "home": null,
+          "away": null
+        },
+        "fulltime": {
+          "home": null,
+          "away": null
+        },
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      },
+      "referees": [],
+      "app_standings": null,
+      "onde_assistir_br": [
+        "CazéTV"
+      ],
+      "app_broadcast_br": [
+        "CazéTV"
+      ],
+      "fixture": {
+        "id": 401915735,
+        "referee": null,
+        "timezone": "UTC",
+        "date": "2026-12-10T17:45Z",
+        "timestamp": 1796924700,
+        "periods": {
+          "first": null,
+          "second": null
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "city": null
+        },
+        "status": {
+          "long": "Not Started",
+          "short": "NS",
+          "elapsed": null,
+          "extra": null
+        }
+      },
+      "league": {
+        "id": "uefa.europa.conf",
+        "name": "UEFA Conference League",
+        "country": "Europe",
+        "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/20296.png",
+        "flag": null,
+        "season": 2026,
+        "round": null,
+        "standings": true
+      },
+      "teams": {
+        "home": {
+          "id": 8169,
+          "name": "KuPS Kuopio",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/8169.png",
+          "winner": null
+        },
+        "away": {
+          "id": 10834,
+          "name": "CSKA Sofia",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/10834.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 401915798,
+      "utcDate": "2026-12-10T17:45Z",
+      "status": "TIMED",
+      "matchday": null,
+      "stage": null,
+      "area": {
+        "id": null,
+        "name": "Europe",
+        "code": "EUR",
+        "flag": null
+      },
+      "competition": {
+        "id": "uefa.europa.conf",
+        "name": "UEFA Conference League",
+        "code": "ECL",
+        "type": "CUP",
+        "emblem": "https://a.espncdn.com/i/leaguelogos/soccer/500/20296.png"
+      },
+      "season": {
+        "id": null,
+        "startDate": "2026-07-01",
+        "endDate": null,
+        "currentMatchday": null
+      },
+      "homeTeam": {
+        "id": 17856,
+        "name": "Lincoln Red Imps",
+        "shortName": "Red Imps",
+        "tla": "LRI",
+        "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/17856.png"
+      },
+      "awayTeam": {
+        "id": 572,
+        "name": "FC Midtjylland",
+        "shortName": "Midtjylland",
+        "tla": "MID",
+        "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/572.png"
+      },
+      "score": {
+        "winner": null,
+        "duration": "REGULAR",
+        "fullTime": {
+          "home": null,
+          "away": null
+        },
+        "halfTime": {
+          "home": null,
+          "away": null
+        },
+        "halftime": {
+          "home": null,
+          "away": null
+        },
+        "fulltime": {
+          "home": null,
+          "away": null
+        },
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      },
+      "referees": [],
+      "app_standings": null,
+      "onde_assistir_br": [
+        "CazéTV"
+      ],
+      "app_broadcast_br": [
+        "CazéTV"
+      ],
+      "fixture": {
+        "id": 401915798,
+        "referee": null,
+        "timezone": "UTC",
+        "date": "2026-12-10T17:45Z",
+        "timestamp": 1796924700,
+        "periods": {
+          "first": null,
+          "second": null
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "city": null
+        },
+        "status": {
+          "long": "Not Started",
+          "short": "NS",
+          "elapsed": null,
+          "extra": null
+        }
+      },
+      "league": {
+        "id": "uefa.europa.conf",
+        "name": "UEFA Conference League",
+        "country": "Europe",
+        "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/20296.png",
+        "flag": null,
+        "season": 2026,
+        "round": null,
+        "standings": true
+      },
+      "teams": {
+        "home": {
+          "id": 17856,
+          "name": "Lincoln Red Imps",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/17856.png",
+          "winner": null
+        },
+        "away": {
+          "id": 572,
+          "name": "FC Midtjylland",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/572.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 401915734,
+      "utcDate": "2026-12-10T17:45Z",
+      "status": "TIMED",
+      "matchday": null,
+      "stage": null,
+      "area": {
+        "id": null,
+        "name": "Europe",
+        "code": "EUR",
+        "flag": null
+      },
+      "competition": {
+        "id": "uefa.europa.conf",
+        "name": "UEFA Conference League",
+        "code": "ECL",
+        "type": "CUP",
+        "emblem": "https://a.espncdn.com/i/leaguelogos/soccer/500/20296.png"
+      },
+      "season": {
+        "id": null,
+        "startDate": "2026-07-01",
+        "endDate": null,
+        "currentMatchday": null
+      },
+      "homeTeam": {
+        "id": 19246,
+        "name": "Riga FC",
+        "shortName": "Riga FC",
+        "tla": "RIG",
+        "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/19246.png"
+      },
+      "awayTeam": {
+        "id": 105,
+        "name": "Atalanta",
+        "shortName": "Atalanta",
+        "tla": "ATA",
+        "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/105.png"
+      },
+      "score": {
+        "winner": null,
+        "duration": "REGULAR",
+        "fullTime": {
+          "home": null,
+          "away": null
+        },
+        "halfTime": {
+          "home": null,
+          "away": null
+        },
+        "halftime": {
+          "home": null,
+          "away": null
+        },
+        "fulltime": {
+          "home": null,
+          "away": null
+        },
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      },
+      "referees": [],
+      "app_standings": null,
+      "onde_assistir_br": [
+        "CazéTV"
+      ],
+      "app_broadcast_br": [
+        "CazéTV"
+      ],
+      "fixture": {
+        "id": 401915734,
+        "referee": null,
+        "timezone": "UTC",
+        "date": "2026-12-10T17:45Z",
+        "timestamp": 1796924700,
+        "periods": {
+          "first": null,
+          "second": null
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "city": null
+        },
+        "status": {
+          "long": "Not Started",
+          "short": "NS",
+          "elapsed": null,
+          "extra": null
+        }
+      },
+      "league": {
+        "id": "uefa.europa.conf",
+        "name": "UEFA Conference League",
+        "country": "Europe",
+        "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/20296.png",
+        "flag": null,
+        "season": 2026,
+        "round": null,
+        "standings": true
+      },
+      "teams": {
+        "home": {
+          "id": 19246,
+          "name": "Riga FC",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/19246.png",
+          "winner": null
+        },
+        "away": {
+          "id": 105,
+          "name": "Atalanta",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/105.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 401915733,
+      "utcDate": "2026-12-10T17:45Z",
+      "status": "TIMED",
+      "matchday": null,
+      "stage": null,
+      "area": {
+        "id": null,
+        "name": "Europe",
+        "code": "EUR",
+        "flag": null
+      },
+      "competition": {
+        "id": "uefa.europa.conf",
+        "name": "UEFA Conference League",
+        "code": "ECL",
+        "type": "CUP",
+        "emblem": "https://a.espncdn.com/i/leaguelogos/soccer/500/20296.png"
+      },
+      "season": {
+        "id": null,
+        "startDate": "2026-07-01",
+        "endDate": null,
+        "currentMatchday": null
+      },
+      "homeTeam": {
+        "id": 126,
+        "name": "SC Freiburg",
+        "shortName": "Freiburg",
+        "tla": "SCF",
+        "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/126.png"
+      },
+      "awayTeam": {
+        "id": 443,
+        "name": "Panathinaikos",
+        "shortName": "Panathinaikos",
+        "tla": "PAO",
+        "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/443.png"
+      },
+      "score": {
+        "winner": null,
+        "duration": "REGULAR",
+        "fullTime": {
+          "home": null,
+          "away": null
+        },
+        "halfTime": {
+          "home": null,
+          "away": null
+        },
+        "halftime": {
+          "home": null,
+          "away": null
+        },
+        "fulltime": {
+          "home": null,
+          "away": null
+        },
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      },
+      "referees": [],
+      "app_standings": null,
+      "onde_assistir_br": [
+        "CazéTV"
+      ],
+      "app_broadcast_br": [
+        "CazéTV"
+      ],
+      "fixture": {
+        "id": 401915733,
+        "referee": null,
+        "timezone": "UTC",
+        "date": "2026-12-10T17:45Z",
+        "timestamp": 1796924700,
+        "periods": {
+          "first": null,
+          "second": null
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "city": null
+        },
+        "status": {
+          "long": "Not Started",
+          "short": "NS",
+          "elapsed": null,
+          "extra": null
+        }
+      },
+      "league": {
+        "id": "uefa.europa.conf",
+        "name": "UEFA Conference League",
+        "country": "Europe",
+        "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/20296.png",
+        "flag": null,
+        "season": 2026,
+        "round": null,
+        "standings": true
+      },
+      "teams": {
+        "home": {
+          "id": 126,
+          "name": "SC Freiburg",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/126.png",
+          "winner": null
+        },
+        "away": {
+          "id": 443,
+          "name": "Panathinaikos",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/443.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 401915797,
+      "utcDate": "2026-12-10T17:45Z",
+      "status": "TIMED",
+      "matchday": null,
+      "stage": null,
+      "area": {
+        "id": null,
+        "name": "Europe",
+        "code": "EUR",
+        "flag": null
+      },
+      "competition": {
+        "id": "uefa.europa.conf",
+        "name": "UEFA Conference League",
+        "code": "ECL",
+        "type": "CUP",
+        "emblem": "https://a.espncdn.com/i/leaguelogos/soccer/500/20296.png"
+      },
+      "season": {
+        "id": null,
+        "startDate": "2026-07-01",
+        "endDate": null,
+        "currentMatchday": null
+      },
+      "homeTeam": {
+        "id": 620,
+        "name": "SK Brann",
+        "shortName": "SK Brann",
+        "tla": "SKBR",
+        "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/620.png"
+      },
+      "awayTeam": {
+        "id": 2994,
+        "name": "Braga",
+        "shortName": "Braga",
+        "tla": "SCB",
+        "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/2994.png"
+      },
+      "score": {
+        "winner": null,
+        "duration": "REGULAR",
+        "fullTime": {
+          "home": null,
+          "away": null
+        },
+        "halfTime": {
+          "home": null,
+          "away": null
+        },
+        "halftime": {
+          "home": null,
+          "away": null
+        },
+        "fulltime": {
+          "home": null,
+          "away": null
+        },
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      },
+      "referees": [],
+      "app_standings": null,
+      "onde_assistir_br": [
+        "CazéTV"
+      ],
+      "app_broadcast_br": [
+        "CazéTV"
+      ],
+      "fixture": {
+        "id": 401915797,
+        "referee": null,
+        "timezone": "UTC",
+        "date": "2026-12-10T17:45Z",
+        "timestamp": 1796924700,
+        "periods": {
+          "first": null,
+          "second": null
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "city": null
+        },
+        "status": {
+          "long": "Not Started",
+          "short": "NS",
+          "elapsed": null,
+          "extra": null
+        }
+      },
+      "league": {
+        "id": "uefa.europa.conf",
+        "name": "UEFA Conference League",
+        "country": "Europe",
+        "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/20296.png",
+        "flag": null,
+        "season": 2026,
+        "round": null,
+        "standings": true
+      },
+      "teams": {
+        "home": {
+          "id": 620,
+          "name": "SK Brann",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/620.png",
+          "winner": null
+        },
+        "away": {
+          "id": 2994,
+          "name": "Braga",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2994.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 401915796,
+      "utcDate": "2026-12-10T17:45Z",
+      "status": "TIMED",
+      "matchday": null,
+      "stage": null,
+      "area": {
+        "id": null,
+        "name": "Europe",
+        "code": "EUR",
+        "flag": null
+      },
+      "competition": {
+        "id": "uefa.europa.conf",
+        "name": "UEFA Conference League",
+        "code": "ECL",
+        "type": "CUP",
+        "emblem": "https://a.espncdn.com/i/leaguelogos/soccer/500/20296.png"
+      },
+      "season": {
+        "id": null,
+        "startDate": "2026-07-01",
+        "endDate": null,
+        "currentMatchday": null
+      },
+      "homeTeam": {
+        "id": 997,
+        "name": "Trabzonspor",
+        "shortName": "Trabzonspor",
+        "tla": "TRAB",
+        "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/997.png"
+      },
+      "awayTeam": {
+        "id": 7922,
+        "name": "Jablonec",
+        "shortName": "Jablonec",
+        "tla": "JABL",
+        "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/7922.png"
+      },
+      "score": {
+        "winner": null,
+        "duration": "REGULAR",
+        "fullTime": {
+          "home": null,
+          "away": null
+        },
+        "halfTime": {
+          "home": null,
+          "away": null
+        },
+        "halftime": {
+          "home": null,
+          "away": null
+        },
+        "fulltime": {
+          "home": null,
+          "away": null
+        },
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      },
+      "referees": [],
+      "app_standings": null,
+      "onde_assistir_br": [
+        "CazéTV"
+      ],
+      "app_broadcast_br": [
+        "CazéTV"
+      ],
+      "fixture": {
+        "id": 401915796,
+        "referee": null,
+        "timezone": "UTC",
+        "date": "2026-12-10T17:45Z",
+        "timestamp": 1796924700,
+        "periods": {
+          "first": null,
+          "second": null
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "city": null
+        },
+        "status": {
+          "long": "Not Started",
+          "short": "NS",
+          "elapsed": null,
+          "extra": null
+        }
+      },
+      "league": {
+        "id": "uefa.europa.conf",
+        "name": "UEFA Conference League",
+        "country": "Europe",
+        "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/20296.png",
+        "flag": null,
+        "season": 2026,
+        "round": null,
+        "standings": true
+      },
+      "teams": {
+        "home": {
+          "id": 997,
+          "name": "Trabzonspor",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/997.png",
+          "winner": null
+        },
+        "away": {
+          "id": 7922,
+          "name": "Jablonec",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7922.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 401915493,
+      "utcDate": "2026-12-10T20:00Z",
+      "status": "TIMED",
+      "matchday": null,
+      "stage": null,
+      "area": {
+        "id": null,
+        "name": "Europe",
+        "code": "EUR",
+        "flag": null
+      },
+      "competition": {
+        "id": "uefa.europa",
+        "name": "UEFA Europa League",
+        "code": "EL",
+        "type": "CUP",
+        "emblem": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png"
+      },
+      "season": {
+        "id": null,
+        "startDate": "2026-07-01",
+        "endDate": null,
+        "currentMatchday": null
+      },
+      "homeTeam": {
+        "id": 103,
+        "name": "AC Milan",
+        "shortName": "Milan",
+        "tla": "MIL",
+        "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/103.png"
+      },
+      "awayTeam": {
+        "id": 366,
+        "name": "Sunderland",
+        "shortName": "Sunderland",
+        "tla": "SUN",
+        "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png"
+      },
+      "score": {
+        "winner": null,
+        "duration": "REGULAR",
+        "fullTime": {
+          "home": null,
+          "away": null
+        },
+        "halfTime": {
+          "home": null,
+          "away": null
+        },
+        "halftime": {
+          "home": null,
+          "away": null
+        },
+        "fulltime": {
+          "home": null,
+          "away": null
+        },
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      },
+      "referees": [],
+      "app_standings": null,
+      "onde_assistir_br": [
+        "CazéTV"
+      ],
+      "app_broadcast_br": [
+        "CazéTV"
+      ],
+      "fixture": {
+        "id": 401915493,
+        "referee": null,
+        "timezone": "UTC",
+        "date": "2026-12-10T20:00Z",
+        "timestamp": 1796932800,
+        "periods": {
+          "first": null,
+          "second": null
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "city": null
+        },
+        "status": {
+          "long": "Not Started",
+          "short": "NS",
+          "elapsed": null,
+          "extra": null
+        }
+      },
+      "league": {
+        "id": "uefa.europa",
+        "name": "UEFA Europa League",
+        "country": "Europe",
+        "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png",
+        "flag": null,
+        "season": 2026,
+        "round": null,
+        "standings": true
+      },
+      "teams": {
+        "home": {
+          "id": 103,
+          "name": "AC Milan",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/103.png",
+          "winner": null
+        },
+        "away": {
+          "id": 366,
+          "name": "Sunderland",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 401915488,
+      "utcDate": "2026-12-10T20:00Z",
+      "status": "TIMED",
+      "matchday": null,
+      "stage": null,
+      "area": {
+        "id": null,
+        "name": "Europe",
+        "code": "EUR",
+        "flag": null
+      },
+      "competition": {
+        "id": "uefa.europa",
+        "name": "UEFA Europa League",
+        "code": "EL",
+        "type": "CUP",
+        "emblem": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png"
+      },
+      "season": {
+        "id": null,
+        "startDate": "2026-07-01",
+        "endDate": null,
+        "currentMatchday": null
+      },
+      "homeTeam": {
+        "id": 349,
+        "name": "AFC Bournemouth",
+        "shortName": "Bournemouth",
+        "tla": "BOU",
+        "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png"
+      },
+      "awayTeam": {
+        "id": 11706,
+        "name": "Viktoria Plzen",
+        "shortName": "Viktoria Plzen",
+        "tla": "PLZ",
+        "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/11706.png"
+      },
+      "score": {
+        "winner": null,
+        "duration": "REGULAR",
+        "fullTime": {
+          "home": null,
+          "away": null
+        },
+        "halfTime": {
+          "home": null,
+          "away": null
+        },
+        "halftime": {
+          "home": null,
+          "away": null
+        },
+        "fulltime": {
+          "home": null,
+          "away": null
+        },
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      },
+      "referees": [],
+      "app_standings": null,
+      "onde_assistir_br": [
+        "CazéTV"
+      ],
+      "app_broadcast_br": [
+        "CazéTV"
+      ],
+      "fixture": {
+        "id": 401915488,
+        "referee": null,
+        "timezone": "UTC",
+        "date": "2026-12-10T20:00Z",
+        "timestamp": 1796932800,
+        "periods": {
+          "first": null,
+          "second": null
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "city": null
+        },
+        "status": {
+          "long": "Not Started",
+          "short": "NS",
+          "elapsed": null,
+          "extra": null
+        }
+      },
+      "league": {
+        "id": "uefa.europa",
+        "name": "UEFA Europa League",
+        "country": "Europe",
+        "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png",
+        "flag": null,
+        "season": 2026,
+        "round": null,
+        "standings": true
+      },
+      "teams": {
+        "home": {
+          "id": 349,
+          "name": "AFC Bournemouth",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
+          "winner": null
+        },
+        "away": {
+          "id": 11706,
+          "name": "Viktoria Plzen",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/11706.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 401915492,
+      "utcDate": "2026-12-10T20:00Z",
+      "status": "TIMED",
+      "matchday": null,
+      "stage": null,
+      "area": {
+        "id": null,
+        "name": "Europe",
+        "code": "EUR",
+        "flag": null
+      },
+      "competition": {
+        "id": "uefa.europa",
+        "name": "UEFA Europa League",
+        "code": "EL",
+        "type": "CUP",
+        "emblem": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png"
+      },
+      "season": {
+        "id": null,
+        "startDate": "2026-07-01",
+        "endDate": null,
+        "currentMatchday": null
+      },
+      "homeTeam": {
+        "id": 131,
+        "name": "Bayer Leverkusen",
+        "shortName": "Leverkusen",
+        "tla": "B04",
+        "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/131.png"
+      },
+      "awayTeam": {
+        "id": 1895,
+        "name": "Besiktas",
+        "shortName": "Besiktas",
+        "tla": "BES",
+        "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/1895.png"
+      },
+      "score": {
+        "winner": null,
+        "duration": "REGULAR",
+        "fullTime": {
+          "home": null,
+          "away": null
+        },
+        "halfTime": {
+          "home": null,
+          "away": null
+        },
+        "halftime": {
+          "home": null,
+          "away": null
+        },
+        "fulltime": {
+          "home": null,
+          "away": null
+        },
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      },
+      "referees": [],
+      "app_standings": null,
+      "onde_assistir_br": [
+        "CazéTV"
+      ],
+      "app_broadcast_br": [
+        "CazéTV"
+      ],
+      "fixture": {
+        "id": 401915492,
+        "referee": null,
+        "timezone": "UTC",
+        "date": "2026-12-10T20:00Z",
+        "timestamp": 1796932800,
+        "periods": {
+          "first": null,
+          "second": null
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "city": null
+        },
+        "status": {
+          "long": "Not Started",
+          "short": "NS",
+          "elapsed": null,
+          "extra": null
+        }
+      },
+      "league": {
+        "id": "uefa.europa",
+        "name": "UEFA Europa League",
+        "country": "Europe",
+        "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png",
+        "flag": null,
+        "season": 2026,
+        "round": null,
+        "standings": true
+      },
+      "teams": {
+        "home": {
+          "id": 131,
+          "name": "Bayer Leverkusen",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/131.png",
+          "winner": null
+        },
+        "away": {
+          "id": 1895,
+          "name": "Besiktas",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1895.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 401915491,
+      "utcDate": "2026-12-10T20:00Z",
+      "status": "TIMED",
+      "matchday": null,
+      "stage": null,
+      "area": {
+        "id": null,
+        "name": "Europe",
+        "code": "EUR",
+        "flag": null
+      },
+      "competition": {
+        "id": "uefa.europa",
+        "name": "UEFA Europa League",
+        "code": "EL",
+        "type": "CUP",
+        "emblem": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png"
+      },
+      "season": {
+        "id": null,
+        "startDate": "2026-07-01",
+        "endDate": null,
+        "currentMatchday": null
+      },
+      "homeTeam": {
+        "id": 1929,
+        "name": "Benfica",
+        "shortName": "Benfica",
+        "tla": "SLB",
+        "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/1929.png"
+      },
+      "awayTeam": {
+        "id": 1010,
+        "name": "OFI Crete",
+        "shortName": "OFI Crete",
+        "tla": "OFI",
+        "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/1010.png"
+      },
+      "score": {
+        "winner": null,
+        "duration": "REGULAR",
+        "fullTime": {
+          "home": null,
+          "away": null
+        },
+        "halfTime": {
+          "home": null,
+          "away": null
+        },
+        "halftime": {
+          "home": null,
+          "away": null
+        },
+        "fulltime": {
+          "home": null,
+          "away": null
+        },
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      },
+      "referees": [],
+      "app_standings": null,
+      "onde_assistir_br": [
+        "CazéTV"
+      ],
+      "app_broadcast_br": [
+        "CazéTV"
+      ],
+      "fixture": {
+        "id": 401915491,
+        "referee": null,
+        "timezone": "UTC",
+        "date": "2026-12-10T20:00Z",
+        "timestamp": 1796932800,
+        "periods": {
+          "first": null,
+          "second": null
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "city": null
+        },
+        "status": {
+          "long": "Not Started",
+          "short": "NS",
+          "elapsed": null,
+          "extra": null
+        }
+      },
+      "league": {
+        "id": "uefa.europa",
+        "name": "UEFA Europa League",
+        "country": "Europe",
+        "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png",
+        "flag": null,
+        "season": 2026,
+        "round": null,
+        "standings": true
+      },
+      "teams": {
+        "home": {
+          "id": 1929,
+          "name": "Benfica",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1929.png",
+          "winner": null
+        },
+        "away": {
+          "id": 1010,
+          "name": "OFI Crete",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1010.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 401915486,
+      "utcDate": "2026-12-10T20:00Z",
+      "status": "TIMED",
+      "matchday": null,
+      "stage": null,
+      "area": {
+        "id": null,
+        "name": "Europe",
+        "code": "EUR",
+        "flag": null
+      },
+      "competition": {
+        "id": "uefa.europa",
+        "name": "UEFA Europa League",
+        "code": "EL",
+        "type": "CUP",
+        "emblem": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png"
+      },
+      "season": {
+        "id": null,
+        "startDate": "2026-07-01",
+        "endDate": null,
+        "currentMatchday": null
+      },
+      "homeTeam": {
+        "id": 2990,
+        "name": "Lech Poznan",
+        "shortName": "Lech Poznan",
+        "tla": "LECH",
+        "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/2990.png"
+      },
+      "awayTeam": {
+        "id": 622,
+        "name": "Ferencvaros",
+        "shortName": "Ferencvaros",
+        "tla": "FER",
+        "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/622.png"
+      },
+      "score": {
+        "winner": null,
+        "duration": "REGULAR",
+        "fullTime": {
+          "home": null,
+          "away": null
+        },
+        "halfTime": {
+          "home": null,
+          "away": null
+        },
+        "halftime": {
+          "home": null,
+          "away": null
+        },
+        "fulltime": {
+          "home": null,
+          "away": null
+        },
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      },
+      "referees": [],
+      "app_standings": null,
+      "onde_assistir_br": [
+        "CazéTV"
+      ],
+      "app_broadcast_br": [
+        "CazéTV"
+      ],
+      "fixture": {
+        "id": 401915486,
+        "referee": null,
+        "timezone": "UTC",
+        "date": "2026-12-10T20:00Z",
+        "timestamp": 1796932800,
+        "periods": {
+          "first": null,
+          "second": null
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "city": null
+        },
+        "status": {
+          "long": "Not Started",
+          "short": "NS",
+          "elapsed": null,
+          "extra": null
+        }
+      },
+      "league": {
+        "id": "uefa.europa",
+        "name": "UEFA Europa League",
+        "country": "Europe",
+        "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png",
+        "flag": null,
+        "season": 2026,
+        "round": null,
+        "standings": true
+      },
+      "teams": {
+        "home": {
+          "id": 2990,
+          "name": "Lech Poznan",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2990.png",
+          "winner": null
+        },
+        "away": {
+          "id": 622,
+          "name": "Ferencvaros",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/622.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 401915510,
+      "utcDate": "2026-12-10T20:00Z",
+      "status": "TIMED",
+      "matchday": null,
+      "stage": null,
+      "area": {
+        "id": null,
+        "name": "Europe",
+        "code": "EUR",
+        "flag": null
+      },
+      "competition": {
+        "id": "uefa.europa",
+        "name": "UEFA Europa League",
+        "code": "EL",
+        "type": "CUP",
+        "emblem": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png"
+      },
+      "season": {
+        "id": null,
+        "startDate": "2026-07-01",
+        "endDate": null,
+        "currentMatchday": null
+      },
+      "homeTeam": {
+        "id": 490,
+        "name": "Levski Sofia",
+        "shortName": "Levski Sofia",
+        "tla": "LEV",
+        "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/490.png"
+      },
+      "awayTeam": {
+        "id": 987,
+        "name": "Lillestrom",
+        "shortName": "Lillestrom",
+        "tla": "LSK",
+        "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/987.png"
+      },
+      "score": {
+        "winner": null,
+        "duration": "REGULAR",
+        "fullTime": {
+          "home": null,
+          "away": null
+        },
+        "halfTime": {
+          "home": null,
+          "away": null
+        },
+        "halftime": {
+          "home": null,
+          "away": null
+        },
+        "fulltime": {
+          "home": null,
+          "away": null
+        },
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      },
+      "referees": [],
+      "app_standings": null,
+      "onde_assistir_br": [
+        "CazéTV"
+      ],
+      "app_broadcast_br": [
+        "CazéTV"
+      ],
+      "fixture": {
+        "id": 401915510,
+        "referee": null,
+        "timezone": "UTC",
+        "date": "2026-12-10T20:00Z",
+        "timestamp": 1796932800,
+        "periods": {
+          "first": null,
+          "second": null
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "city": null
+        },
+        "status": {
+          "long": "Not Started",
+          "short": "NS",
+          "elapsed": null,
+          "extra": null
+        }
+      },
+      "league": {
+        "id": "uefa.europa",
+        "name": "UEFA Europa League",
+        "country": "Europe",
+        "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png",
+        "flag": null,
+        "season": 2026,
+        "round": null,
+        "standings": true
+      },
+      "teams": {
+        "home": {
+          "id": 490,
+          "name": "Levski Sofia",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/490.png",
+          "winner": null
+        },
+        "away": {
+          "id": 987,
+          "name": "Lillestrom",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/987.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 401915485,
+      "utcDate": "2026-12-10T20:00Z",
+      "status": "TIMED",
+      "matchday": null,
+      "stage": null,
+      "area": {
+        "id": null,
+        "name": "Europe",
+        "code": "EUR",
+        "flag": null
+      },
+      "competition": {
+        "id": "uefa.europa",
+        "name": "UEFA Europa League",
+        "code": "EL",
+        "type": "CUP",
+        "emblem": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png"
+      },
+      "season": {
+        "id": null,
+        "startDate": "2026-07-01",
+        "endDate": null,
+        "currentMatchday": null
+      },
+      "homeTeam": {
+        "id": 167,
+        "name": "Lyon",
+        "shortName": "Lyon",
+        "tla": "LYON",
+        "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/167.png"
+      },
+      "awayTeam": {
+        "id": 5807,
+        "name": "Union St.-Gilloise",
+        "shortName": "Union SG",
+        "tla": "USG",
+        "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/5807.png"
+      },
+      "score": {
+        "winner": null,
+        "duration": "REGULAR",
+        "fullTime": {
+          "home": null,
+          "away": null
+        },
+        "halfTime": {
+          "home": null,
+          "away": null
+        },
+        "halftime": {
+          "home": null,
+          "away": null
+        },
+        "fulltime": {
+          "home": null,
+          "away": null
+        },
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      },
+      "referees": [],
+      "app_standings": null,
+      "onde_assistir_br": [
+        "CazéTV"
+      ],
+      "app_broadcast_br": [
+        "CazéTV"
+      ],
+      "fixture": {
+        "id": 401915485,
+        "referee": null,
+        "timezone": "UTC",
+        "date": "2026-12-10T20:00Z",
+        "timestamp": 1796932800,
+        "periods": {
+          "first": null,
+          "second": null
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "city": null
+        },
+        "status": {
+          "long": "Not Started",
+          "short": "NS",
+          "elapsed": null,
+          "extra": null
+        }
+      },
+      "league": {
+        "id": "uefa.europa",
+        "name": "UEFA Europa League",
+        "country": "Europe",
+        "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png",
+        "flag": null,
+        "season": 2026,
+        "round": null,
+        "standings": true
+      },
+      "teams": {
+        "home": {
+          "id": 167,
+          "name": "Lyon",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/167.png",
+          "winner": null
+        },
+        "away": {
+          "id": 5807,
+          "name": "Union St.-Gilloise",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/5807.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 401915489,
+      "utcDate": "2026-12-10T20:00Z",
+      "status": "TIMED",
+      "matchday": null,
+      "stage": null,
+      "area": {
+        "id": null,
+        "name": "Europe",
+        "code": "EUR",
+        "flag": null
+      },
+      "competition": {
+        "id": "uefa.europa",
+        "name": "UEFA Europa League",
+        "code": "EL",
+        "type": "CUP",
+        "emblem": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png"
+      },
+      "season": {
+        "id": null,
+        "startDate": "2026-07-01",
+        "endDate": null,
+        "currentMatchday": null
+      },
+      "homeTeam": {
+        "id": 2790,
+        "name": "RB Salzburg",
+        "shortName": "RB Salzburg",
+        "tla": "SLZ",
+        "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/2790.png"
+      },
+      "awayTeam": {
+        "id": 433,
+        "name": "Sparta Prague",
+        "shortName": "Sparta",
+        "tla": "SPP",
+        "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/433.png"
+      },
+      "score": {
+        "winner": null,
+        "duration": "REGULAR",
+        "fullTime": {
+          "home": null,
+          "away": null
+        },
+        "halfTime": {
+          "home": null,
+          "away": null
+        },
+        "halftime": {
+          "home": null,
+          "away": null
+        },
+        "fulltime": {
+          "home": null,
+          "away": null
+        },
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      },
+      "referees": [],
+      "app_standings": null,
+      "onde_assistir_br": [
+        "CazéTV"
+      ],
+      "app_broadcast_br": [
+        "CazéTV"
+      ],
+      "fixture": {
+        "id": 401915489,
+        "referee": null,
+        "timezone": "UTC",
+        "date": "2026-12-10T20:00Z",
+        "timestamp": 1796932800,
+        "periods": {
+          "first": null,
+          "second": null
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "city": null
+        },
+        "status": {
+          "long": "Not Started",
+          "short": "NS",
+          "elapsed": null,
+          "extra": null
+        }
+      },
+      "league": {
+        "id": "uefa.europa",
+        "name": "UEFA Europa League",
+        "country": "Europe",
+        "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png",
+        "flag": null,
+        "season": 2026,
+        "round": null,
+        "standings": true
+      },
+      "teams": {
+        "home": {
+          "id": 2790,
+          "name": "RB Salzburg",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2790.png",
+          "winner": null
+        },
+        "away": {
+          "id": 433,
+          "name": "Sparta Prague",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/433.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 401915490,
+      "utcDate": "2026-12-10T20:00Z",
+      "status": "TIMED",
+      "matchday": null,
+      "stage": null,
+      "area": {
+        "id": null,
+        "name": "Europe",
+        "code": "EUR",
+        "flag": null
+      },
+      "competition": {
+        "id": "uefa.europa",
+        "name": "UEFA Europa League",
+        "code": "EL",
+        "type": "CUP",
+        "emblem": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png"
+      },
+      "season": {
+        "id": null,
+        "startDate": "2026-07-01",
+        "endDate": null,
+        "currentMatchday": null
+      },
+      "homeTeam": {
+        "id": 89,
+        "name": "Real Sociedad",
+        "shortName": "Real Sociedad",
+        "tla": "RSO",
+        "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png"
+      },
+      "awayTeam": {
+        "id": 21615,
+        "name": "Torreense",
+        "shortName": "Torreense",
+        "tla": "TOR",
+        "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/21615.png"
+      },
+      "score": {
+        "winner": null,
+        "duration": "REGULAR",
+        "fullTime": {
+          "home": null,
+          "away": null
+        },
+        "halfTime": {
+          "home": null,
+          "away": null
+        },
+        "halftime": {
+          "home": null,
+          "away": null
+        },
+        "fulltime": {
+          "home": null,
+          "away": null
+        },
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      },
+      "referees": [],
+      "app_standings": null,
+      "onde_assistir_br": [
+        "CazéTV"
+      ],
+      "app_broadcast_br": [
+        "CazéTV"
+      ],
+      "fixture": {
+        "id": 401915490,
+        "referee": null,
+        "timezone": "UTC",
+        "date": "2026-12-10T20:00Z",
+        "timestamp": 1796932800,
+        "periods": {
+          "first": null,
+          "second": null
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "city": null
+        },
+        "status": {
+          "long": "Not Started",
+          "short": "NS",
+          "elapsed": null,
+          "extra": null
+        }
+      },
+      "league": {
+        "id": "uefa.europa",
+        "name": "UEFA Europa League",
+        "country": "Europe",
+        "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png",
+        "flag": null,
+        "season": 2026,
+        "round": null,
+        "standings": true
+      },
+      "teams": {
+        "home": {
+          "id": 89,
+          "name": "Real Sociedad",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
+          "winner": null
+        },
+        "away": {
+          "id": 21615,
+          "name": "Torreense",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21615.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 401915795,
+      "utcDate": "2026-12-10T20:00Z",
+      "status": "TIMED",
+      "matchday": null,
+      "stage": null,
+      "area": {
+        "id": null,
+        "name": "Europe",
+        "code": "EUR",
+        "flag": null
+      },
+      "competition": {
+        "id": "uefa.europa.conf",
+        "name": "UEFA Conference League",
+        "code": "ECL",
+        "type": "CUP",
+        "emblem": "https://a.espncdn.com/i/leaguelogos/soccer/500/20296.png"
+      },
+      "season": {
+        "id": null,
+        "startDate": "2026-07-01",
+        "endDate": null,
+        "currentMatchday": null
+      },
+      "homeTeam": {
+        "id": 7853,
+        "name": "AGF",
+        "shortName": "AGF",
+        "tla": "AGF",
+        "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/7853.png"
+      },
+      "awayTeam": {
+        "id": 152,
+        "name": "FC Twente",
+        "shortName": "FC Twente",
+        "tla": "TWE",
+        "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/152.png"
+      },
+      "score": {
+        "winner": null,
+        "duration": "REGULAR",
+        "fullTime": {
+          "home": null,
+          "away": null
+        },
+        "halfTime": {
+          "home": null,
+          "away": null
+        },
+        "halftime": {
+          "home": null,
+          "away": null
+        },
+        "fulltime": {
+          "home": null,
+          "away": null
+        },
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      },
+      "referees": [],
+      "app_standings": null,
+      "onde_assistir_br": [
+        "CazéTV"
+      ],
+      "app_broadcast_br": [
+        "CazéTV"
+      ],
+      "fixture": {
+        "id": 401915795,
+        "referee": null,
+        "timezone": "UTC",
+        "date": "2026-12-10T20:00Z",
+        "timestamp": 1796932800,
+        "periods": {
+          "first": null,
+          "second": null
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "city": null
+        },
+        "status": {
+          "long": "Not Started",
+          "short": "NS",
+          "elapsed": null,
+          "extra": null
+        }
+      },
+      "league": {
+        "id": "uefa.europa.conf",
+        "name": "UEFA Conference League",
+        "country": "Europe",
+        "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/20296.png",
+        "flag": null,
+        "season": 2026,
+        "round": null,
+        "standings": true
+      },
+      "teams": {
+        "home": {
+          "id": 7853,
+          "name": "AGF",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7853.png",
+          "winner": null
+        },
+        "away": {
+          "id": 152,
+          "name": "FC Twente",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/152.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 401915732,
+      "utcDate": "2026-12-10T20:00Z",
+      "status": "TIMED",
+      "matchday": null,
+      "stage": null,
+      "area": {
+        "id": null,
+        "name": "Europe",
+        "code": "EUR",
+        "flag": null
+      },
+      "competition": {
+        "id": "uefa.europa.conf",
+        "name": "UEFA Conference League",
+        "code": "ECL",
+        "type": "CUP",
+        "emblem": "https://a.espncdn.com/i/leaguelogos/soccer/500/20296.png"
+      },
+      "season": {
+        "id": null,
+        "startDate": "2026-07-01",
+        "endDate": null,
+        "currentMatchday": null
+      },
+      "homeTeam": {
+        "id": 331,
+        "name": "Brighton & Hove Albion",
+        "shortName": "Brighton",
+        "tla": "BHA",
+        "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png"
+      },
+      "awayTeam": {
+        "id": 174,
+        "name": "AS Monaco",
+        "shortName": "Monaco",
+        "tla": "MON",
+        "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/174.png"
+      },
+      "score": {
+        "winner": null,
+        "duration": "REGULAR",
+        "fullTime": {
+          "home": null,
+          "away": null
+        },
+        "halfTime": {
+          "home": null,
+          "away": null
+        },
+        "halftime": {
+          "home": null,
+          "away": null
+        },
+        "fulltime": {
+          "home": null,
+          "away": null
+        },
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      },
+      "referees": [],
+      "app_standings": null,
+      "onde_assistir_br": [
+        "CazéTV"
+      ],
+      "app_broadcast_br": [
+        "CazéTV"
+      ],
+      "fixture": {
+        "id": 401915732,
+        "referee": null,
+        "timezone": "UTC",
+        "date": "2026-12-10T20:00Z",
+        "timestamp": 1796932800,
+        "periods": {
+          "first": null,
+          "second": null
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "city": null
+        },
+        "status": {
+          "long": "Not Started",
+          "short": "NS",
+          "elapsed": null,
+          "extra": null
+        }
+      },
+      "league": {
+        "id": "uefa.europa.conf",
+        "name": "UEFA Conference League",
+        "country": "Europe",
+        "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/20296.png",
+        "flag": null,
+        "season": 2026,
+        "round": null,
+        "standings": true
+      },
+      "teams": {
+        "home": {
+          "id": 331,
+          "name": "Brighton & Hove Albion",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
+          "winner": null
+        },
+        "away": {
+          "id": 174,
+          "name": "AS Monaco",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/174.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 401915629,
+      "utcDate": "2026-12-10T20:00Z",
+      "status": "TIMED",
+      "matchday": null,
+      "stage": null,
+      "area": {
+        "id": null,
+        "name": "Europe",
+        "code": "EUR",
+        "flag": null
+      },
+      "competition": {
+        "id": "uefa.europa.conf",
+        "name": "UEFA Conference League",
+        "code": "ECL",
+        "type": "CUP",
+        "emblem": "https://a.espncdn.com/i/leaguelogos/soccer/500/20296.png"
+      },
+      "season": {
+        "id": null,
+        "startDate": "2026-07-01",
+        "endDate": null,
+        "currentMatchday": null
+      },
+      "homeTeam": {
+        "id": 21943,
+        "name": "Egnatia",
+        "shortName": "Egnatia",
+        "tla": "EGN",
+        "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/21943.png"
+      },
+      "awayTeam": {
+        "id": 20028,
+        "name": "Kauno Zalgiris",
+        "shortName": "Kauno Zalgiris",
+        "tla": "ZAL",
+        "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/20028.png"
+      },
+      "score": {
+        "winner": null,
+        "duration": "REGULAR",
+        "fullTime": {
+          "home": null,
+          "away": null
+        },
+        "halfTime": {
+          "home": null,
+          "away": null
+        },
+        "halftime": {
+          "home": null,
+          "away": null
+        },
+        "fulltime": {
+          "home": null,
+          "away": null
+        },
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      },
+      "referees": [],
+      "app_standings": null,
+      "onde_assistir_br": [
+        "CazéTV"
+      ],
+      "app_broadcast_br": [
+        "CazéTV"
+      ],
+      "fixture": {
+        "id": 401915629,
+        "referee": null,
+        "timezone": "UTC",
+        "date": "2026-12-10T20:00Z",
+        "timestamp": 1796932800,
+        "periods": {
+          "first": null,
+          "second": null
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "city": null
+        },
+        "status": {
+          "long": "Not Started",
+          "short": "NS",
+          "elapsed": null,
+          "extra": null
+        }
+      },
+      "league": {
+        "id": "uefa.europa.conf",
+        "name": "UEFA Conference League",
+        "country": "Europe",
+        "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/20296.png",
+        "flag": null,
+        "season": 2026,
+        "round": null,
+        "standings": true
+      },
+      "teams": {
+        "home": {
+          "id": 21943,
+          "name": "Egnatia",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21943.png",
+          "winner": null
+        },
+        "away": {
+          "id": 20028,
+          "name": "Kauno Zalgiris",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/20028.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 401915794,
+      "utcDate": "2026-12-10T20:00Z",
+      "status": "TIMED",
+      "matchday": null,
+      "stage": null,
+      "area": {
+        "id": null,
+        "name": "Europe",
+        "code": "EUR",
+        "flag": null
+      },
+      "competition": {
+        "id": "uefa.europa.conf",
+        "name": "UEFA Conference League",
+        "code": "ECL",
+        "type": "CUP",
+        "emblem": "https://a.espncdn.com/i/leaguelogos/soccer/500/20296.png"
+      },
+      "season": {
+        "id": null,
+        "startDate": "2026-07-01",
+        "endDate": null,
+        "currentMatchday": null
+      },
+      "homeTeam": {
+        "id": 3024,
+        "name": "FC Thun",
+        "shortName": "FC Thun",
+        "tla": "THUN",
+        "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/3024.png"
+      },
+      "awayTeam": {
+        "id": 3611,
+        "name": "KAA Gent",
+        "shortName": "KAA Gent",
+        "tla": "GENT",
+        "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/3611.png"
+      },
+      "score": {
+        "winner": null,
+        "duration": "REGULAR",
+        "fullTime": {
+          "home": null,
+          "away": null
+        },
+        "halfTime": {
+          "home": null,
+          "away": null
+        },
+        "halftime": {
+          "home": null,
+          "away": null
+        },
+        "fulltime": {
+          "home": null,
+          "away": null
+        },
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      },
+      "referees": [],
+      "app_standings": null,
+      "onde_assistir_br": [
+        "CazéTV"
+      ],
+      "app_broadcast_br": [
+        "CazéTV"
+      ],
+      "fixture": {
+        "id": 401915794,
+        "referee": null,
+        "timezone": "UTC",
+        "date": "2026-12-10T20:00Z",
+        "timestamp": 1796932800,
+        "periods": {
+          "first": null,
+          "second": null
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "city": null
+        },
+        "status": {
+          "long": "Not Started",
+          "short": "NS",
+          "elapsed": null,
+          "extra": null
+        }
+      },
+      "league": {
+        "id": "uefa.europa.conf",
+        "name": "UEFA Conference League",
+        "country": "Europe",
+        "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/20296.png",
+        "flag": null,
+        "season": 2026,
+        "round": null,
+        "standings": true
+      },
+      "teams": {
+        "home": {
+          "id": 3024,
+          "name": "FC Thun",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3024.png",
+          "winner": null
+        },
+        "away": {
+          "id": 3611,
+          "name": "KAA Gent",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3611.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 401915792,
+      "utcDate": "2026-12-10T20:00Z",
+      "status": "TIMED",
+      "matchday": null,
+      "stage": null,
+      "area": {
+        "id": null,
+        "name": "Europe",
+        "code": "EUR",
+        "flag": null
+      },
+      "competition": {
+        "id": "uefa.europa.conf",
+        "name": "UEFA Conference League",
+        "code": "ECL",
+        "type": "CUP",
+        "emblem": "https://a.espncdn.com/i/leaguelogos/soccer/500/20296.png"
+      },
+      "season": {
+        "id": null,
+        "startDate": "2026-07-01",
+        "endDate": null,
+        "currentMatchday": null
+      },
+      "homeTeam": {
+        "id": 489,
+        "name": "Hajduk Split",
+        "shortName": "Hajduk Split",
+        "tla": "HAJ",
+        "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/489.png"
+      },
+      "awayTeam": {
+        "id": 3101,
+        "name": "FC Nordsjælland",
+        "shortName": "Nordsjælland",
+        "tla": "FCN",
+        "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/3101.png"
+      },
+      "score": {
+        "winner": null,
+        "duration": "REGULAR",
+        "fullTime": {
+          "home": null,
+          "away": null
+        },
+        "halfTime": {
+          "home": null,
+          "away": null
+        },
+        "halftime": {
+          "home": null,
+          "away": null
+        },
+        "fulltime": {
+          "home": null,
+          "away": null
+        },
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      },
+      "referees": [],
+      "app_standings": null,
+      "onde_assistir_br": [
+        "CazéTV"
+      ],
+      "app_broadcast_br": [
+        "CazéTV"
+      ],
+      "fixture": {
+        "id": 401915792,
+        "referee": null,
+        "timezone": "UTC",
+        "date": "2026-12-10T20:00Z",
+        "timestamp": 1796932800,
+        "periods": {
+          "first": null,
+          "second": null
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "city": null
+        },
+        "status": {
+          "long": "Not Started",
+          "short": "NS",
+          "elapsed": null,
+          "extra": null
+        }
+      },
+      "league": {
+        "id": "uefa.europa.conf",
+        "name": "UEFA Conference League",
+        "country": "Europe",
+        "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/20296.png",
+        "flag": null,
+        "season": 2026,
+        "round": null,
+        "standings": true
+      },
+      "teams": {
+        "home": {
+          "id": 489,
+          "name": "Hajduk Split",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/489.png",
+          "winner": null
+        },
+        "away": {
+          "id": 3101,
+          "name": "FC Nordsjælland",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3101.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 401915793,
+      "utcDate": "2026-12-10T20:00Z",
+      "status": "TIMED",
+      "matchday": null,
+      "stage": null,
+      "area": {
+        "id": null,
+        "name": "Europe",
+        "code": "EUR",
+        "flag": null
+      },
+      "competition": {
+        "id": "uefa.europa.conf",
+        "name": "UEFA Conference League",
+        "code": "ECL",
+        "type": "CUP",
+        "emblem": "https://a.espncdn.com/i/leaguelogos/soccer/500/20296.png"
+      },
+      "season": {
+        "id": null,
+        "startDate": "2026-07-01",
+        "endDate": null,
+        "currentMatchday": null
+      },
+      "homeTeam": {
+        "id": 262,
+        "name": "Heart of Midlothian",
+        "shortName": "Hearts",
+        "tla": "HOM",
+        "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/262.png"
+      },
+      "awayTeam": {
+        "id": 20710,
+        "name": "Borac Banja Luka",
+        "shortName": "Borac",
+        "tla": "BBL",
+        "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/20710.png"
+      },
+      "score": {
+        "winner": null,
+        "duration": "REGULAR",
+        "fullTime": {
+          "home": null,
+          "away": null
+        },
+        "halfTime": {
+          "home": null,
+          "away": null
+        },
+        "halftime": {
+          "home": null,
+          "away": null
+        },
+        "fulltime": {
+          "home": null,
+          "away": null
+        },
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      },
+      "referees": [],
+      "app_standings": null,
+      "onde_assistir_br": [
+        "CazéTV"
+      ],
+      "app_broadcast_br": [
+        "CazéTV"
+      ],
+      "fixture": {
+        "id": 401915793,
+        "referee": null,
+        "timezone": "UTC",
+        "date": "2026-12-10T20:00Z",
+        "timestamp": 1796932800,
+        "periods": {
+          "first": null,
+          "second": null
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "city": null
+        },
+        "status": {
+          "long": "Not Started",
+          "short": "NS",
+          "elapsed": null,
+          "extra": null
+        }
+      },
+      "league": {
+        "id": "uefa.europa.conf",
+        "name": "UEFA Conference League",
+        "country": "Europe",
+        "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/20296.png",
+        "flag": null,
+        "season": 2026,
+        "round": null,
+        "standings": true
+      },
+      "teams": {
+        "home": {
+          "id": 262,
+          "name": "Heart of Midlothian",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/262.png",
+          "winner": null
+        },
+        "away": {
+          "id": 20710,
+          "name": "Borac Banja Luka",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/20710.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 401915628,
+      "utcDate": "2026-12-10T20:00Z",
+      "status": "TIMED",
+      "matchday": null,
+      "stage": null,
+      "area": {
+        "id": null,
+        "name": "Europe",
+        "code": "EUR",
+        "flag": null
+      },
+      "competition": {
+        "id": "uefa.europa.conf",
+        "name": "UEFA Conference League",
+        "code": "ECL",
+        "type": "CUP",
+        "emblem": "https://a.espncdn.com/i/leaguelogos/soccer/500/20296.png"
+      },
+      "season": {
+        "id": null,
+        "startDate": "2026-07-01",
+        "endDate": null,
+        "currentMatchday": null
+      },
+      "homeTeam": {
+        "id": 20301,
+        "name": "Mjällby AIF",
+        "shortName": "Mjällby",
+        "tla": "MJA",
+        "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/20301.png"
+      },
+      "awayTeam": {
+        "id": 22281,
+        "name": "Pafos",
+        "shortName": "Pafos",
+        "tla": "PAF",
+        "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/22281.png"
+      },
+      "score": {
+        "winner": null,
+        "duration": "REGULAR",
+        "fullTime": {
+          "home": null,
+          "away": null
+        },
+        "halfTime": {
+          "home": null,
+          "away": null
+        },
+        "halftime": {
+          "home": null,
+          "away": null
+        },
+        "fulltime": {
+          "home": null,
+          "away": null
+        },
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      },
+      "referees": [],
+      "app_standings": null,
+      "onde_assistir_br": [
+        "CazéTV"
+      ],
+      "app_broadcast_br": [
+        "CazéTV"
+      ],
+      "fixture": {
+        "id": 401915628,
+        "referee": null,
+        "timezone": "UTC",
+        "date": "2026-12-10T20:00Z",
+        "timestamp": 1796932800,
+        "periods": {
+          "first": null,
+          "second": null
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "city": null
+        },
+        "status": {
+          "long": "Not Started",
+          "short": "NS",
+          "elapsed": null,
+          "extra": null
+        }
+      },
+      "league": {
+        "id": "uefa.europa.conf",
+        "name": "UEFA Conference League",
+        "country": "Europe",
+        "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/20296.png",
+        "flag": null,
+        "season": 2026,
+        "round": null,
+        "standings": true
+      },
+      "teams": {
+        "home": {
+          "id": 20301,
+          "name": "Mjällby AIF",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/20301.png",
+          "winner": null
+        },
+        "away": {
+          "id": 22281,
+          "name": "Pafos",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/22281.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 401915630,
+      "utcDate": "2026-12-10T20:00Z",
+      "status": "TIMED",
+      "matchday": null,
+      "stage": null,
+      "area": {
+        "id": null,
+        "name": "Europe",
+        "code": "EUR",
+        "flag": null
+      },
+      "competition": {
+        "id": "uefa.europa.conf",
+        "name": "UEFA Conference League",
+        "code": "ECL",
+        "type": "CUP",
+        "emblem": "https://a.espncdn.com/i/leaguelogos/soccer/500/20296.png"
+      },
+      "season": {
+        "id": null,
+        "startDate": "2026-07-01",
+        "endDate": null,
+        "currentMatchday": null
+      },
+      "homeTeam": {
+        "id": 936,
+        "name": "Sint-Truidense",
+        "shortName": "Sint-Truidense",
+        "tla": "STVV",
+        "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/936.png"
+      },
+      "awayTeam": {
+        "id": 139,
+        "name": "Ajax Amsterdam",
+        "shortName": "Ajax",
+        "tla": "AJA",
+        "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/139.png"
+      },
+      "score": {
+        "winner": null,
+        "duration": "REGULAR",
+        "fullTime": {
+          "home": null,
+          "away": null
+        },
+        "halfTime": {
+          "home": null,
+          "away": null
+        },
+        "halftime": {
+          "home": null,
+          "away": null
+        },
+        "fulltime": {
+          "home": null,
+          "away": null
+        },
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      },
+      "referees": [],
+      "app_standings": null,
+      "onde_assistir_br": [
+        "CazéTV"
+      ],
+      "app_broadcast_br": [
+        "CazéTV"
+      ],
+      "fixture": {
+        "id": 401915630,
+        "referee": null,
+        "timezone": "UTC",
+        "date": "2026-12-10T20:00Z",
+        "timestamp": 1796932800,
+        "periods": {
+          "first": null,
+          "second": null
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "city": null
+        },
+        "status": {
+          "long": "Not Started",
+          "short": "NS",
+          "elapsed": null,
+          "extra": null
+        }
+      },
+      "league": {
+        "id": "uefa.europa.conf",
+        "name": "UEFA Conference League",
+        "country": "Europe",
+        "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/20296.png",
+        "flag": null,
+        "season": 2026,
+        "round": null,
+        "standings": true
+      },
+      "teams": {
+        "home": {
+          "id": 936,
+          "name": "Sint-Truidense",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/936.png",
+          "winner": null
+        },
+        "away": {
+          "id": 139,
+          "name": "Ajax Amsterdam",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/139.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      }
+    }
+  ],
+  "updated_at": "2026-12-10T08:52:41.877Z"
 }
