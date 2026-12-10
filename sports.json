@@ -23,11 +23,11 @@
       },
       "id": 401915737,
       "utcDate": "2026-12-10T15:30:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "matchday": 6,
       "stage": "LEAGUE_STAGE",
       "group": null,
-      "lastUpdated": "2026-12-10T09:03:49Z",
+      "lastUpdated": "2026-12-10T19:42:04Z",
       "homeTeam": {
         "id": 2528,
         "name": "Kairat Almaty",
@@ -43,11 +43,11 @@
         "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/8089.png"
       },
       "score": {
-        "winner": null,
+        "winner": "AWAY_TEAM",
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 3
         },
         "halfTime": {
           "home": null,
@@ -58,8 +58,8 @@
           "away": null
         },
         "fulltime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 3
         },
         "extratime": {
           "home": null,
@@ -129,8 +129,8 @@
           "city": null
         },
         "status": {
-          "long": "Not Started",
-          "short": "NS",
+          "long": "Match Finished",
+          "short": "FT",
           "elapsed": null,
           "extra": null
         }
@@ -150,18 +150,18 @@
           "id": 2528,
           "name": "Kairat Almaty",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2528.png",
-          "winner": null
+          "winner": false
         },
         "away": {
           "id": 8089,
           "name": "Universitatea Craiova",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/8089.png",
-          "winner": null
+          "winner": true
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 3
       }
     },
     {
@@ -187,11 +187,11 @@
       },
       "id": 401915511,
       "utcDate": "2026-12-10T17:45:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "matchday": 6,
       "stage": "LEAGUE_STAGE",
       "group": null,
-      "lastUpdated": "2026-12-10T09:03:49Z",
+      "lastUpdated": "2026-12-10T19:42:04Z",
       "homeTeam": {
         "id": 441,
         "name": "Anderlecht",
@@ -207,11 +207,11 @@
         "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/7911.png"
       },
       "score": {
-        "winner": null,
+        "winner": "AWAY_TEAM",
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 4
         },
         "halfTime": {
           "home": null,
@@ -222,8 +222,8 @@
           "away": null
         },
         "fulltime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 4
         },
         "extratime": {
           "home": null,
@@ -293,8 +293,8 @@
           "city": null
         },
         "status": {
-          "long": "Not Started",
-          "short": "NS",
+          "long": "Match Finished",
+          "short": "FT",
           "elapsed": null,
           "extra": null
         }
@@ -314,18 +314,18 @@
           "id": 441,
           "name": "Anderlecht",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/441.png",
-          "winner": null
+          "winner": false
         },
         "away": {
           "id": 7911,
           "name": "TSG Hoffenheim",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7911.png",
-          "winner": null
+          "winner": true
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 4
       }
     },
     {
@@ -351,11 +351,11 @@
       },
       "id": 401915500,
       "utcDate": "2026-12-10T17:45:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "matchday": 6,
       "stage": "LEAGUE_STAGE",
       "group": null,
-      "lastUpdated": "2026-12-10T09:03:49Z",
+      "lastUpdated": "2026-12-10T19:42:04Z",
       "homeTeam": {
         "id": 20024,
         "name": "Ararat-Armenia",
@@ -371,11 +371,11 @@
         "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/147.png"
       },
       "score": {
-        "winner": null,
+        "winner": "AWAY_TEAM",
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 2,
+          "away": 3
         },
         "halfTime": {
           "home": null,
@@ -386,8 +386,8 @@
           "away": null
         },
         "fulltime": {
-          "home": null,
-          "away": null
+          "home": 2,
+          "away": 3
         },
         "extratime": {
           "home": null,
@@ -457,8 +457,8 @@
           "city": null
         },
         "status": {
-          "long": "Not Started",
-          "short": "NS",
+          "long": "Match Finished",
+          "short": "FT",
           "elapsed": null,
           "extra": null
         }
@@ -478,18 +478,18 @@
           "id": 20024,
           "name": "Ararat-Armenia",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/20024.png",
-          "winner": null
+          "winner": false
         },
         "away": {
           "id": 147,
           "name": "NEC Nijmegen",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/147.png",
-          "winner": null
+          "winner": true
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 2,
+        "away": 3
       }
     },
     {
@@ -515,11 +515,11 @@
       },
       "id": 401915494,
       "utcDate": "2026-12-10T17:45:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "matchday": 6,
       "stage": "LEAGUE_STAGE",
       "group": null,
-      "lastUpdated": "2026-12-10T09:03:49Z",
+      "lastUpdated": "2026-12-10T19:42:04Z",
       "homeTeam": {
         "id": 140,
         "name": "AZ Alkmaar",
@@ -535,11 +535,11 @@
         "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/3746.png"
       },
       "score": {
-        "winner": null,
+        "winner": "HOME_TEAM",
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 0
         },
         "halfTime": {
           "home": null,
@@ -550,8 +550,8 @@
           "away": null
         },
         "fulltime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 0
         },
         "extratime": {
           "home": null,
@@ -621,8 +621,8 @@
           "city": null
         },
         "status": {
-          "long": "Not Started",
-          "short": "NS",
+          "long": "Match Finished",
+          "short": "FT",
           "elapsed": null,
           "extra": null
         }
@@ -642,18 +642,18 @@
           "id": 140,
           "name": "AZ Alkmaar",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/140.png",
-          "winner": null
+          "winner": true
         },
         "away": {
           "id": 3746,
           "name": "SK Sturm Graz",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3746.png",
-          "winner": null
+          "winner": false
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 0
       }
     },
     {
@@ -679,11 +679,11 @@
       },
       "id": 401915499,
       "utcDate": "2026-12-10T17:45:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "matchday": 6,
       "stage": "LEAGUE_STAGE",
       "group": null,
-      "lastUpdated": "2026-12-10T09:03:49Z",
+      "lastUpdated": "2026-12-10T19:42:04Z",
       "homeTeam": {
         "id": 13083,
         "name": "Hapoel Be'er",
@@ -699,11 +699,11 @@
         "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/111.png"
       },
       "score": {
-        "winner": null,
+        "winner": "AWAY_TEAM",
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 5
         },
         "halfTime": {
           "home": null,
@@ -714,8 +714,8 @@
           "away": null
         },
         "fulltime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 5
         },
         "extratime": {
           "home": null,
@@ -785,8 +785,8 @@
           "city": null
         },
         "status": {
-          "long": "Not Started",
-          "short": "NS",
+          "long": "Match Finished",
+          "short": "FT",
           "elapsed": null,
           "extra": null
         }
@@ -806,18 +806,18 @@
           "id": 13083,
           "name": "Hapoel Be'er",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/13083.png",
-          "winner": null
+          "winner": false
         },
         "away": {
           "id": 111,
           "name": "Juventus",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/111.png",
-          "winner": null
+          "winner": true
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 5
       }
     },
     {
@@ -843,11 +843,11 @@
       },
       "id": 401915496,
       "utcDate": "2026-12-10T17:45:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "matchday": 6,
       "stage": "LEAGUE_STAGE",
       "group": null,
-      "lastUpdated": "2026-12-10T09:03:49Z",
+      "lastUpdated": "2026-12-10T19:42:04Z",
       "homeTeam": {
         "id": 11505,
         "name": "Jagiellonia Bialystok",
@@ -866,8 +866,8 @@
         "winner": null,
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 2,
+          "away": 2
         },
         "halfTime": {
           "home": null,
@@ -878,8 +878,8 @@
           "away": null
         },
         "fulltime": {
-          "home": null,
-          "away": null
+          "home": 2,
+          "away": 2
         },
         "extratime": {
           "home": null,
@@ -949,8 +949,8 @@
           "city": null
         },
         "status": {
-          "long": "Not Started",
-          "short": "NS",
+          "long": "In Play",
+          "short": "1H",
           "elapsed": null,
           "extra": null
         }
@@ -980,8 +980,8 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 2,
+        "away": 2
       }
     },
     {
@@ -1007,11 +1007,11 @@
       },
       "id": 401915495,
       "utcDate": "2026-12-10T17:45:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "matchday": 6,
       "stage": "LEAGUE_STAGE",
       "group": null,
-      "lastUpdated": "2026-12-10T09:03:49Z",
+      "lastUpdated": "2026-12-10T19:42:04Z",
       "homeTeam": {
         "id": 176,
         "name": "Marseille",
@@ -1027,11 +1027,11 @@
         "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/85.png"
       },
       "score": {
-        "winner": null,
+        "winner": "DRAW",
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 1
         },
         "halfTime": {
           "home": null,
@@ -1042,8 +1042,8 @@
           "away": null
         },
         "fulltime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 1
         },
         "extratime": {
           "home": null,
@@ -1113,8 +1113,8 @@
           "city": null
         },
         "status": {
-          "long": "Not Started",
-          "short": "NS",
+          "long": "Match Finished",
+          "short": "FT",
           "elapsed": null,
           "extra": null
         }
@@ -1144,8 +1144,8 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 1
       }
     },
     {
@@ -1171,11 +1171,11 @@
       },
       "id": 401915487,
       "utcDate": "2026-12-10T17:45:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "matchday": 6,
       "stage": "LEAGUE_STAGE",
       "group": null,
-      "lastUpdated": "2026-12-10T09:03:49Z",
+      "lastUpdated": "2026-12-10T19:42:04Z",
       "homeTeam": {
         "id": 3362,
         "name": "NK Celje",
@@ -1191,11 +1191,11 @@
         "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/435.png"
       },
       "score": {
-        "winner": null,
+        "winner": "DRAW",
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 1
         },
         "halfTime": {
           "home": null,
@@ -1206,8 +1206,8 @@
           "away": null
         },
         "fulltime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 1
         },
         "extratime": {
           "home": null,
@@ -1277,8 +1277,8 @@
           "city": null
         },
         "status": {
-          "long": "Not Started",
-          "short": "NS",
+          "long": "Match Finished",
+          "short": "FT",
           "elapsed": null,
           "extra": null
         }
@@ -1308,8 +1308,8 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 1
       }
     },
     {
@@ -1335,11 +1335,11 @@
       },
       "id": 401915498,
       "utcDate": "2026-12-10T17:45:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "matchday": 6,
       "stage": "LEAGUE_STAGE",
       "group": null,
-      "lastUpdated": "2026-12-10T09:03:49Z",
+      "lastUpdated": "2026-12-10T19:42:04Z",
       "homeTeam": {
         "id": 617,
         "name": "Omonia Nicosia",
@@ -1355,11 +1355,11 @@
         "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/256.png"
       },
       "score": {
-        "winner": null,
+        "winner": "AWAY_TEAM",
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 2,
+          "away": 3
         },
         "halfTime": {
           "home": null,
@@ -1370,8 +1370,8 @@
           "away": null
         },
         "fulltime": {
-          "home": null,
-          "away": null
+          "home": 2,
+          "away": 3
         },
         "extratime": {
           "home": null,
@@ -1441,8 +1441,8 @@
           "city": null
         },
         "status": {
-          "long": "Not Started",
-          "short": "NS",
+          "long": "Match Finished",
+          "short": "FT",
           "elapsed": null,
           "extra": null
         }
@@ -1462,18 +1462,18 @@
           "id": 617,
           "name": "Omonia Nicosia",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/617.png",
-          "winner": null
+          "winner": false
         },
         "away": {
           "id": 256,
           "name": "Celtic",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/256.png",
-          "winner": null
+          "winner": true
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 2,
+        "away": 3
       }
     },
     {
@@ -1499,11 +1499,11 @@
       },
       "id": 401915497,
       "utcDate": "2026-12-10T17:45:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "matchday": 6,
       "stage": "LEAGUE_STAGE",
       "group": null,
-      "lastUpdated": "2026-12-10T09:03:49Z",
+      "lastUpdated": "2026-12-10T19:42:04Z",
       "homeTeam": {
         "id": 169,
         "name": "Stade Rennais",
@@ -1522,8 +1522,8 @@
         "winner": null,
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 2,
+          "away": 1
         },
         "halfTime": {
           "home": null,
@@ -1534,8 +1534,8 @@
           "away": null
         },
         "fulltime": {
-          "home": null,
-          "away": null
+          "home": 2,
+          "away": 1
         },
         "extratime": {
           "home": null,
@@ -1605,8 +1605,8 @@
           "city": null
         },
         "status": {
-          "long": "Not Started",
-          "short": "NS",
+          "long": "In Play",
+          "short": "1H",
           "elapsed": null,
           "extra": null
         }
@@ -1636,8 +1636,8 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 2,
+        "away": 1
       }
     },
     {
@@ -1663,11 +1663,11 @@
       },
       "id": 401915800,
       "utcDate": "2026-12-10T17:45:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "matchday": 6,
       "stage": "LEAGUE_STAGE",
       "group": null,
-      "lastUpdated": "2026-12-10T09:03:49Z",
+      "lastUpdated": "2026-12-10T19:42:04Z",
       "homeTeam": {
         "id": 909,
         "name": "F.C. København",
@@ -1683,11 +1683,11 @@
         "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/7672.png"
       },
       "score": {
-        "winner": null,
+        "winner": "DRAW",
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 1
         },
         "halfTime": {
           "home": null,
@@ -1698,8 +1698,8 @@
           "away": null
         },
         "fulltime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 1
         },
         "extratime": {
           "home": null,
@@ -1769,8 +1769,8 @@
           "city": null
         },
         "status": {
-          "long": "Not Started",
-          "short": "NS",
+          "long": "Match Finished",
+          "short": "FT",
           "elapsed": null,
           "extra": null
         }
@@ -1800,8 +1800,8 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 1
       }
     },
     {
@@ -1827,11 +1827,11 @@
       },
       "id": 401915736,
       "utcDate": "2026-12-10T17:45:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "matchday": 6,
       "stage": "LEAGUE_STAGE",
       "group": null,
-      "lastUpdated": "2026-12-10T09:03:49Z",
+      "lastUpdated": "2026-12-10T19:42:04Z",
       "homeTeam": {
         "id": 2922,
         "name": "Getafe",
@@ -1847,11 +1847,11 @@
         "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/20703.png"
       },
       "score": {
-        "winner": null,
+        "winner": "HOME_TEAM",
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 4,
+          "away": 1
         },
         "halfTime": {
           "home": null,
@@ -1862,8 +1862,8 @@
           "away": null
         },
         "fulltime": {
-          "home": null,
-          "away": null
+          "home": 4,
+          "away": 1
         },
         "extratime": {
           "home": null,
@@ -1933,8 +1933,8 @@
           "city": null
         },
         "status": {
-          "long": "Not Started",
-          "short": "NS",
+          "long": "Match Finished",
+          "short": "FT",
           "elapsed": null,
           "extra": null
         }
@@ -1954,18 +1954,18 @@
           "id": 2922,
           "name": "Getafe",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2922.png",
-          "winner": null
+          "winner": true
         },
         "away": {
           "id": 20703,
           "name": "Inter D'Escaldes",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/20703.png",
-          "winner": null
+          "winner": false
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 4,
+        "away": 1
       }
     },
     {
@@ -1991,11 +1991,11 @@
       },
       "id": 401915799,
       "utcDate": "2026-12-10T17:45:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "matchday": 6,
       "stage": "LEAGUE_STAGE",
       "group": null,
-      "lastUpdated": "2026-12-10T09:03:49Z",
+      "lastUpdated": "2026-12-10T19:42:04Z",
       "homeTeam": {
         "id": 20025,
         "name": "Iberia 1999",
@@ -2011,11 +2011,11 @@
         "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/2290.png"
       },
       "score": {
-        "winner": null,
+        "winner": "AWAY_TEAM",
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 1
         },
         "halfTime": {
           "home": null,
@@ -2026,8 +2026,8 @@
           "away": null
         },
         "fulltime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 1
         },
         "extratime": {
           "home": null,
@@ -2097,8 +2097,8 @@
           "city": null
         },
         "status": {
-          "long": "Not Started",
-          "short": "NS",
+          "long": "Match Finished",
+          "short": "FT",
           "elapsed": null,
           "extra": null
         }
@@ -2118,18 +2118,18 @@
           "id": 20025,
           "name": "Iberia 1999",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/20025.png",
-          "winner": null
+          "winner": false
         },
         "away": {
           "id": 2290,
           "name": "Red Star Belgrade",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2290.png",
-          "winner": null
+          "winner": true
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 1
       }
     },
     {
@@ -2155,11 +2155,11 @@
       },
       "id": 401915735,
       "utcDate": "2026-12-10T17:45:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "matchday": 6,
       "stage": "LEAGUE_STAGE",
       "group": null,
-      "lastUpdated": "2026-12-10T09:03:49Z",
+      "lastUpdated": "2026-12-10T19:42:04Z",
       "homeTeam": {
         "id": 8169,
         "name": "KuPS Kuopio",
@@ -2175,11 +2175,11 @@
         "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/10834.png"
       },
       "score": {
-        "winner": null,
+        "winner": "AWAY_TEAM",
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 1
         },
         "halfTime": {
           "home": null,
@@ -2190,8 +2190,8 @@
           "away": null
         },
         "fulltime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 1
         },
         "extratime": {
           "home": null,
@@ -2261,8 +2261,8 @@
           "city": null
         },
         "status": {
-          "long": "Not Started",
-          "short": "NS",
+          "long": "Match Finished",
+          "short": "FT",
           "elapsed": null,
           "extra": null
         }
@@ -2282,18 +2282,18 @@
           "id": 8169,
           "name": "KuPS Kuopio",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/8169.png",
-          "winner": null
+          "winner": false
         },
         "away": {
           "id": 10834,
           "name": "CSKA Sofia",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/10834.png",
-          "winner": null
+          "winner": true
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 1
       }
     },
     {
@@ -2319,11 +2319,11 @@
       },
       "id": 401915798,
       "utcDate": "2026-12-10T17:45:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "matchday": 6,
       "stage": "LEAGUE_STAGE",
       "group": null,
-      "lastUpdated": "2026-12-10T09:03:49Z",
+      "lastUpdated": "2026-12-10T19:42:04Z",
       "homeTeam": {
         "id": 17856,
         "name": "Lincoln Red Imps",
@@ -2339,11 +2339,11 @@
         "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/572.png"
       },
       "score": {
-        "winner": null,
+        "winner": "AWAY_TEAM",
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 4
         },
         "halfTime": {
           "home": null,
@@ -2354,8 +2354,8 @@
           "away": null
         },
         "fulltime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 4
         },
         "extratime": {
           "home": null,
@@ -2425,8 +2425,8 @@
           "city": null
         },
         "status": {
-          "long": "Not Started",
-          "short": "NS",
+          "long": "Match Finished",
+          "short": "FT",
           "elapsed": null,
           "extra": null
         }
@@ -2446,18 +2446,18 @@
           "id": 17856,
           "name": "Lincoln Red Imps",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/17856.png",
-          "winner": null
+          "winner": false
         },
         "away": {
           "id": 572,
           "name": "FC Midtjylland",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/572.png",
-          "winner": null
+          "winner": true
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 4
       }
     },
     {
@@ -2483,11 +2483,11 @@
       },
       "id": 401915734,
       "utcDate": "2026-12-10T17:45:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "matchday": 6,
       "stage": "LEAGUE_STAGE",
       "group": null,
-      "lastUpdated": "2026-12-10T09:03:49Z",
+      "lastUpdated": "2026-12-10T19:42:04Z",
       "homeTeam": {
         "id": 19246,
         "name": "Riga FC",
@@ -2503,11 +2503,11 @@
         "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/105.png"
       },
       "score": {
-        "winner": null,
+        "winner": "AWAY_TEAM",
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 6
         },
         "halfTime": {
           "home": null,
@@ -2518,8 +2518,8 @@
           "away": null
         },
         "fulltime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 6
         },
         "extratime": {
           "home": null,
@@ -2589,8 +2589,8 @@
           "city": null
         },
         "status": {
-          "long": "Not Started",
-          "short": "NS",
+          "long": "Match Finished",
+          "short": "FT",
           "elapsed": null,
           "extra": null
         }
@@ -2610,18 +2610,18 @@
           "id": 19246,
           "name": "Riga FC",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/19246.png",
-          "winner": null
+          "winner": false
         },
         "away": {
           "id": 105,
           "name": "Atalanta",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/105.png",
-          "winner": null
+          "winner": true
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 6
       }
     },
     {
@@ -2647,11 +2647,11 @@
       },
       "id": 401915733,
       "utcDate": "2026-12-10T17:45:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "matchday": 6,
       "stage": "LEAGUE_STAGE",
       "group": null,
-      "lastUpdated": "2026-12-10T09:03:49Z",
+      "lastUpdated": "2026-12-10T19:42:04Z",
       "homeTeam": {
         "id": 126,
         "name": "SC Freiburg",
@@ -2667,11 +2667,11 @@
         "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/443.png"
       },
       "score": {
-        "winner": null,
+        "winner": "HOME_TEAM",
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 2,
+          "away": 1
         },
         "halfTime": {
           "home": null,
@@ -2682,8 +2682,8 @@
           "away": null
         },
         "fulltime": {
-          "home": null,
-          "away": null
+          "home": 2,
+          "away": 1
         },
         "extratime": {
           "home": null,
@@ -2753,8 +2753,8 @@
           "city": null
         },
         "status": {
-          "long": "Not Started",
-          "short": "NS",
+          "long": "Match Finished",
+          "short": "FT",
           "elapsed": null,
           "extra": null
         }
@@ -2774,18 +2774,18 @@
           "id": 126,
           "name": "SC Freiburg",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/126.png",
-          "winner": null
+          "winner": true
         },
         "away": {
           "id": 443,
           "name": "Panathinaikos",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/443.png",
-          "winner": null
+          "winner": false
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 2,
+        "away": 1
       }
     },
     {
@@ -2811,11 +2811,11 @@
       },
       "id": 401915797,
       "utcDate": "2026-12-10T17:45:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "matchday": 6,
       "stage": "LEAGUE_STAGE",
       "group": null,
-      "lastUpdated": "2026-12-10T09:03:49Z",
+      "lastUpdated": "2026-12-10T19:42:04Z",
       "homeTeam": {
         "id": 620,
         "name": "SK Brann",
@@ -2831,11 +2831,11 @@
         "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/2994.png"
       },
       "score": {
-        "winner": null,
+        "winner": "HOME_TEAM",
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 0
         },
         "halfTime": {
           "home": null,
@@ -2846,8 +2846,8 @@
           "away": null
         },
         "fulltime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 0
         },
         "extratime": {
           "home": null,
@@ -2917,8 +2917,8 @@
           "city": null
         },
         "status": {
-          "long": "Not Started",
-          "short": "NS",
+          "long": "Match Finished",
+          "short": "FT",
           "elapsed": null,
           "extra": null
         }
@@ -2938,18 +2938,18 @@
           "id": 620,
           "name": "SK Brann",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/620.png",
-          "winner": null
+          "winner": true
         },
         "away": {
           "id": 2994,
           "name": "Braga",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2994.png",
-          "winner": null
+          "winner": false
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 0
       }
     },
     {
@@ -2975,11 +2975,11 @@
       },
       "id": 401915796,
       "utcDate": "2026-12-10T17:45:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "matchday": 6,
       "stage": "LEAGUE_STAGE",
       "group": null,
-      "lastUpdated": "2026-12-10T09:03:49Z",
+      "lastUpdated": "2026-12-10T19:42:04Z",
       "homeTeam": {
         "id": 997,
         "name": "Trabzonspor",
@@ -2995,11 +2995,11 @@
         "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/7922.png"
       },
       "score": {
-        "winner": null,
+        "winner": "HOME_TEAM",
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 2,
+          "away": 0
         },
         "halfTime": {
           "home": null,
@@ -3010,8 +3010,8 @@
           "away": null
         },
         "fulltime": {
-          "home": null,
-          "away": null
+          "home": 2,
+          "away": 0
         },
         "extratime": {
           "home": null,
@@ -3081,8 +3081,8 @@
           "city": null
         },
         "status": {
-          "long": "Not Started",
-          "short": "NS",
+          "long": "Match Finished",
+          "short": "FT",
           "elapsed": null,
           "extra": null
         }
@@ -3102,18 +3102,18 @@
           "id": 997,
           "name": "Trabzonspor",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/997.png",
-          "winner": null
+          "winner": true
         },
         "away": {
           "id": 7922,
           "name": "Jablonec",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7922.png",
-          "winner": null
+          "winner": false
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 2,
+        "away": 0
       }
     },
     {
@@ -3143,7 +3143,7 @@
       "matchday": 6,
       "stage": "LEAGUE_STAGE",
       "group": null,
-      "lastUpdated": "2026-12-10T09:03:49Z",
+      "lastUpdated": "2026-12-10T19:42:04Z",
       "homeTeam": {
         "id": 103,
         "name": "AC Milan",
@@ -3307,7 +3307,7 @@
       "matchday": 6,
       "stage": "LEAGUE_STAGE",
       "group": null,
-      "lastUpdated": "2026-12-10T09:03:49Z",
+      "lastUpdated": "2026-12-10T19:42:04Z",
       "homeTeam": {
         "id": 349,
         "name": "AFC Bournemouth",
@@ -3471,7 +3471,7 @@
       "matchday": 6,
       "stage": "LEAGUE_STAGE",
       "group": null,
-      "lastUpdated": "2026-12-10T09:03:49Z",
+      "lastUpdated": "2026-12-10T19:42:04Z",
       "homeTeam": {
         "id": 131,
         "name": "Bayer Leverkusen",
@@ -3635,7 +3635,7 @@
       "matchday": 6,
       "stage": "LEAGUE_STAGE",
       "group": null,
-      "lastUpdated": "2026-12-10T09:03:49Z",
+      "lastUpdated": "2026-12-10T19:42:04Z",
       "homeTeam": {
         "id": 1929,
         "name": "Benfica",
@@ -3799,7 +3799,7 @@
       "matchday": 6,
       "stage": "LEAGUE_STAGE",
       "group": null,
-      "lastUpdated": "2026-12-10T09:03:49Z",
+      "lastUpdated": "2026-12-10T19:42:04Z",
       "homeTeam": {
         "id": 2990,
         "name": "Lech Poznan",
@@ -3963,7 +3963,7 @@
       "matchday": 6,
       "stage": "LEAGUE_STAGE",
       "group": null,
-      "lastUpdated": "2026-12-10T09:03:49Z",
+      "lastUpdated": "2026-12-10T19:42:04Z",
       "homeTeam": {
         "id": 490,
         "name": "Levski Sofia",
@@ -4127,7 +4127,7 @@
       "matchday": 6,
       "stage": "LEAGUE_STAGE",
       "group": null,
-      "lastUpdated": "2026-12-10T09:03:49Z",
+      "lastUpdated": "2026-12-10T19:42:04Z",
       "homeTeam": {
         "id": 167,
         "name": "Lyon",
@@ -4291,7 +4291,7 @@
       "matchday": 6,
       "stage": "LEAGUE_STAGE",
       "group": null,
-      "lastUpdated": "2026-12-10T09:03:49Z",
+      "lastUpdated": "2026-12-10T19:42:04Z",
       "homeTeam": {
         "id": 2790,
         "name": "RB Salzburg",
@@ -4455,7 +4455,7 @@
       "matchday": 6,
       "stage": "LEAGUE_STAGE",
       "group": null,
-      "lastUpdated": "2026-12-10T09:03:49Z",
+      "lastUpdated": "2026-12-10T19:42:04Z",
       "homeTeam": {
         "id": 89,
         "name": "Real Sociedad",
@@ -4619,7 +4619,7 @@
       "matchday": 6,
       "stage": "LEAGUE_STAGE",
       "group": null,
-      "lastUpdated": "2026-12-10T09:03:49Z",
+      "lastUpdated": "2026-12-10T19:42:04Z",
       "homeTeam": {
         "id": 7853,
         "name": "AGF",
@@ -4783,7 +4783,7 @@
       "matchday": 6,
       "stage": "LEAGUE_STAGE",
       "group": null,
-      "lastUpdated": "2026-12-10T09:03:49Z",
+      "lastUpdated": "2026-12-10T19:42:04Z",
       "homeTeam": {
         "id": 331,
         "name": "Brighton & Hove Albion",
@@ -4947,7 +4947,7 @@
       "matchday": 6,
       "stage": "LEAGUE_STAGE",
       "group": null,
-      "lastUpdated": "2026-12-10T09:03:49Z",
+      "lastUpdated": "2026-12-10T19:42:04Z",
       "homeTeam": {
         "id": 21943,
         "name": "Egnatia",
@@ -5111,7 +5111,7 @@
       "matchday": 6,
       "stage": "LEAGUE_STAGE",
       "group": null,
-      "lastUpdated": "2026-12-10T09:03:49Z",
+      "lastUpdated": "2026-12-10T19:42:04Z",
       "homeTeam": {
         "id": 3024,
         "name": "FC Thun",
@@ -5275,7 +5275,7 @@
       "matchday": 6,
       "stage": "LEAGUE_STAGE",
       "group": null,
-      "lastUpdated": "2026-12-10T09:03:49Z",
+      "lastUpdated": "2026-12-10T19:42:04Z",
       "homeTeam": {
         "id": 489,
         "name": "Hajduk Split",
@@ -5439,7 +5439,7 @@
       "matchday": 6,
       "stage": "LEAGUE_STAGE",
       "group": null,
-      "lastUpdated": "2026-12-10T09:03:49Z",
+      "lastUpdated": "2026-12-10T19:42:04Z",
       "homeTeam": {
         "id": 262,
         "name": "Heart of Midlothian",
@@ -5603,7 +5603,7 @@
       "matchday": 6,
       "stage": "LEAGUE_STAGE",
       "group": null,
-      "lastUpdated": "2026-12-10T09:03:49Z",
+      "lastUpdated": "2026-12-10T19:42:04Z",
       "homeTeam": {
         "id": 20301,
         "name": "Mjällby AIF",
@@ -5767,7 +5767,7 @@
       "matchday": 6,
       "stage": "LEAGUE_STAGE",
       "group": null,
-      "lastUpdated": "2026-12-10T09:03:49Z",
+      "lastUpdated": "2026-12-10T19:42:04Z",
       "homeTeam": {
         "id": 936,
         "name": "Sint-Truidense",
@@ -5905,5 +5905,5 @@
       }
     }
   ],
-  "updated_at": "2026-12-10T09:03:49.838Z"
+  "updated_at": "2026-12-10T19:42:04.732Z"
 }
