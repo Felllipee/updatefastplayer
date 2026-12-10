@@ -1,30 +1,33 @@
 {
   "JOGOS_ESPORTES": [
     {
-      "id": 401915737,
-      "utcDate": "2026-12-10T15:30Z",
-      "status": "TIMED",
-      "matchday": null,
-      "stage": null,
       "area": {
-        "id": null,
+        "id": 2077,
         "name": "Europe",
         "code": "EUR",
-        "flag": null
+        "flag": "https://crests.football-data.org/EUR.svg"
       },
       "competition": {
-        "id": "uefa.europa.conf",
+        "id": 848,
         "name": "UEFA Conference League",
         "code": "ECL",
         "type": "CUP",
         "emblem": "https://a.espncdn.com/i/leaguelogos/soccer/500/20296.png"
       },
       "season": {
-        "id": null,
+        "id": 2026,
         "startDate": "2026-07-01",
-        "endDate": null,
-        "currentMatchday": null
+        "endDate": "2027-05-31",
+        "currentMatchday": 6,
+        "winner": null
       },
+      "id": 401915737,
+      "utcDate": "2026-12-10T15:30:00Z",
+      "status": "TIMED",
+      "matchday": 6,
+      "stage": "LEAGUE_STAGE",
+      "group": null,
+      "lastUpdated": "2026-12-10T09:03:49Z",
       "homeTeam": {
         "id": 2528,
         "name": "Kairat Almaty",
@@ -67,8 +70,43 @@
           "away": null
         }
       },
+      "odds": {
+        "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+      },
       "referees": [],
-      "app_standings": null,
+      "app_standings": {
+        "filters": {
+          "season": "2026"
+        },
+        "area": {
+          "id": 2077,
+          "name": "Europe",
+          "code": "EUR",
+          "flag": "https://crests.football-data.org/EUR.svg"
+        },
+        "competition": {
+          "id": 848,
+          "name": "UEFA Conference League",
+          "code": "ECL",
+          "type": "CUP",
+          "emblem": "https://a.espncdn.com/i/leaguelogos/soccer/500/20296.png"
+        },
+        "season": {
+          "id": 2026,
+          "startDate": "2026-07-01",
+          "endDate": "2027-05-31",
+          "currentMatchday": 6,
+          "winner": null
+        },
+        "standings": [
+          {
+            "stage": "LEAGUE_STAGE",
+            "type": "TOTAL",
+            "group": "League phase",
+            "table": []
+          }
+        ]
+      },
       "onde_assistir_br": [
         "CazéTV"
       ],
@@ -77,9 +115,9 @@
       ],
       "fixture": {
         "id": 401915737,
-        "referee": null,
+        "referee": "",
         "timezone": "UTC",
-        "date": "2026-12-10T15:30Z",
+        "date": "2026-12-10T15:30:00Z",
         "timestamp": 1796916600,
         "periods": {
           "first": null,
@@ -98,13 +136,13 @@
         }
       },
       "league": {
-        "id": "uefa.europa.conf",
+        "id": 848,
         "name": "UEFA Conference League",
         "country": "Europe",
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/20296.png",
-        "flag": null,
+        "flag": "https://crests.football-data.org/EUR.svg",
         "season": 2026,
-        "round": null,
+        "round": "Regular Season - 6",
         "standings": true
       },
       "teams": {
@@ -127,30 +165,33 @@
       }
     },
     {
-      "id": 401915511,
-      "utcDate": "2026-12-10T17:45Z",
-      "status": "TIMED",
-      "matchday": null,
-      "stage": null,
       "area": {
-        "id": null,
+        "id": 2077,
         "name": "Europe",
         "code": "EUR",
-        "flag": null
+        "flag": "https://crests.football-data.org/EUR.svg"
       },
       "competition": {
-        "id": "uefa.europa",
+        "id": 3,
         "name": "UEFA Europa League",
         "code": "EL",
         "type": "CUP",
         "emblem": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png"
       },
       "season": {
-        "id": null,
+        "id": 2026,
         "startDate": "2026-07-01",
-        "endDate": null,
-        "currentMatchday": null
+        "endDate": "2027-05-31",
+        "currentMatchday": 6,
+        "winner": null
       },
+      "id": 401915511,
+      "utcDate": "2026-12-10T17:45:00Z",
+      "status": "TIMED",
+      "matchday": 6,
+      "stage": "LEAGUE_STAGE",
+      "group": null,
+      "lastUpdated": "2026-12-10T09:03:49Z",
       "homeTeam": {
         "id": 441,
         "name": "Anderlecht",
@@ -193,8 +234,43 @@
           "away": null
         }
       },
+      "odds": {
+        "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+      },
       "referees": [],
-      "app_standings": null,
+      "app_standings": {
+        "filters": {
+          "season": "2026"
+        },
+        "area": {
+          "id": 2077,
+          "name": "Europe",
+          "code": "EUR",
+          "flag": "https://crests.football-data.org/EUR.svg"
+        },
+        "competition": {
+          "id": 3,
+          "name": "UEFA Europa League",
+          "code": "EL",
+          "type": "CUP",
+          "emblem": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png"
+        },
+        "season": {
+          "id": 2026,
+          "startDate": "2026-07-01",
+          "endDate": "2027-05-31",
+          "currentMatchday": 6,
+          "winner": null
+        },
+        "standings": [
+          {
+            "stage": "LEAGUE_STAGE",
+            "type": "TOTAL",
+            "group": "League phase",
+            "table": []
+          }
+        ]
+      },
       "onde_assistir_br": [
         "CazéTV"
       ],
@@ -203,9 +279,9 @@
       ],
       "fixture": {
         "id": 401915511,
-        "referee": null,
+        "referee": "",
         "timezone": "UTC",
-        "date": "2026-12-10T17:45Z",
+        "date": "2026-12-10T17:45:00Z",
         "timestamp": 1796924700,
         "periods": {
           "first": null,
@@ -224,13 +300,13 @@
         }
       },
       "league": {
-        "id": "uefa.europa",
+        "id": 3,
         "name": "UEFA Europa League",
         "country": "Europe",
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png",
-        "flag": null,
+        "flag": "https://crests.football-data.org/EUR.svg",
         "season": 2026,
-        "round": null,
+        "round": "Regular Season - 6",
         "standings": true
       },
       "teams": {
@@ -253,30 +329,33 @@
       }
     },
     {
-      "id": 401915500,
-      "utcDate": "2026-12-10T17:45Z",
-      "status": "TIMED",
-      "matchday": null,
-      "stage": null,
       "area": {
-        "id": null,
+        "id": 2077,
         "name": "Europe",
         "code": "EUR",
-        "flag": null
+        "flag": "https://crests.football-data.org/EUR.svg"
       },
       "competition": {
-        "id": "uefa.europa",
+        "id": 3,
         "name": "UEFA Europa League",
         "code": "EL",
         "type": "CUP",
         "emblem": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png"
       },
       "season": {
-        "id": null,
+        "id": 2026,
         "startDate": "2026-07-01",
-        "endDate": null,
-        "currentMatchday": null
+        "endDate": "2027-05-31",
+        "currentMatchday": 6,
+        "winner": null
       },
+      "id": 401915500,
+      "utcDate": "2026-12-10T17:45:00Z",
+      "status": "TIMED",
+      "matchday": 6,
+      "stage": "LEAGUE_STAGE",
+      "group": null,
+      "lastUpdated": "2026-12-10T09:03:49Z",
       "homeTeam": {
         "id": 20024,
         "name": "Ararat-Armenia",
@@ -319,8 +398,43 @@
           "away": null
         }
       },
+      "odds": {
+        "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+      },
       "referees": [],
-      "app_standings": null,
+      "app_standings": {
+        "filters": {
+          "season": "2026"
+        },
+        "area": {
+          "id": 2077,
+          "name": "Europe",
+          "code": "EUR",
+          "flag": "https://crests.football-data.org/EUR.svg"
+        },
+        "competition": {
+          "id": 3,
+          "name": "UEFA Europa League",
+          "code": "EL",
+          "type": "CUP",
+          "emblem": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png"
+        },
+        "season": {
+          "id": 2026,
+          "startDate": "2026-07-01",
+          "endDate": "2027-05-31",
+          "currentMatchday": 6,
+          "winner": null
+        },
+        "standings": [
+          {
+            "stage": "LEAGUE_STAGE",
+            "type": "TOTAL",
+            "group": "League phase",
+            "table": []
+          }
+        ]
+      },
       "onde_assistir_br": [
         "CazéTV"
       ],
@@ -329,9 +443,9 @@
       ],
       "fixture": {
         "id": 401915500,
-        "referee": null,
+        "referee": "",
         "timezone": "UTC",
-        "date": "2026-12-10T17:45Z",
+        "date": "2026-12-10T17:45:00Z",
         "timestamp": 1796924700,
         "periods": {
           "first": null,
@@ -350,13 +464,13 @@
         }
       },
       "league": {
-        "id": "uefa.europa",
+        "id": 3,
         "name": "UEFA Europa League",
         "country": "Europe",
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png",
-        "flag": null,
+        "flag": "https://crests.football-data.org/EUR.svg",
         "season": 2026,
-        "round": null,
+        "round": "Regular Season - 6",
         "standings": true
       },
       "teams": {
@@ -379,30 +493,33 @@
       }
     },
     {
-      "id": 401915494,
-      "utcDate": "2026-12-10T17:45Z",
-      "status": "TIMED",
-      "matchday": null,
-      "stage": null,
       "area": {
-        "id": null,
+        "id": 2077,
         "name": "Europe",
         "code": "EUR",
-        "flag": null
+        "flag": "https://crests.football-data.org/EUR.svg"
       },
       "competition": {
-        "id": "uefa.europa",
+        "id": 3,
         "name": "UEFA Europa League",
         "code": "EL",
         "type": "CUP",
         "emblem": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png"
       },
       "season": {
-        "id": null,
+        "id": 2026,
         "startDate": "2026-07-01",
-        "endDate": null,
-        "currentMatchday": null
+        "endDate": "2027-05-31",
+        "currentMatchday": 6,
+        "winner": null
       },
+      "id": 401915494,
+      "utcDate": "2026-12-10T17:45:00Z",
+      "status": "TIMED",
+      "matchday": 6,
+      "stage": "LEAGUE_STAGE",
+      "group": null,
+      "lastUpdated": "2026-12-10T09:03:49Z",
       "homeTeam": {
         "id": 140,
         "name": "AZ Alkmaar",
@@ -445,8 +562,43 @@
           "away": null
         }
       },
+      "odds": {
+        "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+      },
       "referees": [],
-      "app_standings": null,
+      "app_standings": {
+        "filters": {
+          "season": "2026"
+        },
+        "area": {
+          "id": 2077,
+          "name": "Europe",
+          "code": "EUR",
+          "flag": "https://crests.football-data.org/EUR.svg"
+        },
+        "competition": {
+          "id": 3,
+          "name": "UEFA Europa League",
+          "code": "EL",
+          "type": "CUP",
+          "emblem": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png"
+        },
+        "season": {
+          "id": 2026,
+          "startDate": "2026-07-01",
+          "endDate": "2027-05-31",
+          "currentMatchday": 6,
+          "winner": null
+        },
+        "standings": [
+          {
+            "stage": "LEAGUE_STAGE",
+            "type": "TOTAL",
+            "group": "League phase",
+            "table": []
+          }
+        ]
+      },
       "onde_assistir_br": [
         "CazéTV"
       ],
@@ -455,9 +607,9 @@
       ],
       "fixture": {
         "id": 401915494,
-        "referee": null,
+        "referee": "",
         "timezone": "UTC",
-        "date": "2026-12-10T17:45Z",
+        "date": "2026-12-10T17:45:00Z",
         "timestamp": 1796924700,
         "periods": {
           "first": null,
@@ -476,13 +628,13 @@
         }
       },
       "league": {
-        "id": "uefa.europa",
+        "id": 3,
         "name": "UEFA Europa League",
         "country": "Europe",
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png",
-        "flag": null,
+        "flag": "https://crests.football-data.org/EUR.svg",
         "season": 2026,
-        "round": null,
+        "round": "Regular Season - 6",
         "standings": true
       },
       "teams": {
@@ -505,30 +657,33 @@
       }
     },
     {
-      "id": 401915499,
-      "utcDate": "2026-12-10T17:45Z",
-      "status": "TIMED",
-      "matchday": null,
-      "stage": null,
       "area": {
-        "id": null,
+        "id": 2077,
         "name": "Europe",
         "code": "EUR",
-        "flag": null
+        "flag": "https://crests.football-data.org/EUR.svg"
       },
       "competition": {
-        "id": "uefa.europa",
+        "id": 3,
         "name": "UEFA Europa League",
         "code": "EL",
         "type": "CUP",
         "emblem": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png"
       },
       "season": {
-        "id": null,
+        "id": 2026,
         "startDate": "2026-07-01",
-        "endDate": null,
-        "currentMatchday": null
+        "endDate": "2027-05-31",
+        "currentMatchday": 6,
+        "winner": null
       },
+      "id": 401915499,
+      "utcDate": "2026-12-10T17:45:00Z",
+      "status": "TIMED",
+      "matchday": 6,
+      "stage": "LEAGUE_STAGE",
+      "group": null,
+      "lastUpdated": "2026-12-10T09:03:49Z",
       "homeTeam": {
         "id": 13083,
         "name": "Hapoel Be'er",
@@ -571,8 +726,43 @@
           "away": null
         }
       },
+      "odds": {
+        "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+      },
       "referees": [],
-      "app_standings": null,
+      "app_standings": {
+        "filters": {
+          "season": "2026"
+        },
+        "area": {
+          "id": 2077,
+          "name": "Europe",
+          "code": "EUR",
+          "flag": "https://crests.football-data.org/EUR.svg"
+        },
+        "competition": {
+          "id": 3,
+          "name": "UEFA Europa League",
+          "code": "EL",
+          "type": "CUP",
+          "emblem": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png"
+        },
+        "season": {
+          "id": 2026,
+          "startDate": "2026-07-01",
+          "endDate": "2027-05-31",
+          "currentMatchday": 6,
+          "winner": null
+        },
+        "standings": [
+          {
+            "stage": "LEAGUE_STAGE",
+            "type": "TOTAL",
+            "group": "League phase",
+            "table": []
+          }
+        ]
+      },
       "onde_assistir_br": [
         "CazéTV"
       ],
@@ -581,9 +771,9 @@
       ],
       "fixture": {
         "id": 401915499,
-        "referee": null,
+        "referee": "",
         "timezone": "UTC",
-        "date": "2026-12-10T17:45Z",
+        "date": "2026-12-10T17:45:00Z",
         "timestamp": 1796924700,
         "periods": {
           "first": null,
@@ -602,13 +792,13 @@
         }
       },
       "league": {
-        "id": "uefa.europa",
+        "id": 3,
         "name": "UEFA Europa League",
         "country": "Europe",
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png",
-        "flag": null,
+        "flag": "https://crests.football-data.org/EUR.svg",
         "season": 2026,
-        "round": null,
+        "round": "Regular Season - 6",
         "standings": true
       },
       "teams": {
@@ -631,30 +821,33 @@
       }
     },
     {
-      "id": 401915496,
-      "utcDate": "2026-12-10T17:45Z",
-      "status": "TIMED",
-      "matchday": null,
-      "stage": null,
       "area": {
-        "id": null,
+        "id": 2077,
         "name": "Europe",
         "code": "EUR",
-        "flag": null
+        "flag": "https://crests.football-data.org/EUR.svg"
       },
       "competition": {
-        "id": "uefa.europa",
+        "id": 3,
         "name": "UEFA Europa League",
         "code": "EL",
         "type": "CUP",
         "emblem": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png"
       },
       "season": {
-        "id": null,
+        "id": 2026,
         "startDate": "2026-07-01",
-        "endDate": null,
-        "currentMatchday": null
+        "endDate": "2027-05-31",
+        "currentMatchday": 6,
+        "winner": null
       },
+      "id": 401915496,
+      "utcDate": "2026-12-10T17:45:00Z",
+      "status": "TIMED",
+      "matchday": 6,
+      "stage": "LEAGUE_STAGE",
+      "group": null,
+      "lastUpdated": "2026-12-10T09:03:49Z",
       "homeTeam": {
         "id": 11505,
         "name": "Jagiellonia Bialystok",
@@ -697,8 +890,43 @@
           "away": null
         }
       },
+      "odds": {
+        "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+      },
       "referees": [],
-      "app_standings": null,
+      "app_standings": {
+        "filters": {
+          "season": "2026"
+        },
+        "area": {
+          "id": 2077,
+          "name": "Europe",
+          "code": "EUR",
+          "flag": "https://crests.football-data.org/EUR.svg"
+        },
+        "competition": {
+          "id": 3,
+          "name": "UEFA Europa League",
+          "code": "EL",
+          "type": "CUP",
+          "emblem": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png"
+        },
+        "season": {
+          "id": 2026,
+          "startDate": "2026-07-01",
+          "endDate": "2027-05-31",
+          "currentMatchday": 6,
+          "winner": null
+        },
+        "standings": [
+          {
+            "stage": "LEAGUE_STAGE",
+            "type": "TOTAL",
+            "group": "League phase",
+            "table": []
+          }
+        ]
+      },
       "onde_assistir_br": [
         "CazéTV"
       ],
@@ -707,9 +935,9 @@
       ],
       "fixture": {
         "id": 401915496,
-        "referee": null,
+        "referee": "",
         "timezone": "UTC",
-        "date": "2026-12-10T17:45Z",
+        "date": "2026-12-10T17:45:00Z",
         "timestamp": 1796924700,
         "periods": {
           "first": null,
@@ -728,13 +956,13 @@
         }
       },
       "league": {
-        "id": "uefa.europa",
+        "id": 3,
         "name": "UEFA Europa League",
         "country": "Europe",
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png",
-        "flag": null,
+        "flag": "https://crests.football-data.org/EUR.svg",
         "season": 2026,
-        "round": null,
+        "round": "Regular Season - 6",
         "standings": true
       },
       "teams": {
@@ -757,30 +985,33 @@
       }
     },
     {
-      "id": 401915495,
-      "utcDate": "2026-12-10T17:45Z",
-      "status": "TIMED",
-      "matchday": null,
-      "stage": null,
       "area": {
-        "id": null,
+        "id": 2077,
         "name": "Europe",
         "code": "EUR",
-        "flag": null
+        "flag": "https://crests.football-data.org/EUR.svg"
       },
       "competition": {
-        "id": "uefa.europa",
+        "id": 3,
         "name": "UEFA Europa League",
         "code": "EL",
         "type": "CUP",
         "emblem": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png"
       },
       "season": {
-        "id": null,
+        "id": 2026,
         "startDate": "2026-07-01",
-        "endDate": null,
-        "currentMatchday": null
+        "endDate": "2027-05-31",
+        "currentMatchday": 6,
+        "winner": null
       },
+      "id": 401915495,
+      "utcDate": "2026-12-10T17:45:00Z",
+      "status": "TIMED",
+      "matchday": 6,
+      "stage": "LEAGUE_STAGE",
+      "group": null,
+      "lastUpdated": "2026-12-10T09:03:49Z",
       "homeTeam": {
         "id": 176,
         "name": "Marseille",
@@ -823,8 +1054,43 @@
           "away": null
         }
       },
+      "odds": {
+        "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+      },
       "referees": [],
-      "app_standings": null,
+      "app_standings": {
+        "filters": {
+          "season": "2026"
+        },
+        "area": {
+          "id": 2077,
+          "name": "Europe",
+          "code": "EUR",
+          "flag": "https://crests.football-data.org/EUR.svg"
+        },
+        "competition": {
+          "id": 3,
+          "name": "UEFA Europa League",
+          "code": "EL",
+          "type": "CUP",
+          "emblem": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png"
+        },
+        "season": {
+          "id": 2026,
+          "startDate": "2026-07-01",
+          "endDate": "2027-05-31",
+          "currentMatchday": 6,
+          "winner": null
+        },
+        "standings": [
+          {
+            "stage": "LEAGUE_STAGE",
+            "type": "TOTAL",
+            "group": "League phase",
+            "table": []
+          }
+        ]
+      },
       "onde_assistir_br": [
         "CazéTV"
       ],
@@ -833,9 +1099,9 @@
       ],
       "fixture": {
         "id": 401915495,
-        "referee": null,
+        "referee": "",
         "timezone": "UTC",
-        "date": "2026-12-10T17:45Z",
+        "date": "2026-12-10T17:45:00Z",
         "timestamp": 1796924700,
         "periods": {
           "first": null,
@@ -854,13 +1120,13 @@
         }
       },
       "league": {
-        "id": "uefa.europa",
+        "id": 3,
         "name": "UEFA Europa League",
         "country": "Europe",
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png",
-        "flag": null,
+        "flag": "https://crests.football-data.org/EUR.svg",
         "season": 2026,
-        "round": null,
+        "round": "Regular Season - 6",
         "standings": true
       },
       "teams": {
@@ -883,30 +1149,33 @@
       }
     },
     {
-      "id": 401915487,
-      "utcDate": "2026-12-10T17:45Z",
-      "status": "TIMED",
-      "matchday": null,
-      "stage": null,
       "area": {
-        "id": null,
+        "id": 2077,
         "name": "Europe",
         "code": "EUR",
-        "flag": null
+        "flag": "https://crests.football-data.org/EUR.svg"
       },
       "competition": {
-        "id": "uefa.europa",
+        "id": 3,
         "name": "UEFA Europa League",
         "code": "EL",
         "type": "CUP",
         "emblem": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png"
       },
       "season": {
-        "id": null,
+        "id": 2026,
         "startDate": "2026-07-01",
-        "endDate": null,
-        "currentMatchday": null
+        "endDate": "2027-05-31",
+        "currentMatchday": 6,
+        "winner": null
       },
+      "id": 401915487,
+      "utcDate": "2026-12-10T17:45:00Z",
+      "status": "TIMED",
+      "matchday": 6,
+      "stage": "LEAGUE_STAGE",
+      "group": null,
+      "lastUpdated": "2026-12-10T09:03:49Z",
       "homeTeam": {
         "id": 3362,
         "name": "NK Celje",
@@ -949,8 +1218,43 @@
           "away": null
         }
       },
+      "odds": {
+        "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+      },
       "referees": [],
-      "app_standings": null,
+      "app_standings": {
+        "filters": {
+          "season": "2026"
+        },
+        "area": {
+          "id": 2077,
+          "name": "Europe",
+          "code": "EUR",
+          "flag": "https://crests.football-data.org/EUR.svg"
+        },
+        "competition": {
+          "id": 3,
+          "name": "UEFA Europa League",
+          "code": "EL",
+          "type": "CUP",
+          "emblem": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png"
+        },
+        "season": {
+          "id": 2026,
+          "startDate": "2026-07-01",
+          "endDate": "2027-05-31",
+          "currentMatchday": 6,
+          "winner": null
+        },
+        "standings": [
+          {
+            "stage": "LEAGUE_STAGE",
+            "type": "TOTAL",
+            "group": "League phase",
+            "table": []
+          }
+        ]
+      },
       "onde_assistir_br": [
         "CazéTV"
       ],
@@ -959,9 +1263,9 @@
       ],
       "fixture": {
         "id": 401915487,
-        "referee": null,
+        "referee": "",
         "timezone": "UTC",
-        "date": "2026-12-10T17:45Z",
+        "date": "2026-12-10T17:45:00Z",
         "timestamp": 1796924700,
         "periods": {
           "first": null,
@@ -980,13 +1284,13 @@
         }
       },
       "league": {
-        "id": "uefa.europa",
+        "id": 3,
         "name": "UEFA Europa League",
         "country": "Europe",
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png",
-        "flag": null,
+        "flag": "https://crests.football-data.org/EUR.svg",
         "season": 2026,
-        "round": null,
+        "round": "Regular Season - 6",
         "standings": true
       },
       "teams": {
@@ -1009,30 +1313,33 @@
       }
     },
     {
-      "id": 401915498,
-      "utcDate": "2026-12-10T17:45Z",
-      "status": "TIMED",
-      "matchday": null,
-      "stage": null,
       "area": {
-        "id": null,
+        "id": 2077,
         "name": "Europe",
         "code": "EUR",
-        "flag": null
+        "flag": "https://crests.football-data.org/EUR.svg"
       },
       "competition": {
-        "id": "uefa.europa",
+        "id": 3,
         "name": "UEFA Europa League",
         "code": "EL",
         "type": "CUP",
         "emblem": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png"
       },
       "season": {
-        "id": null,
+        "id": 2026,
         "startDate": "2026-07-01",
-        "endDate": null,
-        "currentMatchday": null
+        "endDate": "2027-05-31",
+        "currentMatchday": 6,
+        "winner": null
       },
+      "id": 401915498,
+      "utcDate": "2026-12-10T17:45:00Z",
+      "status": "TIMED",
+      "matchday": 6,
+      "stage": "LEAGUE_STAGE",
+      "group": null,
+      "lastUpdated": "2026-12-10T09:03:49Z",
       "homeTeam": {
         "id": 617,
         "name": "Omonia Nicosia",
@@ -1075,8 +1382,43 @@
           "away": null
         }
       },
+      "odds": {
+        "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+      },
       "referees": [],
-      "app_standings": null,
+      "app_standings": {
+        "filters": {
+          "season": "2026"
+        },
+        "area": {
+          "id": 2077,
+          "name": "Europe",
+          "code": "EUR",
+          "flag": "https://crests.football-data.org/EUR.svg"
+        },
+        "competition": {
+          "id": 3,
+          "name": "UEFA Europa League",
+          "code": "EL",
+          "type": "CUP",
+          "emblem": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png"
+        },
+        "season": {
+          "id": 2026,
+          "startDate": "2026-07-01",
+          "endDate": "2027-05-31",
+          "currentMatchday": 6,
+          "winner": null
+        },
+        "standings": [
+          {
+            "stage": "LEAGUE_STAGE",
+            "type": "TOTAL",
+            "group": "League phase",
+            "table": []
+          }
+        ]
+      },
       "onde_assistir_br": [
         "CazéTV"
       ],
@@ -1085,9 +1427,9 @@
       ],
       "fixture": {
         "id": 401915498,
-        "referee": null,
+        "referee": "",
         "timezone": "UTC",
-        "date": "2026-12-10T17:45Z",
+        "date": "2026-12-10T17:45:00Z",
         "timestamp": 1796924700,
         "periods": {
           "first": null,
@@ -1106,13 +1448,13 @@
         }
       },
       "league": {
-        "id": "uefa.europa",
+        "id": 3,
         "name": "UEFA Europa League",
         "country": "Europe",
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png",
-        "flag": null,
+        "flag": "https://crests.football-data.org/EUR.svg",
         "season": 2026,
-        "round": null,
+        "round": "Regular Season - 6",
         "standings": true
       },
       "teams": {
@@ -1135,30 +1477,33 @@
       }
     },
     {
-      "id": 401915497,
-      "utcDate": "2026-12-10T17:45Z",
-      "status": "TIMED",
-      "matchday": null,
-      "stage": null,
       "area": {
-        "id": null,
+        "id": 2077,
         "name": "Europe",
         "code": "EUR",
-        "flag": null
+        "flag": "https://crests.football-data.org/EUR.svg"
       },
       "competition": {
-        "id": "uefa.europa",
+        "id": 3,
         "name": "UEFA Europa League",
         "code": "EL",
         "type": "CUP",
         "emblem": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png"
       },
       "season": {
-        "id": null,
+        "id": 2026,
         "startDate": "2026-07-01",
-        "endDate": null,
-        "currentMatchday": null
+        "endDate": "2027-05-31",
+        "currentMatchday": 6,
+        "winner": null
       },
+      "id": 401915497,
+      "utcDate": "2026-12-10T17:45:00Z",
+      "status": "TIMED",
+      "matchday": 6,
+      "stage": "LEAGUE_STAGE",
+      "group": null,
+      "lastUpdated": "2026-12-10T09:03:49Z",
       "homeTeam": {
         "id": 169,
         "name": "Stade Rennais",
@@ -1201,8 +1546,43 @@
           "away": null
         }
       },
+      "odds": {
+        "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+      },
       "referees": [],
-      "app_standings": null,
+      "app_standings": {
+        "filters": {
+          "season": "2026"
+        },
+        "area": {
+          "id": 2077,
+          "name": "Europe",
+          "code": "EUR",
+          "flag": "https://crests.football-data.org/EUR.svg"
+        },
+        "competition": {
+          "id": 3,
+          "name": "UEFA Europa League",
+          "code": "EL",
+          "type": "CUP",
+          "emblem": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png"
+        },
+        "season": {
+          "id": 2026,
+          "startDate": "2026-07-01",
+          "endDate": "2027-05-31",
+          "currentMatchday": 6,
+          "winner": null
+        },
+        "standings": [
+          {
+            "stage": "LEAGUE_STAGE",
+            "type": "TOTAL",
+            "group": "League phase",
+            "table": []
+          }
+        ]
+      },
       "onde_assistir_br": [
         "CazéTV"
       ],
@@ -1211,9 +1591,9 @@
       ],
       "fixture": {
         "id": 401915497,
-        "referee": null,
+        "referee": "",
         "timezone": "UTC",
-        "date": "2026-12-10T17:45Z",
+        "date": "2026-12-10T17:45:00Z",
         "timestamp": 1796924700,
         "periods": {
           "first": null,
@@ -1232,13 +1612,13 @@
         }
       },
       "league": {
-        "id": "uefa.europa",
+        "id": 3,
         "name": "UEFA Europa League",
         "country": "Europe",
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png",
-        "flag": null,
+        "flag": "https://crests.football-data.org/EUR.svg",
         "season": 2026,
-        "round": null,
+        "round": "Regular Season - 6",
         "standings": true
       },
       "teams": {
@@ -1261,30 +1641,33 @@
       }
     },
     {
-      "id": 401915800,
-      "utcDate": "2026-12-10T17:45Z",
-      "status": "TIMED",
-      "matchday": null,
-      "stage": null,
       "area": {
-        "id": null,
+        "id": 2077,
         "name": "Europe",
         "code": "EUR",
-        "flag": null
+        "flag": "https://crests.football-data.org/EUR.svg"
       },
       "competition": {
-        "id": "uefa.europa.conf",
+        "id": 848,
         "name": "UEFA Conference League",
         "code": "ECL",
         "type": "CUP",
         "emblem": "https://a.espncdn.com/i/leaguelogos/soccer/500/20296.png"
       },
       "season": {
-        "id": null,
+        "id": 2026,
         "startDate": "2026-07-01",
-        "endDate": null,
-        "currentMatchday": null
+        "endDate": "2027-05-31",
+        "currentMatchday": 6,
+        "winner": null
       },
+      "id": 401915800,
+      "utcDate": "2026-12-10T17:45:00Z",
+      "status": "TIMED",
+      "matchday": 6,
+      "stage": "LEAGUE_STAGE",
+      "group": null,
+      "lastUpdated": "2026-12-10T09:03:49Z",
       "homeTeam": {
         "id": 909,
         "name": "F.C. København",
@@ -1327,8 +1710,43 @@
           "away": null
         }
       },
+      "odds": {
+        "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+      },
       "referees": [],
-      "app_standings": null,
+      "app_standings": {
+        "filters": {
+          "season": "2026"
+        },
+        "area": {
+          "id": 2077,
+          "name": "Europe",
+          "code": "EUR",
+          "flag": "https://crests.football-data.org/EUR.svg"
+        },
+        "competition": {
+          "id": 848,
+          "name": "UEFA Conference League",
+          "code": "ECL",
+          "type": "CUP",
+          "emblem": "https://a.espncdn.com/i/leaguelogos/soccer/500/20296.png"
+        },
+        "season": {
+          "id": 2026,
+          "startDate": "2026-07-01",
+          "endDate": "2027-05-31",
+          "currentMatchday": 6,
+          "winner": null
+        },
+        "standings": [
+          {
+            "stage": "LEAGUE_STAGE",
+            "type": "TOTAL",
+            "group": "League phase",
+            "table": []
+          }
+        ]
+      },
       "onde_assistir_br": [
         "CazéTV"
       ],
@@ -1337,9 +1755,9 @@
       ],
       "fixture": {
         "id": 401915800,
-        "referee": null,
+        "referee": "",
         "timezone": "UTC",
-        "date": "2026-12-10T17:45Z",
+        "date": "2026-12-10T17:45:00Z",
         "timestamp": 1796924700,
         "periods": {
           "first": null,
@@ -1358,13 +1776,13 @@
         }
       },
       "league": {
-        "id": "uefa.europa.conf",
+        "id": 848,
         "name": "UEFA Conference League",
         "country": "Europe",
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/20296.png",
-        "flag": null,
+        "flag": "https://crests.football-data.org/EUR.svg",
         "season": 2026,
-        "round": null,
+        "round": "Regular Season - 6",
         "standings": true
       },
       "teams": {
@@ -1387,30 +1805,33 @@
       }
     },
     {
-      "id": 401915736,
-      "utcDate": "2026-12-10T17:45Z",
-      "status": "TIMED",
-      "matchday": null,
-      "stage": null,
       "area": {
-        "id": null,
+        "id": 2077,
         "name": "Europe",
         "code": "EUR",
-        "flag": null
+        "flag": "https://crests.football-data.org/EUR.svg"
       },
       "competition": {
-        "id": "uefa.europa.conf",
+        "id": 848,
         "name": "UEFA Conference League",
         "code": "ECL",
         "type": "CUP",
         "emblem": "https://a.espncdn.com/i/leaguelogos/soccer/500/20296.png"
       },
       "season": {
-        "id": null,
+        "id": 2026,
         "startDate": "2026-07-01",
-        "endDate": null,
-        "currentMatchday": null
+        "endDate": "2027-05-31",
+        "currentMatchday": 6,
+        "winner": null
       },
+      "id": 401915736,
+      "utcDate": "2026-12-10T17:45:00Z",
+      "status": "TIMED",
+      "matchday": 6,
+      "stage": "LEAGUE_STAGE",
+      "group": null,
+      "lastUpdated": "2026-12-10T09:03:49Z",
       "homeTeam": {
         "id": 2922,
         "name": "Getafe",
@@ -1453,8 +1874,43 @@
           "away": null
         }
       },
+      "odds": {
+        "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+      },
       "referees": [],
-      "app_standings": null,
+      "app_standings": {
+        "filters": {
+          "season": "2026"
+        },
+        "area": {
+          "id": 2077,
+          "name": "Europe",
+          "code": "EUR",
+          "flag": "https://crests.football-data.org/EUR.svg"
+        },
+        "competition": {
+          "id": 848,
+          "name": "UEFA Conference League",
+          "code": "ECL",
+          "type": "CUP",
+          "emblem": "https://a.espncdn.com/i/leaguelogos/soccer/500/20296.png"
+        },
+        "season": {
+          "id": 2026,
+          "startDate": "2026-07-01",
+          "endDate": "2027-05-31",
+          "currentMatchday": 6,
+          "winner": null
+        },
+        "standings": [
+          {
+            "stage": "LEAGUE_STAGE",
+            "type": "TOTAL",
+            "group": "League phase",
+            "table": []
+          }
+        ]
+      },
       "onde_assistir_br": [
         "CazéTV"
       ],
@@ -1463,9 +1919,9 @@
       ],
       "fixture": {
         "id": 401915736,
-        "referee": null,
+        "referee": "",
         "timezone": "UTC",
-        "date": "2026-12-10T17:45Z",
+        "date": "2026-12-10T17:45:00Z",
         "timestamp": 1796924700,
         "periods": {
           "first": null,
@@ -1484,13 +1940,13 @@
         }
       },
       "league": {
-        "id": "uefa.europa.conf",
+        "id": 848,
         "name": "UEFA Conference League",
         "country": "Europe",
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/20296.png",
-        "flag": null,
+        "flag": "https://crests.football-data.org/EUR.svg",
         "season": 2026,
-        "round": null,
+        "round": "Regular Season - 6",
         "standings": true
       },
       "teams": {
@@ -1513,30 +1969,33 @@
       }
     },
     {
-      "id": 401915799,
-      "utcDate": "2026-12-10T17:45Z",
-      "status": "TIMED",
-      "matchday": null,
-      "stage": null,
       "area": {
-        "id": null,
+        "id": 2077,
         "name": "Europe",
         "code": "EUR",
-        "flag": null
+        "flag": "https://crests.football-data.org/EUR.svg"
       },
       "competition": {
-        "id": "uefa.europa.conf",
+        "id": 848,
         "name": "UEFA Conference League",
         "code": "ECL",
         "type": "CUP",
         "emblem": "https://a.espncdn.com/i/leaguelogos/soccer/500/20296.png"
       },
       "season": {
-        "id": null,
+        "id": 2026,
         "startDate": "2026-07-01",
-        "endDate": null,
-        "currentMatchday": null
+        "endDate": "2027-05-31",
+        "currentMatchday": 6,
+        "winner": null
       },
+      "id": 401915799,
+      "utcDate": "2026-12-10T17:45:00Z",
+      "status": "TIMED",
+      "matchday": 6,
+      "stage": "LEAGUE_STAGE",
+      "group": null,
+      "lastUpdated": "2026-12-10T09:03:49Z",
       "homeTeam": {
         "id": 20025,
         "name": "Iberia 1999",
@@ -1579,8 +2038,43 @@
           "away": null
         }
       },
+      "odds": {
+        "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+      },
       "referees": [],
-      "app_standings": null,
+      "app_standings": {
+        "filters": {
+          "season": "2026"
+        },
+        "area": {
+          "id": 2077,
+          "name": "Europe",
+          "code": "EUR",
+          "flag": "https://crests.football-data.org/EUR.svg"
+        },
+        "competition": {
+          "id": 848,
+          "name": "UEFA Conference League",
+          "code": "ECL",
+          "type": "CUP",
+          "emblem": "https://a.espncdn.com/i/leaguelogos/soccer/500/20296.png"
+        },
+        "season": {
+          "id": 2026,
+          "startDate": "2026-07-01",
+          "endDate": "2027-05-31",
+          "currentMatchday": 6,
+          "winner": null
+        },
+        "standings": [
+          {
+            "stage": "LEAGUE_STAGE",
+            "type": "TOTAL",
+            "group": "League phase",
+            "table": []
+          }
+        ]
+      },
       "onde_assistir_br": [
         "CazéTV"
       ],
@@ -1589,9 +2083,9 @@
       ],
       "fixture": {
         "id": 401915799,
-        "referee": null,
+        "referee": "",
         "timezone": "UTC",
-        "date": "2026-12-10T17:45Z",
+        "date": "2026-12-10T17:45:00Z",
         "timestamp": 1796924700,
         "periods": {
           "first": null,
@@ -1610,13 +2104,13 @@
         }
       },
       "league": {
-        "id": "uefa.europa.conf",
+        "id": 848,
         "name": "UEFA Conference League",
         "country": "Europe",
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/20296.png",
-        "flag": null,
+        "flag": "https://crests.football-data.org/EUR.svg",
         "season": 2026,
-        "round": null,
+        "round": "Regular Season - 6",
         "standings": true
       },
       "teams": {
@@ -1639,30 +2133,33 @@
       }
     },
     {
-      "id": 401915735,
-      "utcDate": "2026-12-10T17:45Z",
-      "status": "TIMED",
-      "matchday": null,
-      "stage": null,
       "area": {
-        "id": null,
+        "id": 2077,
         "name": "Europe",
         "code": "EUR",
-        "flag": null
+        "flag": "https://crests.football-data.org/EUR.svg"
       },
       "competition": {
-        "id": "uefa.europa.conf",
+        "id": 848,
         "name": "UEFA Conference League",
         "code": "ECL",
         "type": "CUP",
         "emblem": "https://a.espncdn.com/i/leaguelogos/soccer/500/20296.png"
       },
       "season": {
-        "id": null,
+        "id": 2026,
         "startDate": "2026-07-01",
-        "endDate": null,
-        "currentMatchday": null
+        "endDate": "2027-05-31",
+        "currentMatchday": 6,
+        "winner": null
       },
+      "id": 401915735,
+      "utcDate": "2026-12-10T17:45:00Z",
+      "status": "TIMED",
+      "matchday": 6,
+      "stage": "LEAGUE_STAGE",
+      "group": null,
+      "lastUpdated": "2026-12-10T09:03:49Z",
       "homeTeam": {
         "id": 8169,
         "name": "KuPS Kuopio",
@@ -1705,8 +2202,43 @@
           "away": null
         }
       },
+      "odds": {
+        "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+      },
       "referees": [],
-      "app_standings": null,
+      "app_standings": {
+        "filters": {
+          "season": "2026"
+        },
+        "area": {
+          "id": 2077,
+          "name": "Europe",
+          "code": "EUR",
+          "flag": "https://crests.football-data.org/EUR.svg"
+        },
+        "competition": {
+          "id": 848,
+          "name": "UEFA Conference League",
+          "code": "ECL",
+          "type": "CUP",
+          "emblem": "https://a.espncdn.com/i/leaguelogos/soccer/500/20296.png"
+        },
+        "season": {
+          "id": 2026,
+          "startDate": "2026-07-01",
+          "endDate": "2027-05-31",
+          "currentMatchday": 6,
+          "winner": null
+        },
+        "standings": [
+          {
+            "stage": "LEAGUE_STAGE",
+            "type": "TOTAL",
+            "group": "League phase",
+            "table": []
+          }
+        ]
+      },
       "onde_assistir_br": [
         "CazéTV"
       ],
@@ -1715,9 +2247,9 @@
       ],
       "fixture": {
         "id": 401915735,
-        "referee": null,
+        "referee": "",
         "timezone": "UTC",
-        "date": "2026-12-10T17:45Z",
+        "date": "2026-12-10T17:45:00Z",
         "timestamp": 1796924700,
         "periods": {
           "first": null,
@@ -1736,13 +2268,13 @@
         }
       },
       "league": {
-        "id": "uefa.europa.conf",
+        "id": 848,
         "name": "UEFA Conference League",
         "country": "Europe",
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/20296.png",
-        "flag": null,
+        "flag": "https://crests.football-data.org/EUR.svg",
         "season": 2026,
-        "round": null,
+        "round": "Regular Season - 6",
         "standings": true
       },
       "teams": {
@@ -1765,30 +2297,33 @@
       }
     },
     {
-      "id": 401915798,
-      "utcDate": "2026-12-10T17:45Z",
-      "status": "TIMED",
-      "matchday": null,
-      "stage": null,
       "area": {
-        "id": null,
+        "id": 2077,
         "name": "Europe",
         "code": "EUR",
-        "flag": null
+        "flag": "https://crests.football-data.org/EUR.svg"
       },
       "competition": {
-        "id": "uefa.europa.conf",
+        "id": 848,
         "name": "UEFA Conference League",
         "code": "ECL",
         "type": "CUP",
         "emblem": "https://a.espncdn.com/i/leaguelogos/soccer/500/20296.png"
       },
       "season": {
-        "id": null,
+        "id": 2026,
         "startDate": "2026-07-01",
-        "endDate": null,
-        "currentMatchday": null
+        "endDate": "2027-05-31",
+        "currentMatchday": 6,
+        "winner": null
       },
+      "id": 401915798,
+      "utcDate": "2026-12-10T17:45:00Z",
+      "status": "TIMED",
+      "matchday": 6,
+      "stage": "LEAGUE_STAGE",
+      "group": null,
+      "lastUpdated": "2026-12-10T09:03:49Z",
       "homeTeam": {
         "id": 17856,
         "name": "Lincoln Red Imps",
@@ -1831,8 +2366,43 @@
           "away": null
         }
       },
+      "odds": {
+        "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+      },
       "referees": [],
-      "app_standings": null,
+      "app_standings": {
+        "filters": {
+          "season": "2026"
+        },
+        "area": {
+          "id": 2077,
+          "name": "Europe",
+          "code": "EUR",
+          "flag": "https://crests.football-data.org/EUR.svg"
+        },
+        "competition": {
+          "id": 848,
+          "name": "UEFA Conference League",
+          "code": "ECL",
+          "type": "CUP",
+          "emblem": "https://a.espncdn.com/i/leaguelogos/soccer/500/20296.png"
+        },
+        "season": {
+          "id": 2026,
+          "startDate": "2026-07-01",
+          "endDate": "2027-05-31",
+          "currentMatchday": 6,
+          "winner": null
+        },
+        "standings": [
+          {
+            "stage": "LEAGUE_STAGE",
+            "type": "TOTAL",
+            "group": "League phase",
+            "table": []
+          }
+        ]
+      },
       "onde_assistir_br": [
         "CazéTV"
       ],
@@ -1841,9 +2411,9 @@
       ],
       "fixture": {
         "id": 401915798,
-        "referee": null,
+        "referee": "",
         "timezone": "UTC",
-        "date": "2026-12-10T17:45Z",
+        "date": "2026-12-10T17:45:00Z",
         "timestamp": 1796924700,
         "periods": {
           "first": null,
@@ -1862,13 +2432,13 @@
         }
       },
       "league": {
-        "id": "uefa.europa.conf",
+        "id": 848,
         "name": "UEFA Conference League",
         "country": "Europe",
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/20296.png",
-        "flag": null,
+        "flag": "https://crests.football-data.org/EUR.svg",
         "season": 2026,
-        "round": null,
+        "round": "Regular Season - 6",
         "standings": true
       },
       "teams": {
@@ -1891,30 +2461,33 @@
       }
     },
     {
-      "id": 401915734,
-      "utcDate": "2026-12-10T17:45Z",
-      "status": "TIMED",
-      "matchday": null,
-      "stage": null,
       "area": {
-        "id": null,
+        "id": 2077,
         "name": "Europe",
         "code": "EUR",
-        "flag": null
+        "flag": "https://crests.football-data.org/EUR.svg"
       },
       "competition": {
-        "id": "uefa.europa.conf",
+        "id": 848,
         "name": "UEFA Conference League",
         "code": "ECL",
         "type": "CUP",
         "emblem": "https://a.espncdn.com/i/leaguelogos/soccer/500/20296.png"
       },
       "season": {
-        "id": null,
+        "id": 2026,
         "startDate": "2026-07-01",
-        "endDate": null,
-        "currentMatchday": null
+        "endDate": "2027-05-31",
+        "currentMatchday": 6,
+        "winner": null
       },
+      "id": 401915734,
+      "utcDate": "2026-12-10T17:45:00Z",
+      "status": "TIMED",
+      "matchday": 6,
+      "stage": "LEAGUE_STAGE",
+      "group": null,
+      "lastUpdated": "2026-12-10T09:03:49Z",
       "homeTeam": {
         "id": 19246,
         "name": "Riga FC",
@@ -1957,8 +2530,43 @@
           "away": null
         }
       },
+      "odds": {
+        "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+      },
       "referees": [],
-      "app_standings": null,
+      "app_standings": {
+        "filters": {
+          "season": "2026"
+        },
+        "area": {
+          "id": 2077,
+          "name": "Europe",
+          "code": "EUR",
+          "flag": "https://crests.football-data.org/EUR.svg"
+        },
+        "competition": {
+          "id": 848,
+          "name": "UEFA Conference League",
+          "code": "ECL",
+          "type": "CUP",
+          "emblem": "https://a.espncdn.com/i/leaguelogos/soccer/500/20296.png"
+        },
+        "season": {
+          "id": 2026,
+          "startDate": "2026-07-01",
+          "endDate": "2027-05-31",
+          "currentMatchday": 6,
+          "winner": null
+        },
+        "standings": [
+          {
+            "stage": "LEAGUE_STAGE",
+            "type": "TOTAL",
+            "group": "League phase",
+            "table": []
+          }
+        ]
+      },
       "onde_assistir_br": [
         "CazéTV"
       ],
@@ -1967,9 +2575,9 @@
       ],
       "fixture": {
         "id": 401915734,
-        "referee": null,
+        "referee": "",
         "timezone": "UTC",
-        "date": "2026-12-10T17:45Z",
+        "date": "2026-12-10T17:45:00Z",
         "timestamp": 1796924700,
         "periods": {
           "first": null,
@@ -1988,13 +2596,13 @@
         }
       },
       "league": {
-        "id": "uefa.europa.conf",
+        "id": 848,
         "name": "UEFA Conference League",
         "country": "Europe",
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/20296.png",
-        "flag": null,
+        "flag": "https://crests.football-data.org/EUR.svg",
         "season": 2026,
-        "round": null,
+        "round": "Regular Season - 6",
         "standings": true
       },
       "teams": {
@@ -2017,30 +2625,33 @@
       }
     },
     {
-      "id": 401915733,
-      "utcDate": "2026-12-10T17:45Z",
-      "status": "TIMED",
-      "matchday": null,
-      "stage": null,
       "area": {
-        "id": null,
+        "id": 2077,
         "name": "Europe",
         "code": "EUR",
-        "flag": null
+        "flag": "https://crests.football-data.org/EUR.svg"
       },
       "competition": {
-        "id": "uefa.europa.conf",
+        "id": 848,
         "name": "UEFA Conference League",
         "code": "ECL",
         "type": "CUP",
         "emblem": "https://a.espncdn.com/i/leaguelogos/soccer/500/20296.png"
       },
       "season": {
-        "id": null,
+        "id": 2026,
         "startDate": "2026-07-01",
-        "endDate": null,
-        "currentMatchday": null
+        "endDate": "2027-05-31",
+        "currentMatchday": 6,
+        "winner": null
       },
+      "id": 401915733,
+      "utcDate": "2026-12-10T17:45:00Z",
+      "status": "TIMED",
+      "matchday": 6,
+      "stage": "LEAGUE_STAGE",
+      "group": null,
+      "lastUpdated": "2026-12-10T09:03:49Z",
       "homeTeam": {
         "id": 126,
         "name": "SC Freiburg",
@@ -2083,8 +2694,43 @@
           "away": null
         }
       },
+      "odds": {
+        "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+      },
       "referees": [],
-      "app_standings": null,
+      "app_standings": {
+        "filters": {
+          "season": "2026"
+        },
+        "area": {
+          "id": 2077,
+          "name": "Europe",
+          "code": "EUR",
+          "flag": "https://crests.football-data.org/EUR.svg"
+        },
+        "competition": {
+          "id": 848,
+          "name": "UEFA Conference League",
+          "code": "ECL",
+          "type": "CUP",
+          "emblem": "https://a.espncdn.com/i/leaguelogos/soccer/500/20296.png"
+        },
+        "season": {
+          "id": 2026,
+          "startDate": "2026-07-01",
+          "endDate": "2027-05-31",
+          "currentMatchday": 6,
+          "winner": null
+        },
+        "standings": [
+          {
+            "stage": "LEAGUE_STAGE",
+            "type": "TOTAL",
+            "group": "League phase",
+            "table": []
+          }
+        ]
+      },
       "onde_assistir_br": [
         "CazéTV"
       ],
@@ -2093,9 +2739,9 @@
       ],
       "fixture": {
         "id": 401915733,
-        "referee": null,
+        "referee": "",
         "timezone": "UTC",
-        "date": "2026-12-10T17:45Z",
+        "date": "2026-12-10T17:45:00Z",
         "timestamp": 1796924700,
         "periods": {
           "first": null,
@@ -2114,13 +2760,13 @@
         }
       },
       "league": {
-        "id": "uefa.europa.conf",
+        "id": 848,
         "name": "UEFA Conference League",
         "country": "Europe",
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/20296.png",
-        "flag": null,
+        "flag": "https://crests.football-data.org/EUR.svg",
         "season": 2026,
-        "round": null,
+        "round": "Regular Season - 6",
         "standings": true
       },
       "teams": {
@@ -2143,30 +2789,33 @@
       }
     },
     {
-      "id": 401915797,
-      "utcDate": "2026-12-10T17:45Z",
-      "status": "TIMED",
-      "matchday": null,
-      "stage": null,
       "area": {
-        "id": null,
+        "id": 2077,
         "name": "Europe",
         "code": "EUR",
-        "flag": null
+        "flag": "https://crests.football-data.org/EUR.svg"
       },
       "competition": {
-        "id": "uefa.europa.conf",
+        "id": 848,
         "name": "UEFA Conference League",
         "code": "ECL",
         "type": "CUP",
         "emblem": "https://a.espncdn.com/i/leaguelogos/soccer/500/20296.png"
       },
       "season": {
-        "id": null,
+        "id": 2026,
         "startDate": "2026-07-01",
-        "endDate": null,
-        "currentMatchday": null
+        "endDate": "2027-05-31",
+        "currentMatchday": 6,
+        "winner": null
       },
+      "id": 401915797,
+      "utcDate": "2026-12-10T17:45:00Z",
+      "status": "TIMED",
+      "matchday": 6,
+      "stage": "LEAGUE_STAGE",
+      "group": null,
+      "lastUpdated": "2026-12-10T09:03:49Z",
       "homeTeam": {
         "id": 620,
         "name": "SK Brann",
@@ -2209,8 +2858,43 @@
           "away": null
         }
       },
+      "odds": {
+        "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+      },
       "referees": [],
-      "app_standings": null,
+      "app_standings": {
+        "filters": {
+          "season": "2026"
+        },
+        "area": {
+          "id": 2077,
+          "name": "Europe",
+          "code": "EUR",
+          "flag": "https://crests.football-data.org/EUR.svg"
+        },
+        "competition": {
+          "id": 848,
+          "name": "UEFA Conference League",
+          "code": "ECL",
+          "type": "CUP",
+          "emblem": "https://a.espncdn.com/i/leaguelogos/soccer/500/20296.png"
+        },
+        "season": {
+          "id": 2026,
+          "startDate": "2026-07-01",
+          "endDate": "2027-05-31",
+          "currentMatchday": 6,
+          "winner": null
+        },
+        "standings": [
+          {
+            "stage": "LEAGUE_STAGE",
+            "type": "TOTAL",
+            "group": "League phase",
+            "table": []
+          }
+        ]
+      },
       "onde_assistir_br": [
         "CazéTV"
       ],
@@ -2219,9 +2903,9 @@
       ],
       "fixture": {
         "id": 401915797,
-        "referee": null,
+        "referee": "",
         "timezone": "UTC",
-        "date": "2026-12-10T17:45Z",
+        "date": "2026-12-10T17:45:00Z",
         "timestamp": 1796924700,
         "periods": {
           "first": null,
@@ -2240,13 +2924,13 @@
         }
       },
       "league": {
-        "id": "uefa.europa.conf",
+        "id": 848,
         "name": "UEFA Conference League",
         "country": "Europe",
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/20296.png",
-        "flag": null,
+        "flag": "https://crests.football-data.org/EUR.svg",
         "season": 2026,
-        "round": null,
+        "round": "Regular Season - 6",
         "standings": true
       },
       "teams": {
@@ -2269,30 +2953,33 @@
       }
     },
     {
-      "id": 401915796,
-      "utcDate": "2026-12-10T17:45Z",
-      "status": "TIMED",
-      "matchday": null,
-      "stage": null,
       "area": {
-        "id": null,
+        "id": 2077,
         "name": "Europe",
         "code": "EUR",
-        "flag": null
+        "flag": "https://crests.football-data.org/EUR.svg"
       },
       "competition": {
-        "id": "uefa.europa.conf",
+        "id": 848,
         "name": "UEFA Conference League",
         "code": "ECL",
         "type": "CUP",
         "emblem": "https://a.espncdn.com/i/leaguelogos/soccer/500/20296.png"
       },
       "season": {
-        "id": null,
+        "id": 2026,
         "startDate": "2026-07-01",
-        "endDate": null,
-        "currentMatchday": null
+        "endDate": "2027-05-31",
+        "currentMatchday": 6,
+        "winner": null
       },
+      "id": 401915796,
+      "utcDate": "2026-12-10T17:45:00Z",
+      "status": "TIMED",
+      "matchday": 6,
+      "stage": "LEAGUE_STAGE",
+      "group": null,
+      "lastUpdated": "2026-12-10T09:03:49Z",
       "homeTeam": {
         "id": 997,
         "name": "Trabzonspor",
@@ -2335,8 +3022,43 @@
           "away": null
         }
       },
+      "odds": {
+        "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+      },
       "referees": [],
-      "app_standings": null,
+      "app_standings": {
+        "filters": {
+          "season": "2026"
+        },
+        "area": {
+          "id": 2077,
+          "name": "Europe",
+          "code": "EUR",
+          "flag": "https://crests.football-data.org/EUR.svg"
+        },
+        "competition": {
+          "id": 848,
+          "name": "UEFA Conference League",
+          "code": "ECL",
+          "type": "CUP",
+          "emblem": "https://a.espncdn.com/i/leaguelogos/soccer/500/20296.png"
+        },
+        "season": {
+          "id": 2026,
+          "startDate": "2026-07-01",
+          "endDate": "2027-05-31",
+          "currentMatchday": 6,
+          "winner": null
+        },
+        "standings": [
+          {
+            "stage": "LEAGUE_STAGE",
+            "type": "TOTAL",
+            "group": "League phase",
+            "table": []
+          }
+        ]
+      },
       "onde_assistir_br": [
         "CazéTV"
       ],
@@ -2345,9 +3067,9 @@
       ],
       "fixture": {
         "id": 401915796,
-        "referee": null,
+        "referee": "",
         "timezone": "UTC",
-        "date": "2026-12-10T17:45Z",
+        "date": "2026-12-10T17:45:00Z",
         "timestamp": 1796924700,
         "periods": {
           "first": null,
@@ -2366,13 +3088,13 @@
         }
       },
       "league": {
-        "id": "uefa.europa.conf",
+        "id": 848,
         "name": "UEFA Conference League",
         "country": "Europe",
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/20296.png",
-        "flag": null,
+        "flag": "https://crests.football-data.org/EUR.svg",
         "season": 2026,
-        "round": null,
+        "round": "Regular Season - 6",
         "standings": true
       },
       "teams": {
@@ -2395,30 +3117,33 @@
       }
     },
     {
-      "id": 401915493,
-      "utcDate": "2026-12-10T20:00Z",
-      "status": "TIMED",
-      "matchday": null,
-      "stage": null,
       "area": {
-        "id": null,
+        "id": 2077,
         "name": "Europe",
         "code": "EUR",
-        "flag": null
+        "flag": "https://crests.football-data.org/EUR.svg"
       },
       "competition": {
-        "id": "uefa.europa",
+        "id": 3,
         "name": "UEFA Europa League",
         "code": "EL",
         "type": "CUP",
         "emblem": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png"
       },
       "season": {
-        "id": null,
+        "id": 2026,
         "startDate": "2026-07-01",
-        "endDate": null,
-        "currentMatchday": null
+        "endDate": "2027-05-31",
+        "currentMatchday": 6,
+        "winner": null
       },
+      "id": 401915493,
+      "utcDate": "2026-12-10T20:00:00Z",
+      "status": "TIMED",
+      "matchday": 6,
+      "stage": "LEAGUE_STAGE",
+      "group": null,
+      "lastUpdated": "2026-12-10T09:03:49Z",
       "homeTeam": {
         "id": 103,
         "name": "AC Milan",
@@ -2461,8 +3186,43 @@
           "away": null
         }
       },
+      "odds": {
+        "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+      },
       "referees": [],
-      "app_standings": null,
+      "app_standings": {
+        "filters": {
+          "season": "2026"
+        },
+        "area": {
+          "id": 2077,
+          "name": "Europe",
+          "code": "EUR",
+          "flag": "https://crests.football-data.org/EUR.svg"
+        },
+        "competition": {
+          "id": 3,
+          "name": "UEFA Europa League",
+          "code": "EL",
+          "type": "CUP",
+          "emblem": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png"
+        },
+        "season": {
+          "id": 2026,
+          "startDate": "2026-07-01",
+          "endDate": "2027-05-31",
+          "currentMatchday": 6,
+          "winner": null
+        },
+        "standings": [
+          {
+            "stage": "LEAGUE_STAGE",
+            "type": "TOTAL",
+            "group": "League phase",
+            "table": []
+          }
+        ]
+      },
       "onde_assistir_br": [
         "CazéTV"
       ],
@@ -2471,9 +3231,9 @@
       ],
       "fixture": {
         "id": 401915493,
-        "referee": null,
+        "referee": "",
         "timezone": "UTC",
-        "date": "2026-12-10T20:00Z",
+        "date": "2026-12-10T20:00:00Z",
         "timestamp": 1796932800,
         "periods": {
           "first": null,
@@ -2492,13 +3252,13 @@
         }
       },
       "league": {
-        "id": "uefa.europa",
+        "id": 3,
         "name": "UEFA Europa League",
         "country": "Europe",
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png",
-        "flag": null,
+        "flag": "https://crests.football-data.org/EUR.svg",
         "season": 2026,
-        "round": null,
+        "round": "Regular Season - 6",
         "standings": true
       },
       "teams": {
@@ -2521,30 +3281,33 @@
       }
     },
     {
-      "id": 401915488,
-      "utcDate": "2026-12-10T20:00Z",
-      "status": "TIMED",
-      "matchday": null,
-      "stage": null,
       "area": {
-        "id": null,
+        "id": 2077,
         "name": "Europe",
         "code": "EUR",
-        "flag": null
+        "flag": "https://crests.football-data.org/EUR.svg"
       },
       "competition": {
-        "id": "uefa.europa",
+        "id": 3,
         "name": "UEFA Europa League",
         "code": "EL",
         "type": "CUP",
         "emblem": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png"
       },
       "season": {
-        "id": null,
+        "id": 2026,
         "startDate": "2026-07-01",
-        "endDate": null,
-        "currentMatchday": null
+        "endDate": "2027-05-31",
+        "currentMatchday": 6,
+        "winner": null
       },
+      "id": 401915488,
+      "utcDate": "2026-12-10T20:00:00Z",
+      "status": "TIMED",
+      "matchday": 6,
+      "stage": "LEAGUE_STAGE",
+      "group": null,
+      "lastUpdated": "2026-12-10T09:03:49Z",
       "homeTeam": {
         "id": 349,
         "name": "AFC Bournemouth",
@@ -2587,8 +3350,43 @@
           "away": null
         }
       },
+      "odds": {
+        "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+      },
       "referees": [],
-      "app_standings": null,
+      "app_standings": {
+        "filters": {
+          "season": "2026"
+        },
+        "area": {
+          "id": 2077,
+          "name": "Europe",
+          "code": "EUR",
+          "flag": "https://crests.football-data.org/EUR.svg"
+        },
+        "competition": {
+          "id": 3,
+          "name": "UEFA Europa League",
+          "code": "EL",
+          "type": "CUP",
+          "emblem": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png"
+        },
+        "season": {
+          "id": 2026,
+          "startDate": "2026-07-01",
+          "endDate": "2027-05-31",
+          "currentMatchday": 6,
+          "winner": null
+        },
+        "standings": [
+          {
+            "stage": "LEAGUE_STAGE",
+            "type": "TOTAL",
+            "group": "League phase",
+            "table": []
+          }
+        ]
+      },
       "onde_assistir_br": [
         "CazéTV"
       ],
@@ -2597,9 +3395,9 @@
       ],
       "fixture": {
         "id": 401915488,
-        "referee": null,
+        "referee": "",
         "timezone": "UTC",
-        "date": "2026-12-10T20:00Z",
+        "date": "2026-12-10T20:00:00Z",
         "timestamp": 1796932800,
         "periods": {
           "first": null,
@@ -2618,13 +3416,13 @@
         }
       },
       "league": {
-        "id": "uefa.europa",
+        "id": 3,
         "name": "UEFA Europa League",
         "country": "Europe",
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png",
-        "flag": null,
+        "flag": "https://crests.football-data.org/EUR.svg",
         "season": 2026,
-        "round": null,
+        "round": "Regular Season - 6",
         "standings": true
       },
       "teams": {
@@ -2647,30 +3445,33 @@
       }
     },
     {
-      "id": 401915492,
-      "utcDate": "2026-12-10T20:00Z",
-      "status": "TIMED",
-      "matchday": null,
-      "stage": null,
       "area": {
-        "id": null,
+        "id": 2077,
         "name": "Europe",
         "code": "EUR",
-        "flag": null
+        "flag": "https://crests.football-data.org/EUR.svg"
       },
       "competition": {
-        "id": "uefa.europa",
+        "id": 3,
         "name": "UEFA Europa League",
         "code": "EL",
         "type": "CUP",
         "emblem": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png"
       },
       "season": {
-        "id": null,
+        "id": 2026,
         "startDate": "2026-07-01",
-        "endDate": null,
-        "currentMatchday": null
+        "endDate": "2027-05-31",
+        "currentMatchday": 6,
+        "winner": null
       },
+      "id": 401915492,
+      "utcDate": "2026-12-10T20:00:00Z",
+      "status": "TIMED",
+      "matchday": 6,
+      "stage": "LEAGUE_STAGE",
+      "group": null,
+      "lastUpdated": "2026-12-10T09:03:49Z",
       "homeTeam": {
         "id": 131,
         "name": "Bayer Leverkusen",
@@ -2713,8 +3514,43 @@
           "away": null
         }
       },
+      "odds": {
+        "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+      },
       "referees": [],
-      "app_standings": null,
+      "app_standings": {
+        "filters": {
+          "season": "2026"
+        },
+        "area": {
+          "id": 2077,
+          "name": "Europe",
+          "code": "EUR",
+          "flag": "https://crests.football-data.org/EUR.svg"
+        },
+        "competition": {
+          "id": 3,
+          "name": "UEFA Europa League",
+          "code": "EL",
+          "type": "CUP",
+          "emblem": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png"
+        },
+        "season": {
+          "id": 2026,
+          "startDate": "2026-07-01",
+          "endDate": "2027-05-31",
+          "currentMatchday": 6,
+          "winner": null
+        },
+        "standings": [
+          {
+            "stage": "LEAGUE_STAGE",
+            "type": "TOTAL",
+            "group": "League phase",
+            "table": []
+          }
+        ]
+      },
       "onde_assistir_br": [
         "CazéTV"
       ],
@@ -2723,9 +3559,9 @@
       ],
       "fixture": {
         "id": 401915492,
-        "referee": null,
+        "referee": "",
         "timezone": "UTC",
-        "date": "2026-12-10T20:00Z",
+        "date": "2026-12-10T20:00:00Z",
         "timestamp": 1796932800,
         "periods": {
           "first": null,
@@ -2744,13 +3580,13 @@
         }
       },
       "league": {
-        "id": "uefa.europa",
+        "id": 3,
         "name": "UEFA Europa League",
         "country": "Europe",
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png",
-        "flag": null,
+        "flag": "https://crests.football-data.org/EUR.svg",
         "season": 2026,
-        "round": null,
+        "round": "Regular Season - 6",
         "standings": true
       },
       "teams": {
@@ -2773,30 +3609,33 @@
       }
     },
     {
-      "id": 401915491,
-      "utcDate": "2026-12-10T20:00Z",
-      "status": "TIMED",
-      "matchday": null,
-      "stage": null,
       "area": {
-        "id": null,
+        "id": 2077,
         "name": "Europe",
         "code": "EUR",
-        "flag": null
+        "flag": "https://crests.football-data.org/EUR.svg"
       },
       "competition": {
-        "id": "uefa.europa",
+        "id": 3,
         "name": "UEFA Europa League",
         "code": "EL",
         "type": "CUP",
         "emblem": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png"
       },
       "season": {
-        "id": null,
+        "id": 2026,
         "startDate": "2026-07-01",
-        "endDate": null,
-        "currentMatchday": null
+        "endDate": "2027-05-31",
+        "currentMatchday": 6,
+        "winner": null
       },
+      "id": 401915491,
+      "utcDate": "2026-12-10T20:00:00Z",
+      "status": "TIMED",
+      "matchday": 6,
+      "stage": "LEAGUE_STAGE",
+      "group": null,
+      "lastUpdated": "2026-12-10T09:03:49Z",
       "homeTeam": {
         "id": 1929,
         "name": "Benfica",
@@ -2839,8 +3678,43 @@
           "away": null
         }
       },
+      "odds": {
+        "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+      },
       "referees": [],
-      "app_standings": null,
+      "app_standings": {
+        "filters": {
+          "season": "2026"
+        },
+        "area": {
+          "id": 2077,
+          "name": "Europe",
+          "code": "EUR",
+          "flag": "https://crests.football-data.org/EUR.svg"
+        },
+        "competition": {
+          "id": 3,
+          "name": "UEFA Europa League",
+          "code": "EL",
+          "type": "CUP",
+          "emblem": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png"
+        },
+        "season": {
+          "id": 2026,
+          "startDate": "2026-07-01",
+          "endDate": "2027-05-31",
+          "currentMatchday": 6,
+          "winner": null
+        },
+        "standings": [
+          {
+            "stage": "LEAGUE_STAGE",
+            "type": "TOTAL",
+            "group": "League phase",
+            "table": []
+          }
+        ]
+      },
       "onde_assistir_br": [
         "CazéTV"
       ],
@@ -2849,9 +3723,9 @@
       ],
       "fixture": {
         "id": 401915491,
-        "referee": null,
+        "referee": "",
         "timezone": "UTC",
-        "date": "2026-12-10T20:00Z",
+        "date": "2026-12-10T20:00:00Z",
         "timestamp": 1796932800,
         "periods": {
           "first": null,
@@ -2870,13 +3744,13 @@
         }
       },
       "league": {
-        "id": "uefa.europa",
+        "id": 3,
         "name": "UEFA Europa League",
         "country": "Europe",
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png",
-        "flag": null,
+        "flag": "https://crests.football-data.org/EUR.svg",
         "season": 2026,
-        "round": null,
+        "round": "Regular Season - 6",
         "standings": true
       },
       "teams": {
@@ -2899,30 +3773,33 @@
       }
     },
     {
-      "id": 401915486,
-      "utcDate": "2026-12-10T20:00Z",
-      "status": "TIMED",
-      "matchday": null,
-      "stage": null,
       "area": {
-        "id": null,
+        "id": 2077,
         "name": "Europe",
         "code": "EUR",
-        "flag": null
+        "flag": "https://crests.football-data.org/EUR.svg"
       },
       "competition": {
-        "id": "uefa.europa",
+        "id": 3,
         "name": "UEFA Europa League",
         "code": "EL",
         "type": "CUP",
         "emblem": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png"
       },
       "season": {
-        "id": null,
+        "id": 2026,
         "startDate": "2026-07-01",
-        "endDate": null,
-        "currentMatchday": null
+        "endDate": "2027-05-31",
+        "currentMatchday": 6,
+        "winner": null
       },
+      "id": 401915486,
+      "utcDate": "2026-12-10T20:00:00Z",
+      "status": "TIMED",
+      "matchday": 6,
+      "stage": "LEAGUE_STAGE",
+      "group": null,
+      "lastUpdated": "2026-12-10T09:03:49Z",
       "homeTeam": {
         "id": 2990,
         "name": "Lech Poznan",
@@ -2965,8 +3842,43 @@
           "away": null
         }
       },
+      "odds": {
+        "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+      },
       "referees": [],
-      "app_standings": null,
+      "app_standings": {
+        "filters": {
+          "season": "2026"
+        },
+        "area": {
+          "id": 2077,
+          "name": "Europe",
+          "code": "EUR",
+          "flag": "https://crests.football-data.org/EUR.svg"
+        },
+        "competition": {
+          "id": 3,
+          "name": "UEFA Europa League",
+          "code": "EL",
+          "type": "CUP",
+          "emblem": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png"
+        },
+        "season": {
+          "id": 2026,
+          "startDate": "2026-07-01",
+          "endDate": "2027-05-31",
+          "currentMatchday": 6,
+          "winner": null
+        },
+        "standings": [
+          {
+            "stage": "LEAGUE_STAGE",
+            "type": "TOTAL",
+            "group": "League phase",
+            "table": []
+          }
+        ]
+      },
       "onde_assistir_br": [
         "CazéTV"
       ],
@@ -2975,9 +3887,9 @@
       ],
       "fixture": {
         "id": 401915486,
-        "referee": null,
+        "referee": "",
         "timezone": "UTC",
-        "date": "2026-12-10T20:00Z",
+        "date": "2026-12-10T20:00:00Z",
         "timestamp": 1796932800,
         "periods": {
           "first": null,
@@ -2996,13 +3908,13 @@
         }
       },
       "league": {
-        "id": "uefa.europa",
+        "id": 3,
         "name": "UEFA Europa League",
         "country": "Europe",
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png",
-        "flag": null,
+        "flag": "https://crests.football-data.org/EUR.svg",
         "season": 2026,
-        "round": null,
+        "round": "Regular Season - 6",
         "standings": true
       },
       "teams": {
@@ -3025,30 +3937,33 @@
       }
     },
     {
-      "id": 401915510,
-      "utcDate": "2026-12-10T20:00Z",
-      "status": "TIMED",
-      "matchday": null,
-      "stage": null,
       "area": {
-        "id": null,
+        "id": 2077,
         "name": "Europe",
         "code": "EUR",
-        "flag": null
+        "flag": "https://crests.football-data.org/EUR.svg"
       },
       "competition": {
-        "id": "uefa.europa",
+        "id": 3,
         "name": "UEFA Europa League",
         "code": "EL",
         "type": "CUP",
         "emblem": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png"
       },
       "season": {
-        "id": null,
+        "id": 2026,
         "startDate": "2026-07-01",
-        "endDate": null,
-        "currentMatchday": null
+        "endDate": "2027-05-31",
+        "currentMatchday": 6,
+        "winner": null
       },
+      "id": 401915510,
+      "utcDate": "2026-12-10T20:00:00Z",
+      "status": "TIMED",
+      "matchday": 6,
+      "stage": "LEAGUE_STAGE",
+      "group": null,
+      "lastUpdated": "2026-12-10T09:03:49Z",
       "homeTeam": {
         "id": 490,
         "name": "Levski Sofia",
@@ -3091,8 +4006,43 @@
           "away": null
         }
       },
+      "odds": {
+        "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+      },
       "referees": [],
-      "app_standings": null,
+      "app_standings": {
+        "filters": {
+          "season": "2026"
+        },
+        "area": {
+          "id": 2077,
+          "name": "Europe",
+          "code": "EUR",
+          "flag": "https://crests.football-data.org/EUR.svg"
+        },
+        "competition": {
+          "id": 3,
+          "name": "UEFA Europa League",
+          "code": "EL",
+          "type": "CUP",
+          "emblem": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png"
+        },
+        "season": {
+          "id": 2026,
+          "startDate": "2026-07-01",
+          "endDate": "2027-05-31",
+          "currentMatchday": 6,
+          "winner": null
+        },
+        "standings": [
+          {
+            "stage": "LEAGUE_STAGE",
+            "type": "TOTAL",
+            "group": "League phase",
+            "table": []
+          }
+        ]
+      },
       "onde_assistir_br": [
         "CazéTV"
       ],
@@ -3101,9 +4051,9 @@
       ],
       "fixture": {
         "id": 401915510,
-        "referee": null,
+        "referee": "",
         "timezone": "UTC",
-        "date": "2026-12-10T20:00Z",
+        "date": "2026-12-10T20:00:00Z",
         "timestamp": 1796932800,
         "periods": {
           "first": null,
@@ -3122,13 +4072,13 @@
         }
       },
       "league": {
-        "id": "uefa.europa",
+        "id": 3,
         "name": "UEFA Europa League",
         "country": "Europe",
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png",
-        "flag": null,
+        "flag": "https://crests.football-data.org/EUR.svg",
         "season": 2026,
-        "round": null,
+        "round": "Regular Season - 6",
         "standings": true
       },
       "teams": {
@@ -3151,30 +4101,33 @@
       }
     },
     {
-      "id": 401915485,
-      "utcDate": "2026-12-10T20:00Z",
-      "status": "TIMED",
-      "matchday": null,
-      "stage": null,
       "area": {
-        "id": null,
+        "id": 2077,
         "name": "Europe",
         "code": "EUR",
-        "flag": null
+        "flag": "https://crests.football-data.org/EUR.svg"
       },
       "competition": {
-        "id": "uefa.europa",
+        "id": 3,
         "name": "UEFA Europa League",
         "code": "EL",
         "type": "CUP",
         "emblem": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png"
       },
       "season": {
-        "id": null,
+        "id": 2026,
         "startDate": "2026-07-01",
-        "endDate": null,
-        "currentMatchday": null
+        "endDate": "2027-05-31",
+        "currentMatchday": 6,
+        "winner": null
       },
+      "id": 401915485,
+      "utcDate": "2026-12-10T20:00:00Z",
+      "status": "TIMED",
+      "matchday": 6,
+      "stage": "LEAGUE_STAGE",
+      "group": null,
+      "lastUpdated": "2026-12-10T09:03:49Z",
       "homeTeam": {
         "id": 167,
         "name": "Lyon",
@@ -3217,8 +4170,43 @@
           "away": null
         }
       },
+      "odds": {
+        "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+      },
       "referees": [],
-      "app_standings": null,
+      "app_standings": {
+        "filters": {
+          "season": "2026"
+        },
+        "area": {
+          "id": 2077,
+          "name": "Europe",
+          "code": "EUR",
+          "flag": "https://crests.football-data.org/EUR.svg"
+        },
+        "competition": {
+          "id": 3,
+          "name": "UEFA Europa League",
+          "code": "EL",
+          "type": "CUP",
+          "emblem": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png"
+        },
+        "season": {
+          "id": 2026,
+          "startDate": "2026-07-01",
+          "endDate": "2027-05-31",
+          "currentMatchday": 6,
+          "winner": null
+        },
+        "standings": [
+          {
+            "stage": "LEAGUE_STAGE",
+            "type": "TOTAL",
+            "group": "League phase",
+            "table": []
+          }
+        ]
+      },
       "onde_assistir_br": [
         "CazéTV"
       ],
@@ -3227,9 +4215,9 @@
       ],
       "fixture": {
         "id": 401915485,
-        "referee": null,
+        "referee": "",
         "timezone": "UTC",
-        "date": "2026-12-10T20:00Z",
+        "date": "2026-12-10T20:00:00Z",
         "timestamp": 1796932800,
         "periods": {
           "first": null,
@@ -3248,13 +4236,13 @@
         }
       },
       "league": {
-        "id": "uefa.europa",
+        "id": 3,
         "name": "UEFA Europa League",
         "country": "Europe",
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png",
-        "flag": null,
+        "flag": "https://crests.football-data.org/EUR.svg",
         "season": 2026,
-        "round": null,
+        "round": "Regular Season - 6",
         "standings": true
       },
       "teams": {
@@ -3277,30 +4265,33 @@
       }
     },
     {
-      "id": 401915489,
-      "utcDate": "2026-12-10T20:00Z",
-      "status": "TIMED",
-      "matchday": null,
-      "stage": null,
       "area": {
-        "id": null,
+        "id": 2077,
         "name": "Europe",
         "code": "EUR",
-        "flag": null
+        "flag": "https://crests.football-data.org/EUR.svg"
       },
       "competition": {
-        "id": "uefa.europa",
+        "id": 3,
         "name": "UEFA Europa League",
         "code": "EL",
         "type": "CUP",
         "emblem": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png"
       },
       "season": {
-        "id": null,
+        "id": 2026,
         "startDate": "2026-07-01",
-        "endDate": null,
-        "currentMatchday": null
+        "endDate": "2027-05-31",
+        "currentMatchday": 6,
+        "winner": null
       },
+      "id": 401915489,
+      "utcDate": "2026-12-10T20:00:00Z",
+      "status": "TIMED",
+      "matchday": 6,
+      "stage": "LEAGUE_STAGE",
+      "group": null,
+      "lastUpdated": "2026-12-10T09:03:49Z",
       "homeTeam": {
         "id": 2790,
         "name": "RB Salzburg",
@@ -3343,8 +4334,43 @@
           "away": null
         }
       },
+      "odds": {
+        "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+      },
       "referees": [],
-      "app_standings": null,
+      "app_standings": {
+        "filters": {
+          "season": "2026"
+        },
+        "area": {
+          "id": 2077,
+          "name": "Europe",
+          "code": "EUR",
+          "flag": "https://crests.football-data.org/EUR.svg"
+        },
+        "competition": {
+          "id": 3,
+          "name": "UEFA Europa League",
+          "code": "EL",
+          "type": "CUP",
+          "emblem": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png"
+        },
+        "season": {
+          "id": 2026,
+          "startDate": "2026-07-01",
+          "endDate": "2027-05-31",
+          "currentMatchday": 6,
+          "winner": null
+        },
+        "standings": [
+          {
+            "stage": "LEAGUE_STAGE",
+            "type": "TOTAL",
+            "group": "League phase",
+            "table": []
+          }
+        ]
+      },
       "onde_assistir_br": [
         "CazéTV"
       ],
@@ -3353,9 +4379,9 @@
       ],
       "fixture": {
         "id": 401915489,
-        "referee": null,
+        "referee": "",
         "timezone": "UTC",
-        "date": "2026-12-10T20:00Z",
+        "date": "2026-12-10T20:00:00Z",
         "timestamp": 1796932800,
         "periods": {
           "first": null,
@@ -3374,13 +4400,13 @@
         }
       },
       "league": {
-        "id": "uefa.europa",
+        "id": 3,
         "name": "UEFA Europa League",
         "country": "Europe",
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png",
-        "flag": null,
+        "flag": "https://crests.football-data.org/EUR.svg",
         "season": 2026,
-        "round": null,
+        "round": "Regular Season - 6",
         "standings": true
       },
       "teams": {
@@ -3403,30 +4429,33 @@
       }
     },
     {
-      "id": 401915490,
-      "utcDate": "2026-12-10T20:00Z",
-      "status": "TIMED",
-      "matchday": null,
-      "stage": null,
       "area": {
-        "id": null,
+        "id": 2077,
         "name": "Europe",
         "code": "EUR",
-        "flag": null
+        "flag": "https://crests.football-data.org/EUR.svg"
       },
       "competition": {
-        "id": "uefa.europa",
+        "id": 3,
         "name": "UEFA Europa League",
         "code": "EL",
         "type": "CUP",
         "emblem": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png"
       },
       "season": {
-        "id": null,
+        "id": 2026,
         "startDate": "2026-07-01",
-        "endDate": null,
-        "currentMatchday": null
+        "endDate": "2027-05-31",
+        "currentMatchday": 6,
+        "winner": null
       },
+      "id": 401915490,
+      "utcDate": "2026-12-10T20:00:00Z",
+      "status": "TIMED",
+      "matchday": 6,
+      "stage": "LEAGUE_STAGE",
+      "group": null,
+      "lastUpdated": "2026-12-10T09:03:49Z",
       "homeTeam": {
         "id": 89,
         "name": "Real Sociedad",
@@ -3469,8 +4498,43 @@
           "away": null
         }
       },
+      "odds": {
+        "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+      },
       "referees": [],
-      "app_standings": null,
+      "app_standings": {
+        "filters": {
+          "season": "2026"
+        },
+        "area": {
+          "id": 2077,
+          "name": "Europe",
+          "code": "EUR",
+          "flag": "https://crests.football-data.org/EUR.svg"
+        },
+        "competition": {
+          "id": 3,
+          "name": "UEFA Europa League",
+          "code": "EL",
+          "type": "CUP",
+          "emblem": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png"
+        },
+        "season": {
+          "id": 2026,
+          "startDate": "2026-07-01",
+          "endDate": "2027-05-31",
+          "currentMatchday": 6,
+          "winner": null
+        },
+        "standings": [
+          {
+            "stage": "LEAGUE_STAGE",
+            "type": "TOTAL",
+            "group": "League phase",
+            "table": []
+          }
+        ]
+      },
       "onde_assistir_br": [
         "CazéTV"
       ],
@@ -3479,9 +4543,9 @@
       ],
       "fixture": {
         "id": 401915490,
-        "referee": null,
+        "referee": "",
         "timezone": "UTC",
-        "date": "2026-12-10T20:00Z",
+        "date": "2026-12-10T20:00:00Z",
         "timestamp": 1796932800,
         "periods": {
           "first": null,
@@ -3500,13 +4564,13 @@
         }
       },
       "league": {
-        "id": "uefa.europa",
+        "id": 3,
         "name": "UEFA Europa League",
         "country": "Europe",
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2310.png",
-        "flag": null,
+        "flag": "https://crests.football-data.org/EUR.svg",
         "season": 2026,
-        "round": null,
+        "round": "Regular Season - 6",
         "standings": true
       },
       "teams": {
@@ -3529,30 +4593,33 @@
       }
     },
     {
-      "id": 401915795,
-      "utcDate": "2026-12-10T20:00Z",
-      "status": "TIMED",
-      "matchday": null,
-      "stage": null,
       "area": {
-        "id": null,
+        "id": 2077,
         "name": "Europe",
         "code": "EUR",
-        "flag": null
+        "flag": "https://crests.football-data.org/EUR.svg"
       },
       "competition": {
-        "id": "uefa.europa.conf",
+        "id": 848,
         "name": "UEFA Conference League",
         "code": "ECL",
         "type": "CUP",
         "emblem": "https://a.espncdn.com/i/leaguelogos/soccer/500/20296.png"
       },
       "season": {
-        "id": null,
+        "id": 2026,
         "startDate": "2026-07-01",
-        "endDate": null,
-        "currentMatchday": null
+        "endDate": "2027-05-31",
+        "currentMatchday": 6,
+        "winner": null
       },
+      "id": 401915795,
+      "utcDate": "2026-12-10T20:00:00Z",
+      "status": "TIMED",
+      "matchday": 6,
+      "stage": "LEAGUE_STAGE",
+      "group": null,
+      "lastUpdated": "2026-12-10T09:03:49Z",
       "homeTeam": {
         "id": 7853,
         "name": "AGF",
@@ -3595,8 +4662,43 @@
           "away": null
         }
       },
+      "odds": {
+        "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+      },
       "referees": [],
-      "app_standings": null,
+      "app_standings": {
+        "filters": {
+          "season": "2026"
+        },
+        "area": {
+          "id": 2077,
+          "name": "Europe",
+          "code": "EUR",
+          "flag": "https://crests.football-data.org/EUR.svg"
+        },
+        "competition": {
+          "id": 848,
+          "name": "UEFA Conference League",
+          "code": "ECL",
+          "type": "CUP",
+          "emblem": "https://a.espncdn.com/i/leaguelogos/soccer/500/20296.png"
+        },
+        "season": {
+          "id": 2026,
+          "startDate": "2026-07-01",
+          "endDate": "2027-05-31",
+          "currentMatchday": 6,
+          "winner": null
+        },
+        "standings": [
+          {
+            "stage": "LEAGUE_STAGE",
+            "type": "TOTAL",
+            "group": "League phase",
+            "table": []
+          }
+        ]
+      },
       "onde_assistir_br": [
         "CazéTV"
       ],
@@ -3605,9 +4707,9 @@
       ],
       "fixture": {
         "id": 401915795,
-        "referee": null,
+        "referee": "",
         "timezone": "UTC",
-        "date": "2026-12-10T20:00Z",
+        "date": "2026-12-10T20:00:00Z",
         "timestamp": 1796932800,
         "periods": {
           "first": null,
@@ -3626,13 +4728,13 @@
         }
       },
       "league": {
-        "id": "uefa.europa.conf",
+        "id": 848,
         "name": "UEFA Conference League",
         "country": "Europe",
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/20296.png",
-        "flag": null,
+        "flag": "https://crests.football-data.org/EUR.svg",
         "season": 2026,
-        "round": null,
+        "round": "Regular Season - 6",
         "standings": true
       },
       "teams": {
@@ -3655,30 +4757,33 @@
       }
     },
     {
-      "id": 401915732,
-      "utcDate": "2026-12-10T20:00Z",
-      "status": "TIMED",
-      "matchday": null,
-      "stage": null,
       "area": {
-        "id": null,
+        "id": 2077,
         "name": "Europe",
         "code": "EUR",
-        "flag": null
+        "flag": "https://crests.football-data.org/EUR.svg"
       },
       "competition": {
-        "id": "uefa.europa.conf",
+        "id": 848,
         "name": "UEFA Conference League",
         "code": "ECL",
         "type": "CUP",
         "emblem": "https://a.espncdn.com/i/leaguelogos/soccer/500/20296.png"
       },
       "season": {
-        "id": null,
+        "id": 2026,
         "startDate": "2026-07-01",
-        "endDate": null,
-        "currentMatchday": null
+        "endDate": "2027-05-31",
+        "currentMatchday": 6,
+        "winner": null
       },
+      "id": 401915732,
+      "utcDate": "2026-12-10T20:00:00Z",
+      "status": "TIMED",
+      "matchday": 6,
+      "stage": "LEAGUE_STAGE",
+      "group": null,
+      "lastUpdated": "2026-12-10T09:03:49Z",
       "homeTeam": {
         "id": 331,
         "name": "Brighton & Hove Albion",
@@ -3721,8 +4826,43 @@
           "away": null
         }
       },
+      "odds": {
+        "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+      },
       "referees": [],
-      "app_standings": null,
+      "app_standings": {
+        "filters": {
+          "season": "2026"
+        },
+        "area": {
+          "id": 2077,
+          "name": "Europe",
+          "code": "EUR",
+          "flag": "https://crests.football-data.org/EUR.svg"
+        },
+        "competition": {
+          "id": 848,
+          "name": "UEFA Conference League",
+          "code": "ECL",
+          "type": "CUP",
+          "emblem": "https://a.espncdn.com/i/leaguelogos/soccer/500/20296.png"
+        },
+        "season": {
+          "id": 2026,
+          "startDate": "2026-07-01",
+          "endDate": "2027-05-31",
+          "currentMatchday": 6,
+          "winner": null
+        },
+        "standings": [
+          {
+            "stage": "LEAGUE_STAGE",
+            "type": "TOTAL",
+            "group": "League phase",
+            "table": []
+          }
+        ]
+      },
       "onde_assistir_br": [
         "CazéTV"
       ],
@@ -3731,9 +4871,9 @@
       ],
       "fixture": {
         "id": 401915732,
-        "referee": null,
+        "referee": "",
         "timezone": "UTC",
-        "date": "2026-12-10T20:00Z",
+        "date": "2026-12-10T20:00:00Z",
         "timestamp": 1796932800,
         "periods": {
           "first": null,
@@ -3752,13 +4892,13 @@
         }
       },
       "league": {
-        "id": "uefa.europa.conf",
+        "id": 848,
         "name": "UEFA Conference League",
         "country": "Europe",
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/20296.png",
-        "flag": null,
+        "flag": "https://crests.football-data.org/EUR.svg",
         "season": 2026,
-        "round": null,
+        "round": "Regular Season - 6",
         "standings": true
       },
       "teams": {
@@ -3781,30 +4921,33 @@
       }
     },
     {
-      "id": 401915629,
-      "utcDate": "2026-12-10T20:00Z",
-      "status": "TIMED",
-      "matchday": null,
-      "stage": null,
       "area": {
-        "id": null,
+        "id": 2077,
         "name": "Europe",
         "code": "EUR",
-        "flag": null
+        "flag": "https://crests.football-data.org/EUR.svg"
       },
       "competition": {
-        "id": "uefa.europa.conf",
+        "id": 848,
         "name": "UEFA Conference League",
         "code": "ECL",
         "type": "CUP",
         "emblem": "https://a.espncdn.com/i/leaguelogos/soccer/500/20296.png"
       },
       "season": {
-        "id": null,
+        "id": 2026,
         "startDate": "2026-07-01",
-        "endDate": null,
-        "currentMatchday": null
+        "endDate": "2027-05-31",
+        "currentMatchday": 6,
+        "winner": null
       },
+      "id": 401915629,
+      "utcDate": "2026-12-10T20:00:00Z",
+      "status": "TIMED",
+      "matchday": 6,
+      "stage": "LEAGUE_STAGE",
+      "group": null,
+      "lastUpdated": "2026-12-10T09:03:49Z",
       "homeTeam": {
         "id": 21943,
         "name": "Egnatia",
@@ -3847,8 +4990,43 @@
           "away": null
         }
       },
+      "odds": {
+        "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+      },
       "referees": [],
-      "app_standings": null,
+      "app_standings": {
+        "filters": {
+          "season": "2026"
+        },
+        "area": {
+          "id": 2077,
+          "name": "Europe",
+          "code": "EUR",
+          "flag": "https://crests.football-data.org/EUR.svg"
+        },
+        "competition": {
+          "id": 848,
+          "name": "UEFA Conference League",
+          "code": "ECL",
+          "type": "CUP",
+          "emblem": "https://a.espncdn.com/i/leaguelogos/soccer/500/20296.png"
+        },
+        "season": {
+          "id": 2026,
+          "startDate": "2026-07-01",
+          "endDate": "2027-05-31",
+          "currentMatchday": 6,
+          "winner": null
+        },
+        "standings": [
+          {
+            "stage": "LEAGUE_STAGE",
+            "type": "TOTAL",
+            "group": "League phase",
+            "table": []
+          }
+        ]
+      },
       "onde_assistir_br": [
         "CazéTV"
       ],
@@ -3857,9 +5035,9 @@
       ],
       "fixture": {
         "id": 401915629,
-        "referee": null,
+        "referee": "",
         "timezone": "UTC",
-        "date": "2026-12-10T20:00Z",
+        "date": "2026-12-10T20:00:00Z",
         "timestamp": 1796932800,
         "periods": {
           "first": null,
@@ -3878,13 +5056,13 @@
         }
       },
       "league": {
-        "id": "uefa.europa.conf",
+        "id": 848,
         "name": "UEFA Conference League",
         "country": "Europe",
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/20296.png",
-        "flag": null,
+        "flag": "https://crests.football-data.org/EUR.svg",
         "season": 2026,
-        "round": null,
+        "round": "Regular Season - 6",
         "standings": true
       },
       "teams": {
@@ -3907,30 +5085,33 @@
       }
     },
     {
-      "id": 401915794,
-      "utcDate": "2026-12-10T20:00Z",
-      "status": "TIMED",
-      "matchday": null,
-      "stage": null,
       "area": {
-        "id": null,
+        "id": 2077,
         "name": "Europe",
         "code": "EUR",
-        "flag": null
+        "flag": "https://crests.football-data.org/EUR.svg"
       },
       "competition": {
-        "id": "uefa.europa.conf",
+        "id": 848,
         "name": "UEFA Conference League",
         "code": "ECL",
         "type": "CUP",
         "emblem": "https://a.espncdn.com/i/leaguelogos/soccer/500/20296.png"
       },
       "season": {
-        "id": null,
+        "id": 2026,
         "startDate": "2026-07-01",
-        "endDate": null,
-        "currentMatchday": null
+        "endDate": "2027-05-31",
+        "currentMatchday": 6,
+        "winner": null
       },
+      "id": 401915794,
+      "utcDate": "2026-12-10T20:00:00Z",
+      "status": "TIMED",
+      "matchday": 6,
+      "stage": "LEAGUE_STAGE",
+      "group": null,
+      "lastUpdated": "2026-12-10T09:03:49Z",
       "homeTeam": {
         "id": 3024,
         "name": "FC Thun",
@@ -3973,8 +5154,43 @@
           "away": null
         }
       },
+      "odds": {
+        "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+      },
       "referees": [],
-      "app_standings": null,
+      "app_standings": {
+        "filters": {
+          "season": "2026"
+        },
+        "area": {
+          "id": 2077,
+          "name": "Europe",
+          "code": "EUR",
+          "flag": "https://crests.football-data.org/EUR.svg"
+        },
+        "competition": {
+          "id": 848,
+          "name": "UEFA Conference League",
+          "code": "ECL",
+          "type": "CUP",
+          "emblem": "https://a.espncdn.com/i/leaguelogos/soccer/500/20296.png"
+        },
+        "season": {
+          "id": 2026,
+          "startDate": "2026-07-01",
+          "endDate": "2027-05-31",
+          "currentMatchday": 6,
+          "winner": null
+        },
+        "standings": [
+          {
+            "stage": "LEAGUE_STAGE",
+            "type": "TOTAL",
+            "group": "League phase",
+            "table": []
+          }
+        ]
+      },
       "onde_assistir_br": [
         "CazéTV"
       ],
@@ -3983,9 +5199,9 @@
       ],
       "fixture": {
         "id": 401915794,
-        "referee": null,
+        "referee": "",
         "timezone": "UTC",
-        "date": "2026-12-10T20:00Z",
+        "date": "2026-12-10T20:00:00Z",
         "timestamp": 1796932800,
         "periods": {
           "first": null,
@@ -4004,13 +5220,13 @@
         }
       },
       "league": {
-        "id": "uefa.europa.conf",
+        "id": 848,
         "name": "UEFA Conference League",
         "country": "Europe",
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/20296.png",
-        "flag": null,
+        "flag": "https://crests.football-data.org/EUR.svg",
         "season": 2026,
-        "round": null,
+        "round": "Regular Season - 6",
         "standings": true
       },
       "teams": {
@@ -4033,30 +5249,33 @@
       }
     },
     {
-      "id": 401915792,
-      "utcDate": "2026-12-10T20:00Z",
-      "status": "TIMED",
-      "matchday": null,
-      "stage": null,
       "area": {
-        "id": null,
+        "id": 2077,
         "name": "Europe",
         "code": "EUR",
-        "flag": null
+        "flag": "https://crests.football-data.org/EUR.svg"
       },
       "competition": {
-        "id": "uefa.europa.conf",
+        "id": 848,
         "name": "UEFA Conference League",
         "code": "ECL",
         "type": "CUP",
         "emblem": "https://a.espncdn.com/i/leaguelogos/soccer/500/20296.png"
       },
       "season": {
-        "id": null,
+        "id": 2026,
         "startDate": "2026-07-01",
-        "endDate": null,
-        "currentMatchday": null
+        "endDate": "2027-05-31",
+        "currentMatchday": 6,
+        "winner": null
       },
+      "id": 401915792,
+      "utcDate": "2026-12-10T20:00:00Z",
+      "status": "TIMED",
+      "matchday": 6,
+      "stage": "LEAGUE_STAGE",
+      "group": null,
+      "lastUpdated": "2026-12-10T09:03:49Z",
       "homeTeam": {
         "id": 489,
         "name": "Hajduk Split",
@@ -4099,8 +5318,43 @@
           "away": null
         }
       },
+      "odds": {
+        "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+      },
       "referees": [],
-      "app_standings": null,
+      "app_standings": {
+        "filters": {
+          "season": "2026"
+        },
+        "area": {
+          "id": 2077,
+          "name": "Europe",
+          "code": "EUR",
+          "flag": "https://crests.football-data.org/EUR.svg"
+        },
+        "competition": {
+          "id": 848,
+          "name": "UEFA Conference League",
+          "code": "ECL",
+          "type": "CUP",
+          "emblem": "https://a.espncdn.com/i/leaguelogos/soccer/500/20296.png"
+        },
+        "season": {
+          "id": 2026,
+          "startDate": "2026-07-01",
+          "endDate": "2027-05-31",
+          "currentMatchday": 6,
+          "winner": null
+        },
+        "standings": [
+          {
+            "stage": "LEAGUE_STAGE",
+            "type": "TOTAL",
+            "group": "League phase",
+            "table": []
+          }
+        ]
+      },
       "onde_assistir_br": [
         "CazéTV"
       ],
@@ -4109,9 +5363,9 @@
       ],
       "fixture": {
         "id": 401915792,
-        "referee": null,
+        "referee": "",
         "timezone": "UTC",
-        "date": "2026-12-10T20:00Z",
+        "date": "2026-12-10T20:00:00Z",
         "timestamp": 1796932800,
         "periods": {
           "first": null,
@@ -4130,13 +5384,13 @@
         }
       },
       "league": {
-        "id": "uefa.europa.conf",
+        "id": 848,
         "name": "UEFA Conference League",
         "country": "Europe",
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/20296.png",
-        "flag": null,
+        "flag": "https://crests.football-data.org/EUR.svg",
         "season": 2026,
-        "round": null,
+        "round": "Regular Season - 6",
         "standings": true
       },
       "teams": {
@@ -4159,30 +5413,33 @@
       }
     },
     {
-      "id": 401915793,
-      "utcDate": "2026-12-10T20:00Z",
-      "status": "TIMED",
-      "matchday": null,
-      "stage": null,
       "area": {
-        "id": null,
+        "id": 2077,
         "name": "Europe",
         "code": "EUR",
-        "flag": null
+        "flag": "https://crests.football-data.org/EUR.svg"
       },
       "competition": {
-        "id": "uefa.europa.conf",
+        "id": 848,
         "name": "UEFA Conference League",
         "code": "ECL",
         "type": "CUP",
         "emblem": "https://a.espncdn.com/i/leaguelogos/soccer/500/20296.png"
       },
       "season": {
-        "id": null,
+        "id": 2026,
         "startDate": "2026-07-01",
-        "endDate": null,
-        "currentMatchday": null
+        "endDate": "2027-05-31",
+        "currentMatchday": 6,
+        "winner": null
       },
+      "id": 401915793,
+      "utcDate": "2026-12-10T20:00:00Z",
+      "status": "TIMED",
+      "matchday": 6,
+      "stage": "LEAGUE_STAGE",
+      "group": null,
+      "lastUpdated": "2026-12-10T09:03:49Z",
       "homeTeam": {
         "id": 262,
         "name": "Heart of Midlothian",
@@ -4225,8 +5482,43 @@
           "away": null
         }
       },
+      "odds": {
+        "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+      },
       "referees": [],
-      "app_standings": null,
+      "app_standings": {
+        "filters": {
+          "season": "2026"
+        },
+        "area": {
+          "id": 2077,
+          "name": "Europe",
+          "code": "EUR",
+          "flag": "https://crests.football-data.org/EUR.svg"
+        },
+        "competition": {
+          "id": 848,
+          "name": "UEFA Conference League",
+          "code": "ECL",
+          "type": "CUP",
+          "emblem": "https://a.espncdn.com/i/leaguelogos/soccer/500/20296.png"
+        },
+        "season": {
+          "id": 2026,
+          "startDate": "2026-07-01",
+          "endDate": "2027-05-31",
+          "currentMatchday": 6,
+          "winner": null
+        },
+        "standings": [
+          {
+            "stage": "LEAGUE_STAGE",
+            "type": "TOTAL",
+            "group": "League phase",
+            "table": []
+          }
+        ]
+      },
       "onde_assistir_br": [
         "CazéTV"
       ],
@@ -4235,9 +5527,9 @@
       ],
       "fixture": {
         "id": 401915793,
-        "referee": null,
+        "referee": "",
         "timezone": "UTC",
-        "date": "2026-12-10T20:00Z",
+        "date": "2026-12-10T20:00:00Z",
         "timestamp": 1796932800,
         "periods": {
           "first": null,
@@ -4256,13 +5548,13 @@
         }
       },
       "league": {
-        "id": "uefa.europa.conf",
+        "id": 848,
         "name": "UEFA Conference League",
         "country": "Europe",
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/20296.png",
-        "flag": null,
+        "flag": "https://crests.football-data.org/EUR.svg",
         "season": 2026,
-        "round": null,
+        "round": "Regular Season - 6",
         "standings": true
       },
       "teams": {
@@ -4285,30 +5577,33 @@
       }
     },
     {
-      "id": 401915628,
-      "utcDate": "2026-12-10T20:00Z",
-      "status": "TIMED",
-      "matchday": null,
-      "stage": null,
       "area": {
-        "id": null,
+        "id": 2077,
         "name": "Europe",
         "code": "EUR",
-        "flag": null
+        "flag": "https://crests.football-data.org/EUR.svg"
       },
       "competition": {
-        "id": "uefa.europa.conf",
+        "id": 848,
         "name": "UEFA Conference League",
         "code": "ECL",
         "type": "CUP",
         "emblem": "https://a.espncdn.com/i/leaguelogos/soccer/500/20296.png"
       },
       "season": {
-        "id": null,
+        "id": 2026,
         "startDate": "2026-07-01",
-        "endDate": null,
-        "currentMatchday": null
+        "endDate": "2027-05-31",
+        "currentMatchday": 6,
+        "winner": null
       },
+      "id": 401915628,
+      "utcDate": "2026-12-10T20:00:00Z",
+      "status": "TIMED",
+      "matchday": 6,
+      "stage": "LEAGUE_STAGE",
+      "group": null,
+      "lastUpdated": "2026-12-10T09:03:49Z",
       "homeTeam": {
         "id": 20301,
         "name": "Mjällby AIF",
@@ -4351,8 +5646,43 @@
           "away": null
         }
       },
+      "odds": {
+        "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+      },
       "referees": [],
-      "app_standings": null,
+      "app_standings": {
+        "filters": {
+          "season": "2026"
+        },
+        "area": {
+          "id": 2077,
+          "name": "Europe",
+          "code": "EUR",
+          "flag": "https://crests.football-data.org/EUR.svg"
+        },
+        "competition": {
+          "id": 848,
+          "name": "UEFA Conference League",
+          "code": "ECL",
+          "type": "CUP",
+          "emblem": "https://a.espncdn.com/i/leaguelogos/soccer/500/20296.png"
+        },
+        "season": {
+          "id": 2026,
+          "startDate": "2026-07-01",
+          "endDate": "2027-05-31",
+          "currentMatchday": 6,
+          "winner": null
+        },
+        "standings": [
+          {
+            "stage": "LEAGUE_STAGE",
+            "type": "TOTAL",
+            "group": "League phase",
+            "table": []
+          }
+        ]
+      },
       "onde_assistir_br": [
         "CazéTV"
       ],
@@ -4361,9 +5691,9 @@
       ],
       "fixture": {
         "id": 401915628,
-        "referee": null,
+        "referee": "",
         "timezone": "UTC",
-        "date": "2026-12-10T20:00Z",
+        "date": "2026-12-10T20:00:00Z",
         "timestamp": 1796932800,
         "periods": {
           "first": null,
@@ -4382,13 +5712,13 @@
         }
       },
       "league": {
-        "id": "uefa.europa.conf",
+        "id": 848,
         "name": "UEFA Conference League",
         "country": "Europe",
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/20296.png",
-        "flag": null,
+        "flag": "https://crests.football-data.org/EUR.svg",
         "season": 2026,
-        "round": null,
+        "round": "Regular Season - 6",
         "standings": true
       },
       "teams": {
@@ -4411,30 +5741,33 @@
       }
     },
     {
-      "id": 401915630,
-      "utcDate": "2026-12-10T20:00Z",
-      "status": "TIMED",
-      "matchday": null,
-      "stage": null,
       "area": {
-        "id": null,
+        "id": 2077,
         "name": "Europe",
         "code": "EUR",
-        "flag": null
+        "flag": "https://crests.football-data.org/EUR.svg"
       },
       "competition": {
-        "id": "uefa.europa.conf",
+        "id": 848,
         "name": "UEFA Conference League",
         "code": "ECL",
         "type": "CUP",
         "emblem": "https://a.espncdn.com/i/leaguelogos/soccer/500/20296.png"
       },
       "season": {
-        "id": null,
+        "id": 2026,
         "startDate": "2026-07-01",
-        "endDate": null,
-        "currentMatchday": null
+        "endDate": "2027-05-31",
+        "currentMatchday": 6,
+        "winner": null
       },
+      "id": 401915630,
+      "utcDate": "2026-12-10T20:00:00Z",
+      "status": "TIMED",
+      "matchday": 6,
+      "stage": "LEAGUE_STAGE",
+      "group": null,
+      "lastUpdated": "2026-12-10T09:03:49Z",
       "homeTeam": {
         "id": 936,
         "name": "Sint-Truidense",
@@ -4477,8 +5810,43 @@
           "away": null
         }
       },
+      "odds": {
+        "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+      },
       "referees": [],
-      "app_standings": null,
+      "app_standings": {
+        "filters": {
+          "season": "2026"
+        },
+        "area": {
+          "id": 2077,
+          "name": "Europe",
+          "code": "EUR",
+          "flag": "https://crests.football-data.org/EUR.svg"
+        },
+        "competition": {
+          "id": 848,
+          "name": "UEFA Conference League",
+          "code": "ECL",
+          "type": "CUP",
+          "emblem": "https://a.espncdn.com/i/leaguelogos/soccer/500/20296.png"
+        },
+        "season": {
+          "id": 2026,
+          "startDate": "2026-07-01",
+          "endDate": "2027-05-31",
+          "currentMatchday": 6,
+          "winner": null
+        },
+        "standings": [
+          {
+            "stage": "LEAGUE_STAGE",
+            "type": "TOTAL",
+            "group": "League phase",
+            "table": []
+          }
+        ]
+      },
       "onde_assistir_br": [
         "CazéTV"
       ],
@@ -4487,9 +5855,9 @@
       ],
       "fixture": {
         "id": 401915630,
-        "referee": null,
+        "referee": "",
         "timezone": "UTC",
-        "date": "2026-12-10T20:00Z",
+        "date": "2026-12-10T20:00:00Z",
         "timestamp": 1796932800,
         "periods": {
           "first": null,
@@ -4508,13 +5876,13 @@
         }
       },
       "league": {
-        "id": "uefa.europa.conf",
+        "id": 848,
         "name": "UEFA Conference League",
         "country": "Europe",
         "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/20296.png",
-        "flag": null,
+        "flag": "https://crests.football-data.org/EUR.svg",
         "season": 2026,
-        "round": null,
+        "round": "Regular Season - 6",
         "standings": true
       },
       "teams": {
@@ -4537,5 +5905,5 @@
       }
     }
   ],
-  "updated_at": "2026-12-10T08:52:41.877Z"
+  "updated_at": "2026-12-10T09:03:49.838Z"
 }
