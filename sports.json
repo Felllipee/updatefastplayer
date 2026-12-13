@@ -1083,7 +1083,7 @@
       "matchday": 16,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-11T00:20:34Z",
+      "lastUpdated": "2026-12-13T00:20:33Z",
       "homeTeam": {
         "id": 78,
         "name": "Club Atlético de Madrid",
@@ -5150,7 +5150,7 @@
                   "name": "Le Mans FC",
                   "shortName": "Le Mans",
                   "tla": "LMF",
-                  "crest": "https://crests.football-data.org/535.png"
+                  "crest": "https://upload.wikimedia.org/wikipedia/en/5/57/Le_Mans_FC_logo.svg"
                 },
                 "playedGames": 14,
                 "form": null,
@@ -5968,7 +5968,7 @@
       "matchday": 13,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-11T00:20:34Z",
+      "lastUpdated": "2026-12-13T01:32:00Z",
       "homeTeam": {
         "id": 15,
         "name": "1. FSV Mainz 05",
@@ -6477,7 +6477,7 @@
       "matchday": 16,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-11T00:20:34Z",
+      "lastUpdated": "2026-12-13T01:32:00Z",
       "homeTeam": {
         "id": 560,
         "name": "RC Deportivo La Coruña",
@@ -8865,7 +8865,7 @@
                   "name": "Le Mans FC",
                   "shortName": "Le Mans",
                   "tla": "LMF",
-                  "crest": "https://crests.football-data.org/535.png"
+                  "crest": "https://upload.wikimedia.org/wikipedia/en/5/57/Le_Mans_FC_logo.svg"
                 },
                 "playedGames": 14,
                 "form": null,
@@ -9607,7 +9607,7 @@
       "matchday": 13,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-11T00:20:34Z",
+      "lastUpdated": "2026-12-13T00:20:32Z",
       "homeTeam": {
         "id": 2,
         "name": "TSG 1899 Hoffenheim",
@@ -10663,7 +10663,7 @@
       "matchday": 16,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-11T00:20:34Z",
+      "lastUpdated": "2026-12-13T01:32:01Z",
       "homeTeam": {
         "id": 92,
         "name": "Real Sociedad de Fútbol",
@@ -11721,7 +11721,7 @@
       "matchday": 13,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-11T00:20:34Z",
+      "lastUpdated": "2026-12-13T01:32:01Z",
       "homeTeam": {
         "id": 12,
         "name": "SV Werder Bremen",
@@ -14145,7 +14145,7 @@
                   "name": "Le Mans FC",
                   "shortName": "Le Mans",
                   "tla": "LMF",
-                  "crest": "https://crests.football-data.org/535.png"
+                  "crest": "https://upload.wikimedia.org/wikipedia/en/5/57/Le_Mans_FC_logo.svg"
                 },
                 "playedGames": 14,
                 "form": null,
@@ -14340,7 +14340,7 @@
       "matchday": 16,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-11T00:20:34Z",
+      "lastUpdated": "2026-12-13T00:20:33Z",
       "homeTeam": {
         "id": 86,
         "name": "Real Madrid CF",
@@ -15372,5 +15372,5 @@
       }
     }
   ],
-  "updated_at": "2026-12-13T03:59:37.948Z"
+  "updated_at": "2026-12-13T08:01:28.528Z"
 }
