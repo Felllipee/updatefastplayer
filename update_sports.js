@@ -14,7 +14,7 @@ const APP_UPDATE_JSON_PATH = path.join(__dirname, '.github', 'workflows', 'updat
 // League (ECL). Em quintas de rodada europeia isso gerava catalogo vazio
 // (ex.: 2026-12-10, 0 jogos). EL/ECL vem da fonte complementar ESPN abaixo.
 const FOOTBALL_DATA_COMPETITIONS = ['PL', 'PD', 'BL1', 'SA', 'FL1', 'CL', 'DED', 'PPL', 'ELC', 'BSA', 'WC', 'EC'];
-const TARGET_COMPETITIONS = [...FOOTBALL_DATA_COMPETITIONS, 'EL', 'ECL'];
+const TARGET_COMPETITIONS = [...FOOTBALL_DATA_COMPETITIONS, 'EL', 'ECL', 'CDR', 'CIT', 'LCUP'];
 
 // Fonte complementar gratuita, sem chave: scoreboard publico da ESPN.
 // slug ESPN -> codigo interno do catalogo
@@ -22,8 +22,14 @@ const TARGET_COMPETITIONS = [...FOOTBALL_DATA_COMPETITIONS, 'EL', 'ECL'];
 // NUNCA usar o slug como id: competition.id/league.id como string faz o app
 // descartar todos os jogos (aconteceu em 2026-12-10).
 const ESPN_COMPETITIONS = [
-    { slug: 'uefa.europa', code: 'EL', name: 'UEFA Europa League', id: 3 },
-    { slug: 'uefa.europa.conf', code: 'ECL', name: 'UEFA Conference League', id: 848 }
+    { slug: 'uefa.europa', code: 'EL', name: 'UEFA Europa League', id: 3, area: { id: 2077, name: 'Europe', code: 'EUR', flag: 'https://crests.football-data.org/EUR.svg' } },
+    { slug: 'uefa.europa.conf', code: 'ECL', name: 'UEFA Conference League', id: 848, area: { id: 2077, name: 'Europe', code: 'EUR', flag: 'https://crests.football-data.org/EUR.svg' } },
+    // Copas nacionais: em dias de copa (ex.: 2026-12-15) nenhuma liga das
+    // fontes acima joga e o catalogo zerava. ids numericos padrao api-sports
+    // (CDR=143, CIT=137, LCUP=48); areas espelham a football-data.org.
+    { slug: 'esp.copa_del_rey', code: 'CDR', name: 'Copa del Rey', id: 143, area: { id: 2224, name: 'Spain', code: 'ESP', flag: 'https://crests.football-data.org/760.svg' } },
+    { slug: 'ita.coppa_italia', code: 'CIT', name: 'Coppa Italia', id: 137, area: { id: 2114, name: 'Italy', code: 'ITA', flag: 'https://crests.football-data.org/784.svg' } },
+    { slug: 'eng.league_cup', code: 'LCUP', name: 'EFL Cup', id: 48, area: { id: 2072, name: 'England', code: 'ENG', flag: 'https://crests.football-data.org/770.svg' } }
 ];
 
 // Onde assistir no Brasil, por competição.
@@ -42,7 +48,10 @@ const BROADCAST_BR = {
     WC: ['Globo', 'SporTV', 'CazéTV'],
     EC: ['Globo', 'SporTV', 'CazéTV'],
     EL: ['CazéTV'],
-    ECL: ['CazéTV']
+    ECL: ['CazéTV'],
+    CDR: ['ESPN', 'Disney+'],
+    CIT: ['SportyNet'],
+    LCUP: ['ESPN']
 };
 
 if (!API_KEY) {
@@ -95,8 +104,12 @@ const delay = ms => new Promise(res => setTimeout(res, ms));
 // Busca jogos do dia na ESPN (sem chave) e converte para o mesmo formato
 // da football-data.org, para o restante do script nao precisar mudar.
 function fetchEspnMatches(dateStr) {
-    const dates = dateStr.replace(/-/g, '');
-    const fetchOne = ({ slug, code, name, id: competitionId }) => new Promise((resolve) => {
+    // Janela de 2 dias UTC; o filtro por data de Brasilia acontece depois,
+    // para nao perder jogo da noite no Brasil que cai no dia UTC seguinte.
+    const nextDay = new Date(`${dateStr}T12:00:00Z`);
+    nextDay.setUTCDate(nextDay.getUTCDate() + 1);
+    const dates = `${dateStr.replace(/-/g, '')}-${nextDay.toISOString().slice(0, 10).replace(/-/g, '')}`;
+    const fetchOne = ({ slug, code, name, id: competitionId, area }) => new Promise((resolve) => {
         const options = {
             hostname: 'site.api.espn.com',
             path: `/apis/site/v2/sports/soccer/${slug}/scoreboard?dates=${dates}&limit=100`,
@@ -131,7 +144,9 @@ function fetchEspnMatches(dateStr) {
                             name: c.team && (c.team.displayName || c.team.name),
                             shortName: c.team && (c.team.shortDisplayName || c.team.name),
                             tla: c.team && c.team.abbreviation,
-                            crest: c.team && c.team.logo
+                            // ESPN as vezes devolve logo vazio (times menores):
+                            // monta a URL padrao do escudo, nunca crest vazio.
+                            crest: (c.team && c.team.logo) || (c.team && c.team.id ? `https://a.espncdn.com/i/teamlogos/soccer/500/${c.team.id}.png` : emblem)
                         });
                         const homeGoals = started && home.score != null ? Number(home.score) : null;
                         const awayGoals = started && away.score != null ? Number(away.score) : null;
@@ -143,7 +158,18 @@ function fetchEspnMatches(dateStr) {
                         // (id string, data sem segundos, null onde ontem era
                         // numero/string) faz o app descartar o catalogo.
                         const year = Number(dateStr.slice(0, 4));
-                        const matchday = (event.week && event.week.number) || 6;
+                        // Rodada: ligas europeias usam week.number; copas
+                        // trazem a fase em season.slug/altGameNote
+                        // (ex.: round-of-32, quarterfinals). matchday
+                        // precisa ser numerico e league.round preenchido.
+                        const seasonSlug = (event.season && event.season.slug) || '';
+                        const roundFromSlug = { 'round-of-64': 64, 'round-of-32': 32, 'round-of-16': 16, 'quarterfinals': 8, 'semifinals': 4, 'final': 2 };
+                        const isCupRound = Boolean(roundFromSlug[seasonSlug]);
+                        const matchday = (event.week && event.week.number) || roundFromSlug[seasonSlug] || 6;
+                        const stage = isCupRound ? seasonSlug.toUpperCase().replace(/-/g, '_') : 'LEAGUE_STAGE';
+                        const roundLabel = isCupRound
+                            ? ((comp.altGameNote || '').split(',').slice(1).join(',').trim() || seasonSlug.replace(/-/g, ' '))
+                            : null;
                         const officials = (comp.officials || []).map((o, i) => ({
                             id: Number(o.id) || (i + 1),
                             name: o.displayName || o.fullName || '',
@@ -151,14 +177,15 @@ function fetchEspnMatches(dateStr) {
                             nationality: (o.citizenship && o.citizenship.name) || ''
                         })).filter(o => o.name);
                         return {
-                            area: { id: 2077, name: 'Europe', code: 'EUR', flag: 'https://crests.football-data.org/EUR.svg' },
+                            area,
                             competition: { id: competitionId, name: league.name || name, code, type: 'CUP', emblem },
                             season: { id: year, startDate: `${year}-07-01`, endDate: `${year + 1}-05-31`, currentMatchday: matchday, winner: null },
                             id: Number(event.id) || event.id,
                             utcDate: new Date(event.date).toISOString().replace(/\.000Z$/, 'Z'),
                             status,
                             matchday,
-                            stage: 'LEAGUE_STAGE',
+                            stage,
+                            app_round: roundLabel,
                             group: null,
                             lastUpdated: new Date().toISOString().replace(/\.\d{3}Z$/, 'Z'),
                             homeTeam: team(home),
@@ -211,8 +238,9 @@ function toLegacyMatch(match) {
     const fullTime = (match.score && match.score.fullTime) || { home: null, away: null };
     const halfTime = (match.score && match.score.halfTime) || { home: null, away: null };
     const winner = match.score && match.score.winner;
+    const { app_round: appRound, ...cleanMatch } = match;
     return {
-        ...match,
+        ...cleanMatch,
         fixture: {
             id: match.id,
             referee: (match.referees && match.referees[0] && match.referees[0].name) || '',
@@ -230,7 +258,7 @@ function toLegacyMatch(match) {
             logo: match.competition && match.competition.emblem,
             flag: match.area && match.area.flag,
             season: match.season && match.season.startDate ? Number(String(match.season.startDate).slice(0, 4)) : null,
-            round: match.matchday ? `Regular Season - ${match.matchday}` : (match.stage || null),
+            round: appRound || (match.matchday ? `Regular Season - ${match.matchday}` : (match.stage || null)),
             standings: true
         },
         teams: {
@@ -268,9 +296,15 @@ async function updateSportsData() {
         // Por isso buscamos por competição: /v4/competitions/{code}/matches
         // Testado em 2026-12-07: global = 0, por competição SA=2, PD=1, PPL=1.
         const allMatches = [];
+        // Janela de 2 dias UTC + filtro pela data de Brasilia abaixo:
+        // jogo as 21h30 no Brasil cai as 00h30 UTC do dia seguinte e
+        // sumia do catalogo com dateTo igual a dateFrom.
+        const nextDayDate = new Date(`${dateStr}T12:00:00Z`);
+        nextDayDate.setUTCDate(nextDayDate.getUTCDate() + 1);
+        const nextDateStr = nextDayDate.toISOString().slice(0, 10);
         for (const code of FOOTBALL_DATA_COMPETITIONS) {
             console.log(`Buscando jogos: ${code}`);
-            const resp = await fetchFootballData(`/v4/competitions/${code}/matches?dateFrom=${dateStr}&dateTo=${dateStr}`);
+            const resp = await fetchFootballData(`/v4/competitions/${code}/matches?dateFrom=${dateStr}&dateTo=${nextDateStr}`);
             const matches = (resp && resp.matches) || [];
             console.log(`  ${code}: ${matches.length} jogos`);
             allMatches.push(...matches);
@@ -282,10 +316,18 @@ async function updateSportsData() {
         allMatches.push(...espnMatches);
 
         const filteredMatches = allMatches.filter(match =>
-            TARGET_COMPETITIONS.includes(match.competition.code)
+            TARGET_COMPETITIONS.includes(match.competition.code) &&
+            new Date(new Date(match.utcDate).getTime() - (3 * 60 * 60 * 1000)).toISOString().slice(0, 10) === dateStr
         );
 
         console.log(`Jogos encontrados hoje: ${filteredMatches.length}`);
+
+        // Nunca subir catalogo vazio: sem jogos, falha sem escrever nada,
+        // preservando o catalogo anterior em vez de deixar o app em branco.
+        if (filteredMatches.length === 0) {
+            console.error('ERRO: nenhum jogo encontrado nas fontes para hoje; mantendo o sports.json anterior.');
+            process.exit(1);
+        }
 
         // Tabela de classificação: 1 requisição por competição que tem jogo hoje
         const standingsCache = {};
