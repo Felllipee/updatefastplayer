@@ -108,11 +108,13 @@ function fetchEspnMatches(dateStr) {
     // para nao perder jogo da noite no Brasil que cai no dia UTC seguinte.
     const nextDay = new Date(`${dateStr}T12:00:00Z`);
     nextDay.setUTCDate(nextDay.getUTCDate() + 1);
-    const dates = `${dateStr.replace(/-/g, '')}-${nextDay.toISOString().slice(0, 10).replace(/-/g, '')}`;
-    const fetchOne = ({ slug, code, name, id: competitionId, area }) => new Promise((resolve) => {
+    // A ESPN rejeita intervalo "YYYYMMDD-YYYYMMDD" com 400 nas copas;
+    // buscar cada dia separadamente (data unica) e juntar os eventos.
+    const dayList = [dateStr.replace(/-/g, ''), nextDay.toISOString().slice(0, 10).replace(/-/g, '')];
+    const fetchOne = ({ slug, code, name, id: competitionId, area }) => Promise.all(dayList.map((oneDate) => new Promise((resolve) => {
         const options = {
             hostname: 'site.api.espn.com',
-            path: `/apis/site/v2/sports/soccer/${slug}/scoreboard?dates=${dates}&limit=100`,
+            path: `/apis/site/v2/sports/soccer/${slug}/scoreboard?dates=${oneDate}&limit=100`,
             method: 'GET',
             headers: { 'User-Agent': 'Mozilla/5.0', 'Accept': 'application/json' }
         };
@@ -215,7 +217,7 @@ function fetchEspnMatches(dateStr) {
             resolve([]);
         });
         req.end();
-    });
+    }))).then(lists => lists.flat());
     return Promise.all(ESPN_COMPETITIONS.map(fetchOne)).then(lists => lists.flat());
 }
 
