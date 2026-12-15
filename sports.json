@@ -1,4 +1,1163 @@
 {
-  "JOGOS_ESPORTES": [],
-  "updated_at": "2026-12-15T03:58:01.537Z"
+  "JOGOS_ESPORTES": [
+    {
+      "area": {
+        "id": 2224,
+        "name": "Spain",
+        "code": "ESP",
+        "flag": "https://crests.football-data.org/760.svg"
+      },
+      "competition": {
+        "id": 143,
+        "name": "Spanish Copa del Rey",
+        "code": "CDR",
+        "type": "CUP",
+        "emblem": "https://a.espncdn.com/i/leaguelogos/soccer/500/80.png"
+      },
+      "season": {
+        "id": 2026,
+        "startDate": "2026-07-01",
+        "endDate": "2027-05-31",
+        "currentMatchday": 32,
+        "winner": null
+      },
+      "id": 401938086,
+      "utcDate": "2026-12-15T18:00:00Z",
+      "status": "TIMED",
+      "matchday": 32,
+      "stage": "ROUND_OF_32",
+      "group": null,
+      "lastUpdated": "2026-12-15T10:39:24Z",
+      "homeTeam": {
+        "id": 21290,
+        "name": "CE Europa",
+        "shortName": "Europa",
+        "tla": "CEE",
+        "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/21290.png"
+      },
+      "awayTeam": {
+        "id": 99,
+        "name": "Málaga",
+        "shortName": "Málaga",
+        "tla": "MCF",
+        "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/99.png"
+      },
+      "score": {
+        "winner": null,
+        "duration": "REGULAR",
+        "fullTime": {
+          "home": null,
+          "away": null
+        },
+        "halfTime": {
+          "home": null,
+          "away": null
+        },
+        "halftime": {
+          "home": null,
+          "away": null
+        },
+        "fulltime": {
+          "home": null,
+          "away": null
+        },
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      },
+      "odds": {
+        "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+      },
+      "referees": [],
+      "app_standings": {
+        "filters": {
+          "season": "2026"
+        },
+        "area": {
+          "id": 2224,
+          "name": "Spain",
+          "code": "ESP",
+          "flag": "https://crests.football-data.org/760.svg"
+        },
+        "competition": {
+          "id": 143,
+          "name": "Spanish Copa del Rey",
+          "code": "CDR",
+          "type": "CUP",
+          "emblem": "https://a.espncdn.com/i/leaguelogos/soccer/500/80.png"
+        },
+        "season": {
+          "id": 2026,
+          "startDate": "2026-07-01",
+          "endDate": "2027-05-31",
+          "currentMatchday": 32,
+          "winner": null
+        },
+        "standings": [
+          {
+            "stage": "ROUND_OF_32",
+            "type": "TOTAL",
+            "group": "League phase",
+            "table": []
+          }
+        ]
+      },
+      "onde_assistir_br": [
+        "ESPN",
+        "Disney+"
+      ],
+      "app_broadcast_br": [
+        "ESPN",
+        "Disney+"
+      ],
+      "fixture": {
+        "id": 401938086,
+        "referee": "",
+        "timezone": "UTC",
+        "date": "2026-12-15T18:00:00Z",
+        "timestamp": 1797357600,
+        "periods": {
+          "first": null,
+          "second": null
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "city": null
+        },
+        "status": {
+          "long": "Not Started",
+          "short": "NS",
+          "elapsed": null,
+          "extra": null
+        }
+      },
+      "league": {
+        "id": 143,
+        "name": "Spanish Copa del Rey",
+        "country": "Spain",
+        "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/80.png",
+        "flag": "https://crests.football-data.org/760.svg",
+        "season": 2026,
+        "round": "Round of 32",
+        "standings": true
+      },
+      "teams": {
+        "home": {
+          "id": 21290,
+          "name": "CE Europa",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21290.png",
+          "winner": null
+        },
+        "away": {
+          "id": 99,
+          "name": "Málaga",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/99.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "area": {
+        "id": 2224,
+        "name": "Spain",
+        "code": "ESP",
+        "flag": "https://crests.football-data.org/760.svg"
+      },
+      "competition": {
+        "id": 143,
+        "name": "Spanish Copa del Rey",
+        "code": "CDR",
+        "type": "CUP",
+        "emblem": "https://a.espncdn.com/i/leaguelogos/soccer/500/80.png"
+      },
+      "season": {
+        "id": 2026,
+        "startDate": "2026-07-01",
+        "endDate": "2027-05-31",
+        "currentMatchday": 32,
+        "winner": null
+      },
+      "id": 401938071,
+      "utcDate": "2026-12-15T18:00:00Z",
+      "status": "TIMED",
+      "matchday": 32,
+      "stage": "ROUND_OF_32",
+      "group": null,
+      "lastUpdated": "2026-12-15T10:39:24Z",
+      "homeTeam": {
+        "id": 17565,
+        "name": "Zamora CF",
+        "shortName": "Zamora CF",
+        "tla": "ZAM",
+        "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/17565.png"
+      },
+      "awayTeam": {
+        "id": 244,
+        "name": "Real Betis",
+        "shortName": "Betis",
+        "tla": "BET",
+        "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png"
+      },
+      "score": {
+        "winner": null,
+        "duration": "REGULAR",
+        "fullTime": {
+          "home": null,
+          "away": null
+        },
+        "halfTime": {
+          "home": null,
+          "away": null
+        },
+        "halftime": {
+          "home": null,
+          "away": null
+        },
+        "fulltime": {
+          "home": null,
+          "away": null
+        },
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      },
+      "odds": {
+        "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+      },
+      "referees": [],
+      "app_standings": {
+        "filters": {
+          "season": "2026"
+        },
+        "area": {
+          "id": 2224,
+          "name": "Spain",
+          "code": "ESP",
+          "flag": "https://crests.football-data.org/760.svg"
+        },
+        "competition": {
+          "id": 143,
+          "name": "Spanish Copa del Rey",
+          "code": "CDR",
+          "type": "CUP",
+          "emblem": "https://a.espncdn.com/i/leaguelogos/soccer/500/80.png"
+        },
+        "season": {
+          "id": 2026,
+          "startDate": "2026-07-01",
+          "endDate": "2027-05-31",
+          "currentMatchday": 32,
+          "winner": null
+        },
+        "standings": [
+          {
+            "stage": "ROUND_OF_32",
+            "type": "TOTAL",
+            "group": "League phase",
+            "table": []
+          }
+        ]
+      },
+      "onde_assistir_br": [
+        "ESPN",
+        "Disney+"
+      ],
+      "app_broadcast_br": [
+        "ESPN",
+        "Disney+"
+      ],
+      "fixture": {
+        "id": 401938071,
+        "referee": "",
+        "timezone": "UTC",
+        "date": "2026-12-15T18:00:00Z",
+        "timestamp": 1797357600,
+        "periods": {
+          "first": null,
+          "second": null
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "city": null
+        },
+        "status": {
+          "long": "Not Started",
+          "short": "NS",
+          "elapsed": null,
+          "extra": null
+        }
+      },
+      "league": {
+        "id": 143,
+        "name": "Spanish Copa del Rey",
+        "country": "Spain",
+        "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/80.png",
+        "flag": "https://crests.football-data.org/760.svg",
+        "season": 2026,
+        "round": "Round of 32",
+        "standings": true
+      },
+      "teams": {
+        "home": {
+          "id": 17565,
+          "name": "Zamora CF",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/17565.png",
+          "winner": null
+        },
+        "away": {
+          "id": 244,
+          "name": "Real Betis",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "area": {
+        "id": 2224,
+        "name": "Spain",
+        "code": "ESP",
+        "flag": "https://crests.football-data.org/760.svg"
+      },
+      "competition": {
+        "id": 143,
+        "name": "Spanish Copa del Rey",
+        "code": "CDR",
+        "type": "CUP",
+        "emblem": "https://a.espncdn.com/i/leaguelogos/soccer/500/80.png"
+      },
+      "season": {
+        "id": 2026,
+        "startDate": "2026-07-01",
+        "endDate": "2027-05-31",
+        "currentMatchday": 32,
+        "winner": null
+      },
+      "id": 401938087,
+      "utcDate": "2026-12-15T20:00:00Z",
+      "status": "TIMED",
+      "matchday": 32,
+      "stage": "ROUND_OF_32",
+      "group": null,
+      "lastUpdated": "2026-12-15T10:39:24Z",
+      "homeTeam": {
+        "id": 9449,
+        "name": "Antequera CF",
+        "shortName": "Antequera CF",
+        "tla": "ANT",
+        "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/9449.png"
+      },
+      "awayTeam": {
+        "id": 102,
+        "name": "Villarreal",
+        "shortName": "Villarreal",
+        "tla": "VIL",
+        "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png"
+      },
+      "score": {
+        "winner": null,
+        "duration": "REGULAR",
+        "fullTime": {
+          "home": null,
+          "away": null
+        },
+        "halfTime": {
+          "home": null,
+          "away": null
+        },
+        "halftime": {
+          "home": null,
+          "away": null
+        },
+        "fulltime": {
+          "home": null,
+          "away": null
+        },
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      },
+      "odds": {
+        "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+      },
+      "referees": [],
+      "app_standings": {
+        "filters": {
+          "season": "2026"
+        },
+        "area": {
+          "id": 2224,
+          "name": "Spain",
+          "code": "ESP",
+          "flag": "https://crests.football-data.org/760.svg"
+        },
+        "competition": {
+          "id": 143,
+          "name": "Spanish Copa del Rey",
+          "code": "CDR",
+          "type": "CUP",
+          "emblem": "https://a.espncdn.com/i/leaguelogos/soccer/500/80.png"
+        },
+        "season": {
+          "id": 2026,
+          "startDate": "2026-07-01",
+          "endDate": "2027-05-31",
+          "currentMatchday": 32,
+          "winner": null
+        },
+        "standings": [
+          {
+            "stage": "ROUND_OF_32",
+            "type": "TOTAL",
+            "group": "League phase",
+            "table": []
+          }
+        ]
+      },
+      "onde_assistir_br": [
+        "ESPN",
+        "Disney+"
+      ],
+      "app_broadcast_br": [
+        "ESPN",
+        "Disney+"
+      ],
+      "fixture": {
+        "id": 401938087,
+        "referee": "",
+        "timezone": "UTC",
+        "date": "2026-12-15T20:00:00Z",
+        "timestamp": 1797364800,
+        "periods": {
+          "first": null,
+          "second": null
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "city": null
+        },
+        "status": {
+          "long": "Not Started",
+          "short": "NS",
+          "elapsed": null,
+          "extra": null
+        }
+      },
+      "league": {
+        "id": 143,
+        "name": "Spanish Copa del Rey",
+        "country": "Spain",
+        "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/80.png",
+        "flag": "https://crests.football-data.org/760.svg",
+        "season": 2026,
+        "round": "Round of 32",
+        "standings": true
+      },
+      "teams": {
+        "home": {
+          "id": 9449,
+          "name": "Antequera CF",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/9449.png",
+          "winner": null
+        },
+        "away": {
+          "id": 102,
+          "name": "Villarreal",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "area": {
+        "id": 2224,
+        "name": "Spain",
+        "code": "ESP",
+        "flag": "https://crests.football-data.org/760.svg"
+      },
+      "competition": {
+        "id": 143,
+        "name": "Spanish Copa del Rey",
+        "code": "CDR",
+        "type": "CUP",
+        "emblem": "https://a.espncdn.com/i/leaguelogos/soccer/500/80.png"
+      },
+      "season": {
+        "id": 2026,
+        "startDate": "2026-07-01",
+        "endDate": "2027-05-31",
+        "currentMatchday": 32,
+        "winner": null
+      },
+      "id": 401938072,
+      "utcDate": "2026-12-15T20:00:00Z",
+      "status": "TIMED",
+      "matchday": 32,
+      "stage": "ROUND_OF_32",
+      "group": null,
+      "lastUpdated": "2026-12-15T10:39:24Z",
+      "homeTeam": {
+        "id": 5419,
+        "name": "FC Cartagena",
+        "shortName": "FC Cartagena",
+        "tla": "CAR",
+        "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/5419.png"
+      },
+      "awayTeam": {
+        "id": 243,
+        "name": "Sevilla",
+        "shortName": "Sevilla",
+        "tla": "SEV",
+        "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/243.png"
+      },
+      "score": {
+        "winner": null,
+        "duration": "REGULAR",
+        "fullTime": {
+          "home": null,
+          "away": null
+        },
+        "halfTime": {
+          "home": null,
+          "away": null
+        },
+        "halftime": {
+          "home": null,
+          "away": null
+        },
+        "fulltime": {
+          "home": null,
+          "away": null
+        },
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      },
+      "odds": {
+        "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+      },
+      "referees": [],
+      "app_standings": {
+        "filters": {
+          "season": "2026"
+        },
+        "area": {
+          "id": 2224,
+          "name": "Spain",
+          "code": "ESP",
+          "flag": "https://crests.football-data.org/760.svg"
+        },
+        "competition": {
+          "id": 143,
+          "name": "Spanish Copa del Rey",
+          "code": "CDR",
+          "type": "CUP",
+          "emblem": "https://a.espncdn.com/i/leaguelogos/soccer/500/80.png"
+        },
+        "season": {
+          "id": 2026,
+          "startDate": "2026-07-01",
+          "endDate": "2027-05-31",
+          "currentMatchday": 32,
+          "winner": null
+        },
+        "standings": [
+          {
+            "stage": "ROUND_OF_32",
+            "type": "TOTAL",
+            "group": "League phase",
+            "table": []
+          }
+        ]
+      },
+      "onde_assistir_br": [
+        "ESPN",
+        "Disney+"
+      ],
+      "app_broadcast_br": [
+        "ESPN",
+        "Disney+"
+      ],
+      "fixture": {
+        "id": 401938072,
+        "referee": "",
+        "timezone": "UTC",
+        "date": "2026-12-15T20:00:00Z",
+        "timestamp": 1797364800,
+        "periods": {
+          "first": null,
+          "second": null
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "city": null
+        },
+        "status": {
+          "long": "Not Started",
+          "short": "NS",
+          "elapsed": null,
+          "extra": null
+        }
+      },
+      "league": {
+        "id": 143,
+        "name": "Spanish Copa del Rey",
+        "country": "Spain",
+        "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/80.png",
+        "flag": "https://crests.football-data.org/760.svg",
+        "season": 2026,
+        "round": "Round of 32",
+        "standings": true
+      },
+      "teams": {
+        "home": {
+          "id": 5419,
+          "name": "FC Cartagena",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/5419.png",
+          "winner": null
+        },
+        "away": {
+          "id": 243,
+          "name": "Sevilla",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/243.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "area": {
+        "id": 2224,
+        "name": "Spain",
+        "code": "ESP",
+        "flag": "https://crests.football-data.org/760.svg"
+      },
+      "competition": {
+        "id": 143,
+        "name": "Spanish Copa del Rey",
+        "code": "CDR",
+        "type": "CUP",
+        "emblem": "https://a.espncdn.com/i/leaguelogos/soccer/500/80.png"
+      },
+      "season": {
+        "id": 2026,
+        "startDate": "2026-07-01",
+        "endDate": "2027-05-31",
+        "currentMatchday": 32,
+        "winner": null
+      },
+      "id": 401938080,
+      "utcDate": "2026-12-15T20:00:00Z",
+      "status": "TIMED",
+      "matchday": 32,
+      "stage": "ROUND_OF_32",
+      "group": null,
+      "lastUpdated": "2026-12-15T10:39:24Z",
+      "homeTeam": {
+        "id": 91,
+        "name": "Real Zaragoza",
+        "shortName": "Real Zaragoza",
+        "tla": "ZAR",
+        "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/91.png"
+      },
+      "awayTeam": {
+        "id": 83,
+        "name": "Barcelona",
+        "shortName": "Barcelona",
+        "tla": "BAR",
+        "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png"
+      },
+      "score": {
+        "winner": null,
+        "duration": "REGULAR",
+        "fullTime": {
+          "home": null,
+          "away": null
+        },
+        "halfTime": {
+          "home": null,
+          "away": null
+        },
+        "halftime": {
+          "home": null,
+          "away": null
+        },
+        "fulltime": {
+          "home": null,
+          "away": null
+        },
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      },
+      "odds": {
+        "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+      },
+      "referees": [],
+      "app_standings": {
+        "filters": {
+          "season": "2026"
+        },
+        "area": {
+          "id": 2224,
+          "name": "Spain",
+          "code": "ESP",
+          "flag": "https://crests.football-data.org/760.svg"
+        },
+        "competition": {
+          "id": 143,
+          "name": "Spanish Copa del Rey",
+          "code": "CDR",
+          "type": "CUP",
+          "emblem": "https://a.espncdn.com/i/leaguelogos/soccer/500/80.png"
+        },
+        "season": {
+          "id": 2026,
+          "startDate": "2026-07-01",
+          "endDate": "2027-05-31",
+          "currentMatchday": 32,
+          "winner": null
+        },
+        "standings": [
+          {
+            "stage": "ROUND_OF_32",
+            "type": "TOTAL",
+            "group": "League phase",
+            "table": []
+          }
+        ]
+      },
+      "onde_assistir_br": [
+        "ESPN",
+        "Disney+"
+      ],
+      "app_broadcast_br": [
+        "ESPN",
+        "Disney+"
+      ],
+      "fixture": {
+        "id": 401938080,
+        "referee": "",
+        "timezone": "UTC",
+        "date": "2026-12-15T20:00:00Z",
+        "timestamp": 1797364800,
+        "periods": {
+          "first": null,
+          "second": null
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "city": null
+        },
+        "status": {
+          "long": "Not Started",
+          "short": "NS",
+          "elapsed": null,
+          "extra": null
+        }
+      },
+      "league": {
+        "id": 143,
+        "name": "Spanish Copa del Rey",
+        "country": "Spain",
+        "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/80.png",
+        "flag": "https://crests.football-data.org/760.svg",
+        "season": 2026,
+        "round": "Round of 32",
+        "standings": true
+      },
+      "teams": {
+        "home": {
+          "id": 91,
+          "name": "Real Zaragoza",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/91.png",
+          "winner": null
+        },
+        "away": {
+          "id": 83,
+          "name": "Barcelona",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "area": {
+        "id": 2114,
+        "name": "Italy",
+        "code": "ITA",
+        "flag": "https://crests.football-data.org/784.svg"
+      },
+      "competition": {
+        "id": 137,
+        "name": "Coppa Italia",
+        "code": "CIT",
+        "type": "CUP",
+        "emblem": "https://a.espncdn.com/i/leaguelogos/soccer/500/2192.png"
+      },
+      "season": {
+        "id": 2026,
+        "startDate": "2026-07-01",
+        "endDate": "2027-05-31",
+        "currentMatchday": 16,
+        "winner": null
+      },
+      "id": 401912258,
+      "utcDate": "2026-12-15T20:00:00Z",
+      "status": "TIMED",
+      "matchday": 16,
+      "stage": "ROUND_OF_16",
+      "group": null,
+      "lastUpdated": "2026-12-15T10:39:24Z",
+      "homeTeam": {
+        "id": 107,
+        "name": "Bologna",
+        "shortName": "Bologna",
+        "tla": "BOL",
+        "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/107.png"
+      },
+      "awayTeam": {
+        "id": 2923,
+        "name": "Palermo",
+        "shortName": "Palermo",
+        "tla": "PAL",
+        "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/2923.png"
+      },
+      "score": {
+        "winner": null,
+        "duration": "REGULAR",
+        "fullTime": {
+          "home": null,
+          "away": null
+        },
+        "halfTime": {
+          "home": null,
+          "away": null
+        },
+        "halftime": {
+          "home": null,
+          "away": null
+        },
+        "fulltime": {
+          "home": null,
+          "away": null
+        },
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      },
+      "odds": {
+        "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+      },
+      "referees": [],
+      "app_standings": {
+        "filters": {
+          "season": "2026"
+        },
+        "area": {
+          "id": 2114,
+          "name": "Italy",
+          "code": "ITA",
+          "flag": "https://crests.football-data.org/784.svg"
+        },
+        "competition": {
+          "id": 137,
+          "name": "Coppa Italia",
+          "code": "CIT",
+          "type": "CUP",
+          "emblem": "https://a.espncdn.com/i/leaguelogos/soccer/500/2192.png"
+        },
+        "season": {
+          "id": 2026,
+          "startDate": "2026-07-01",
+          "endDate": "2027-05-31",
+          "currentMatchday": 16,
+          "winner": null
+        },
+        "standings": [
+          {
+            "stage": "ROUND_OF_16",
+            "type": "TOTAL",
+            "group": "League phase",
+            "table": []
+          }
+        ]
+      },
+      "onde_assistir_br": [
+        "SportyNet"
+      ],
+      "app_broadcast_br": [
+        "SportyNet"
+      ],
+      "fixture": {
+        "id": 401912258,
+        "referee": "",
+        "timezone": "UTC",
+        "date": "2026-12-15T20:00:00Z",
+        "timestamp": 1797364800,
+        "periods": {
+          "first": null,
+          "second": null
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "city": null
+        },
+        "status": {
+          "long": "Not Started",
+          "short": "NS",
+          "elapsed": null,
+          "extra": null
+        }
+      },
+      "league": {
+        "id": 137,
+        "name": "Coppa Italia",
+        "country": "Italy",
+        "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2192.png",
+        "flag": "https://crests.football-data.org/784.svg",
+        "season": 2026,
+        "round": "Round of 16",
+        "standings": true
+      },
+      "teams": {
+        "home": {
+          "id": 107,
+          "name": "Bologna",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/107.png",
+          "winner": null
+        },
+        "away": {
+          "id": 2923,
+          "name": "Palermo",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2923.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "area": {
+        "id": 2072,
+        "name": "England",
+        "code": "ENG",
+        "flag": "https://crests.football-data.org/770.svg"
+      },
+      "competition": {
+        "id": 48,
+        "name": "English Carabao Cup",
+        "code": "LCUP",
+        "type": "CUP",
+        "emblem": "https://a.espncdn.com/i/leaguelogos/soccer/500/41.png"
+      },
+      "season": {
+        "id": 2026,
+        "startDate": "2026-07-01",
+        "endDate": "2027-05-31",
+        "currentMatchday": 8,
+        "winner": null
+      },
+      "id": 401932185,
+      "utcDate": "2026-12-15T20:00:00Z",
+      "status": "TIMED",
+      "matchday": 8,
+      "stage": "QUARTERFINALS",
+      "group": null,
+      "lastUpdated": "2026-12-15T10:39:24Z",
+      "homeTeam": {
+        "id": 382,
+        "name": "Manchester City",
+        "shortName": "Man City",
+        "tla": "MNC",
+        "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png"
+      },
+      "awayTeam": {
+        "id": 387,
+        "name": "Bradford City",
+        "shortName": "Bradford",
+        "tla": "BRA",
+        "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/387.png"
+      },
+      "score": {
+        "winner": null,
+        "duration": "REGULAR",
+        "fullTime": {
+          "home": null,
+          "away": null
+        },
+        "halfTime": {
+          "home": null,
+          "away": null
+        },
+        "halftime": {
+          "home": null,
+          "away": null
+        },
+        "fulltime": {
+          "home": null,
+          "away": null
+        },
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      },
+      "odds": {
+        "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+      },
+      "referees": [],
+      "app_standings": {
+        "filters": {
+          "season": "2026"
+        },
+        "area": {
+          "id": 2072,
+          "name": "England",
+          "code": "ENG",
+          "flag": "https://crests.football-data.org/770.svg"
+        },
+        "competition": {
+          "id": 48,
+          "name": "English Carabao Cup",
+          "code": "LCUP",
+          "type": "CUP",
+          "emblem": "https://a.espncdn.com/i/leaguelogos/soccer/500/41.png"
+        },
+        "season": {
+          "id": 2026,
+          "startDate": "2026-07-01",
+          "endDate": "2027-05-31",
+          "currentMatchday": 8,
+          "winner": null
+        },
+        "standings": [
+          {
+            "stage": "QUARTERFINALS",
+            "type": "TOTAL",
+            "group": "League phase",
+            "table": []
+          }
+        ]
+      },
+      "onde_assistir_br": [
+        "ESPN"
+      ],
+      "app_broadcast_br": [
+        "ESPN"
+      ],
+      "fixture": {
+        "id": 401932185,
+        "referee": "",
+        "timezone": "UTC",
+        "date": "2026-12-15T20:00:00Z",
+        "timestamp": 1797364800,
+        "periods": {
+          "first": null,
+          "second": null
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "city": null
+        },
+        "status": {
+          "long": "Not Started",
+          "short": "NS",
+          "elapsed": null,
+          "extra": null
+        }
+      },
+      "league": {
+        "id": 48,
+        "name": "English Carabao Cup",
+        "country": "England",
+        "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/41.png",
+        "flag": "https://crests.football-data.org/770.svg",
+        "season": 2026,
+        "round": "Quarterfinals",
+        "standings": true
+      },
+      "teams": {
+        "home": {
+          "id": 382,
+          "name": "Manchester City",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
+          "winner": null
+        },
+        "away": {
+          "id": 387,
+          "name": "Bradford City",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/387.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      }
+    }
+  ],
+  "updated_at": "2026-12-15T10:39:24.525Z"
 }
