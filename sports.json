@@ -27,7 +27,7 @@
       "matchday": 32,
       "stage": "ROUND_OF_32",
       "group": null,
-      "lastUpdated": "2026-12-16T03:58:44Z",
+      "lastUpdated": "2026-12-16T04:00:59Z",
       "homeTeam": {
         "id": 4438,
         "name": "Castellón",
@@ -193,7 +193,7 @@
       "matchday": 32,
       "stage": "ROUND_OF_32",
       "group": null,
-      "lastUpdated": "2026-12-16T03:58:44Z",
+      "lastUpdated": "2026-12-16T04:00:59Z",
       "homeTeam": {
         "id": 9812,
         "name": "Girona",
@@ -359,7 +359,7 @@
       "matchday": 32,
       "stage": "ROUND_OF_32",
       "group": null,
-      "lastUpdated": "2026-12-16T03:58:44Z",
+      "lastUpdated": "2026-12-16T04:00:59Z",
       "homeTeam": {
         "id": 131470,
         "name": "Reus FC Reddis",
@@ -525,7 +525,7 @@
       "matchday": 8,
       "stage": "QUARTERFINALS",
       "group": null,
-      "lastUpdated": "2026-12-16T03:58:44Z",
+      "lastUpdated": "2026-12-16T04:00:59Z",
       "homeTeam": {
         "id": 384,
         "name": "Crystal Palace",
@@ -689,7 +689,7 @@
       "matchday": 32,
       "stage": "ROUND_OF_32",
       "group": null,
-      "lastUpdated": "2026-12-16T03:58:44Z",
+      "lastUpdated": "2026-12-16T04:00:59Z",
       "homeTeam": {
         "id": 22080,
         "name": "Arosa",
@@ -855,7 +855,7 @@
       "matchday": 32,
       "stage": "ROUND_OF_32",
       "group": null,
-      "lastUpdated": "2026-12-16T03:58:44Z",
+      "lastUpdated": "2026-12-16T04:00:59Z",
       "homeTeam": {
         "id": 4515,
         "name": "Mirandés",
@@ -1021,7 +1021,7 @@
       "matchday": 32,
       "stage": "ROUND_OF_32",
       "group": null,
-      "lastUpdated": "2026-12-16T03:58:44Z",
+      "lastUpdated": "2026-12-16T04:00:59Z",
       "homeTeam": {
         "id": 9028,
         "name": "Rayo Majadahonda",
@@ -1187,7 +1187,7 @@
       "matchday": 32,
       "stage": "ROUND_OF_32",
       "group": null,
-      "lastUpdated": "2026-12-16T03:58:44Z",
+      "lastUpdated": "2026-12-16T04:00:59Z",
       "homeTeam": {
         "id": 5424,
         "name": "Sant Andreu",
@@ -1353,7 +1353,7 @@
       "matchday": 16,
       "stage": "ROUND_OF_16",
       "group": null,
-      "lastUpdated": "2026-12-16T03:58:44Z",
+      "lastUpdated": "2026-12-16T04:00:59Z",
       "homeTeam": {
         "id": 114,
         "name": "Napoli",
@@ -1517,7 +1517,7 @@
       "matchday": 8,
       "stage": "QUARTERFINALS",
       "group": null,
-      "lastUpdated": "2026-12-16T03:58:44Z",
+      "lastUpdated": "2026-12-16T04:00:59Z",
       "homeTeam": {
         "id": 364,
         "name": "Liverpool",
@@ -1655,5 +1655,5 @@
       }
     }
   ],
-  "updated_at": "2026-12-16T03:58:44.552Z"
+  "updated_at": "2026-12-16T04:00:59.657Z"
 }
