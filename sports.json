@@ -2,6 +2,178 @@
   "JOGOS_ESPORTES": [
     {
       "area": {
+        "id": 2267,
+        "name": "World",
+        "code": "INT",
+        "flag": "https://r2.thesportsdb.com/images/media/league/badge/p35wxr1765813800.png"
+      },
+      "competition": {
+        "id": 22902,
+        "name": "FIFA Intercontinental Cup",
+        "code": "FIC",
+        "type": "CUP",
+        "emblem": "https://r2.thesportsdb.com/images/media/league/badge/p35wxr1765813800.png"
+      },
+      "season": {
+        "id": 2026,
+        "startDate": "2026-07-01",
+        "endDate": "2027-05-31",
+        "currentMatchday": 2,
+        "winner": null
+      },
+      "id": 401931554,
+      "utcDate": "2026-12-16T16:00:00Z",
+      "status": "TIMED",
+      "matchday": 2,
+      "stage": "FINAL",
+      "group": null,
+      "lastUpdated": "2026-12-16T06:57:06Z",
+      "homeTeam": {
+        "id": 160,
+        "name": "Paris Saint-Germain",
+        "shortName": "PSG",
+        "tla": "PSG",
+        "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/160.png"
+      },
+      "awayTeam": {
+        "id": 7084,
+        "name": "Mamelodi Sundowns",
+        "shortName": "M Sundowns",
+        "tla": "MSU",
+        "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/7084.png"
+      },
+      "score": {
+        "winner": null,
+        "duration": "REGULAR",
+        "fullTime": {
+          "home": null,
+          "away": null
+        },
+        "halfTime": {
+          "home": null,
+          "away": null
+        },
+        "halftime": {
+          "home": null,
+          "away": null
+        },
+        "fulltime": {
+          "home": null,
+          "away": null
+        },
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      },
+      "odds": {
+        "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+      },
+      "referees": [],
+      "app_standings": {
+        "filters": {
+          "season": "2026"
+        },
+        "area": {
+          "id": 2267,
+          "name": "World",
+          "code": "INT",
+          "flag": "https://r2.thesportsdb.com/images/media/league/badge/p35wxr1765813800.png"
+        },
+        "competition": {
+          "id": 22902,
+          "name": "FIFA Intercontinental Cup",
+          "code": "FIC",
+          "type": "CUP",
+          "emblem": "https://r2.thesportsdb.com/images/media/league/badge/p35wxr1765813800.png"
+        },
+        "season": {
+          "id": 2026,
+          "startDate": "2026-07-01",
+          "endDate": "2027-05-31",
+          "currentMatchday": 2,
+          "winner": null
+        },
+        "standings": [
+          {
+            "stage": "FINAL",
+            "type": "TOTAL",
+            "group": "League phase",
+            "table": []
+          }
+        ]
+      },
+      "onde_assistir_br": [
+        "Globo",
+        "SporTV",
+        "Globoplay",
+        "GE TV",
+        "CazéTV"
+      ],
+      "app_broadcast_br": [
+        "Globo",
+        "SporTV",
+        "Globoplay",
+        "GE TV",
+        "CazéTV"
+      ],
+      "fixture": {
+        "id": 401931554,
+        "referee": "",
+        "timezone": "UTC",
+        "date": "2026-12-16T16:00:00Z",
+        "timestamp": 1797436800,
+        "periods": {
+          "first": null,
+          "second": null
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "city": null
+        },
+        "status": {
+          "long": "Not Started",
+          "short": "NS",
+          "elapsed": null,
+          "extra": null
+        }
+      },
+      "league": {
+        "id": 22902,
+        "name": "FIFA Intercontinental Cup",
+        "country": "World",
+        "logo": "https://r2.thesportsdb.com/images/media/league/badge/p35wxr1765813800.png",
+        "flag": "https://r2.thesportsdb.com/images/media/league/badge/p35wxr1765813800.png",
+        "season": 2026,
+        "round": "Final",
+        "standings": true
+      },
+      "teams": {
+        "home": {
+          "id": 160,
+          "name": "Paris Saint-Germain",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/160.png",
+          "winner": null
+        },
+        "away": {
+          "id": 7084,
+          "name": "Mamelodi Sundowns",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7084.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "area": {
         "id": 2224,
         "name": "Spain",
         "code": "ESP",
@@ -1655,5 +1827,5 @@
       }
     }
   ],
-  "updated_at": "2026-12-16T04:00:59.657Z"
+  "updated_at": "2026-12-16T06:57:27.930Z"
 }
