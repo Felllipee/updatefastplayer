@@ -14,7 +14,7 @@ const APP_UPDATE_JSON_PATH = path.join(__dirname, '.github', 'workflows', 'updat
 // League (ECL). Em quintas de rodada europeia isso gerava catalogo vazio
 // (ex.: 2026-12-10, 0 jogos). EL/ECL vem da fonte complementar ESPN abaixo.
 const FOOTBALL_DATA_COMPETITIONS = ['PL', 'PD', 'BL1', 'SA', 'FL1', 'CL', 'DED', 'PPL', 'ELC', 'BSA', 'WC', 'EC'];
-const TARGET_COMPETITIONS = [...FOOTBALL_DATA_COMPETITIONS, 'EL', 'ECL', 'CDR', 'CIT', 'LCUP'];
+const TARGET_COMPETITIONS = [...FOOTBALL_DATA_COMPETITIONS, 'EL', 'ECL', 'CDR', 'CIT', 'LCUP', 'FIC'];
 
 // Fonte complementar gratuita, sem chave: scoreboard publico da ESPN.
 // slug ESPN -> codigo interno do catalogo
@@ -29,7 +29,15 @@ const ESPN_COMPETITIONS = [
     // (CDR=143, CIT=137, LCUP=48); areas espelham a football-data.org.
     { slug: 'esp.copa_del_rey', code: 'CDR', name: 'Copa del Rey', id: 143, area: { id: 2224, name: 'Spain', code: 'ESP', flag: 'https://crests.football-data.org/760.svg' } },
     { slug: 'ita.coppa_italia', code: 'CIT', name: 'Coppa Italia', id: 137, area: { id: 2114, name: 'Italy', code: 'ITA', flag: 'https://crests.football-data.org/784.svg' } },
-    { slug: 'eng.league_cup', code: 'LCUP', name: 'EFL Cup', id: 48, area: { id: 2072, name: 'England', code: 'ENG', flag: 'https://crests.football-data.org/770.svg' } }
+    { slug: 'eng.league_cup', code: 'LCUP', name: 'EFL Cup', id: 48, area: { id: 2072, name: 'England', code: 'ENG', flag: 'https://crests.football-data.org/770.svg' } },
+    // Intercontinental de Clubes da FIFA: final mundial anual (ex.: PSG x
+    // Mamelodi Sundowns em 2026-12-16). Sem esta fonte, a final nao entrava
+    // no catalogo. Slug e id numerico conferidos na API publica da ESPN em
+    // 2026-12-15 (liga 22902, evento 401931554); area World no padrao
+    // football-data.org. A ESPN devolve logos vazio nesta liga, entao o
+    // emblema reserva (badge da liga, URL conferida com HTTP 200 em
+    // 2026-12-15) preenche emblem e a bandeira da area.
+    { slug: 'fifa.intercontinental_cup', code: 'FIC', name: 'FIFA Intercontinental Cup', id: 22902, emblemFallback: 'https://r2.thesportsdb.com/images/media/league/badge/p35wxr1765813800.png', area: { id: 2267, name: 'World', code: 'INT', flag: null } }
 ];
 
 // Onde assistir no Brasil, por competição.
@@ -51,7 +59,10 @@ const BROADCAST_BR = {
     ECL: ['CazéTV'],
     CDR: ['ESPN', 'Disney+'],
     CIT: ['SportyNet'],
-    LCUP: ['ESPN']
+    LCUP: ['ESPN'],
+    // Final de 2026-12-16: Globo, SporTV, Globoplay, GE TV e CazéTV
+    // (conferido em 2026-12-15). Revisar a cada edicao do torneio.
+    FIC: ['Globo', 'SporTV', 'Globoplay', 'GE TV', 'CazéTV']
 };
 
 if (!API_KEY) {
@@ -111,7 +122,7 @@ function fetchEspnMatches(dateStr) {
     // A ESPN rejeita intervalo "YYYYMMDD-YYYYMMDD" com 400 nas copas;
     // buscar cada dia separadamente (data unica) e juntar os eventos.
     const dayList = [dateStr.replace(/-/g, ''), nextDay.toISOString().slice(0, 10).replace(/-/g, '')];
-    const fetchOne = ({ slug, code, name, id: competitionId, area }) => Promise.all(dayList.map((oneDate) => new Promise((resolve) => {
+    const fetchOne = ({ slug, code, name, id: competitionId, area, emblemFallback }) => Promise.all(dayList.map((oneDate) => new Promise((resolve) => {
         const options = {
             hostname: 'site.api.espn.com',
             path: `/apis/site/v2/sports/soccer/${slug}/scoreboard?dates=${oneDate}&limit=100`,
@@ -129,7 +140,13 @@ function fetchEspnMatches(dateStr) {
                     }
                     const json = JSON.parse(data);
                     const league = (json.leagues && json.leagues[0]) || {};
-                    const emblem = (league.logos && league.logos[0] && league.logos[0].href) || null;
+                    // ESPN as vezes devolve logos vazio (ex.: Intercontinental,
+                    // conferido em 2026-12-15): usa o emblema reserva da
+                    // competicao, nunca emblem vazio nem URL quebrada.
+                    const emblem = (league.logos && league.logos[0] && league.logos[0].href) || emblemFallback || null;
+                    // Area sem bandeira propria (ex.: World) usa o emblema
+                    // da liga: campo de area nunca vai vazio para o app.
+                    const areaOut = { ...area, flag: area.flag || emblem };
                     const matches = (json.events || []).map((event) => {
                         const comp = (event.competitions && event.competitions[0]) || {};
                         const competitors = comp.competitors || [];
@@ -166,11 +183,15 @@ function fetchEspnMatches(dateStr) {
                         // precisa ser numerico e league.round preenchido.
                         const seasonSlug = (event.season && event.season.slug) || '';
                         const roundFromSlug = { 'round-of-64': 64, 'round-of-32': 32, 'round-of-16': 16, 'quarterfinals': 8, 'semifinals': 4, 'final': 2 };
-                        const isCupRound = Boolean(roundFromSlug[seasonSlug]);
-                        const matchday = (event.week && event.week.number) || roundFromSlug[seasonSlug] || 6;
-                        const stage = isCupRound ? seasonSlug.toUpperCase().replace(/-/g, '_') : 'LEAGUE_STAGE';
+                        // Algumas copas (ex.: Intercontinental) trazem a fase
+                        // so no altGameNote ("Intercontinental Cup, Final").
+                        const noteRound = (comp.altGameNote || '').split(',').slice(1).join(',').trim().toLowerCase();
+                        const effectiveSlug = roundFromSlug[seasonSlug] ? seasonSlug : (noteRound === 'final' ? 'final' : seasonSlug);
+                        const isCupRound = Boolean(roundFromSlug[effectiveSlug]);
+                        const matchday = (event.week && event.week.number) || roundFromSlug[effectiveSlug] || 6;
+                        const stage = isCupRound ? effectiveSlug.toUpperCase().replace(/-/g, '_') : 'LEAGUE_STAGE';
                         const roundLabel = isCupRound
-                            ? ((comp.altGameNote || '').split(',').slice(1).join(',').trim() || seasonSlug.replace(/-/g, ' '))
+                            ? ((comp.altGameNote || '').split(',').slice(1).join(',').trim() || effectiveSlug.replace(/-/g, ' '))
                             : null;
                         const officials = (comp.officials || []).map((o, i) => ({
                             id: Number(o.id) || (i + 1),
@@ -179,7 +200,7 @@ function fetchEspnMatches(dateStr) {
                             nationality: (o.citizenship && o.citizenship.name) || ''
                         })).filter(o => o.name);
                         return {
-                            area,
+                            area: areaOut,
                             competition: { id: competitionId, name: league.name || name, code, type: 'CUP', emblem },
                             season: { id: year, startDate: `${year}-07-01`, endDate: `${year + 1}-05-31`, currentMatchday: matchday, winner: null },
                             id: Number(event.id) || event.id,
