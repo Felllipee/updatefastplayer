@@ -23,11 +23,11 @@
       },
       "id": 401938068,
       "utcDate": "2026-12-17T18:00:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "matchday": 32,
       "stage": "ROUND_OF_32",
       "group": null,
-      "lastUpdated": "2026-12-17T16:07:26Z",
+      "lastUpdated": "2026-12-17T20:35:14Z",
       "homeTeam": {
         "id": 3842,
         "name": "Cádiz",
@@ -46,8 +46,8 @@
         "winner": null,
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 2,
+          "away": 4
         },
         "halfTime": {
           "home": null,
@@ -58,8 +58,8 @@
           "away": null
         },
         "fulltime": {
-          "home": null,
-          "away": null
+          "home": 2,
+          "away": 4
         },
         "extratime": {
           "home": null,
@@ -131,8 +131,8 @@
           "city": null
         },
         "status": {
-          "long": "Not Started",
-          "short": "NS",
+          "long": "In Play",
+          "short": "1H",
           "elapsed": null,
           "extra": null
         }
@@ -162,8 +162,8 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 2,
+        "away": 4
       }
     },
     {
@@ -189,11 +189,11 @@
       },
       "id": 401938073,
       "utcDate": "2026-12-17T18:00:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "matchday": 32,
       "stage": "ROUND_OF_32",
       "group": null,
-      "lastUpdated": "2026-12-17T16:07:26Z",
+      "lastUpdated": "2026-12-17T20:35:14Z",
       "homeTeam": {
         "id": 20179,
         "name": "FC Andorra",
@@ -212,8 +212,8 @@
         "winner": null,
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 1
         },
         "halfTime": {
           "home": null,
@@ -224,8 +224,8 @@
           "away": null
         },
         "fulltime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 1
         },
         "extratime": {
           "home": null,
@@ -297,8 +297,8 @@
           "city": null
         },
         "status": {
-          "long": "Not Started",
-          "short": "NS",
+          "long": "In Play",
+          "short": "1H",
           "elapsed": null,
           "extra": null
         }
@@ -328,8 +328,8 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 1
       }
     },
     {
@@ -355,11 +355,11 @@
       },
       "id": 401915731,
       "utcDate": "2026-12-17T20:00:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "matchday": 6,
       "stage": "LEAGUE_STAGE",
       "group": null,
-      "lastUpdated": "2026-12-17T16:07:26Z",
+      "lastUpdated": "2026-12-17T20:35:14Z",
       "homeTeam": {
         "id": 139,
         "name": "Ajax Amsterdam",
@@ -378,8 +378,8 @@
         "winner": null,
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 0
         },
         "halfTime": {
           "home": null,
@@ -390,8 +390,8 @@
           "away": null
         },
         "fulltime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 0
         },
         "extratime": {
           "home": null,
@@ -461,8 +461,8 @@
           "city": null
         },
         "status": {
-          "long": "Not Started",
-          "short": "NS",
+          "long": "In Play",
+          "short": "1H",
           "elapsed": null,
           "extra": null
         }
@@ -492,8 +492,8 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 0
       }
     },
     {
@@ -519,11 +519,11 @@
       },
       "id": 401915627,
       "utcDate": "2026-12-17T20:00:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "matchday": 6,
       "stage": "LEAGUE_STAGE",
       "group": null,
-      "lastUpdated": "2026-12-17T16:07:26Z",
+      "lastUpdated": "2026-12-17T20:35:14Z",
       "homeTeam": {
         "id": 174,
         "name": "AS Monaco",
@@ -542,8 +542,8 @@
         "winner": null,
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 2,
+          "away": 0
         },
         "halfTime": {
           "home": null,
@@ -554,8 +554,8 @@
           "away": null
         },
         "fulltime": {
-          "home": null,
-          "away": null
+          "home": 2,
+          "away": 0
         },
         "extratime": {
           "home": null,
@@ -625,8 +625,8 @@
           "city": null
         },
         "status": {
-          "long": "Not Started",
-          "short": "NS",
+          "long": "In Play",
+          "short": "1H",
           "elapsed": null,
           "extra": null
         }
@@ -656,8 +656,8 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 2,
+        "away": 0
       }
     },
     {
@@ -683,11 +683,11 @@
       },
       "id": 401915626,
       "utcDate": "2026-12-17T20:00:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "matchday": 6,
       "stage": "LEAGUE_STAGE",
       "group": null,
-      "lastUpdated": "2026-12-17T16:07:26Z",
+      "lastUpdated": "2026-12-17T20:35:14Z",
       "homeTeam": {
         "id": 105,
         "name": "Atalanta",
@@ -706,8 +706,8 @@
         "winner": null,
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 2,
+          "away": 0
         },
         "halfTime": {
           "home": null,
@@ -718,8 +718,8 @@
           "away": null
         },
         "fulltime": {
-          "home": null,
-          "away": null
+          "home": 2,
+          "away": 0
         },
         "extratime": {
           "home": null,
@@ -789,8 +789,8 @@
           "city": null
         },
         "status": {
-          "long": "Not Started",
-          "short": "NS",
+          "long": "In Play",
+          "short": "1H",
           "elapsed": null,
           "extra": null
         }
@@ -820,8 +820,8 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 2,
+        "away": 0
       }
     },
     {
@@ -847,11 +847,11 @@
       },
       "id": 401915623,
       "utcDate": "2026-12-17T20:00:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "matchday": 6,
       "stage": "LEAGUE_STAGE",
       "group": null,
-      "lastUpdated": "2026-12-17T16:07:26Z",
+      "lastUpdated": "2026-12-17T20:35:14Z",
       "homeTeam": {
         "id": 20710,
         "name": "Borac Banja Luka",
@@ -870,8 +870,8 @@
         "winner": null,
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 1
         },
         "halfTime": {
           "home": null,
@@ -882,8 +882,8 @@
           "away": null
         },
         "fulltime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 1
         },
         "extratime": {
           "home": null,
@@ -953,8 +953,8 @@
           "city": null
         },
         "status": {
-          "long": "Not Started",
-          "short": "NS",
+          "long": "In Play",
+          "short": "1H",
           "elapsed": null,
           "extra": null
         }
@@ -984,8 +984,8 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 1
       }
     },
     {
@@ -1011,11 +1011,11 @@
       },
       "id": 401915614,
       "utcDate": "2026-12-17T20:00:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "matchday": 6,
       "stage": "LEAGUE_STAGE",
       "group": null,
-      "lastUpdated": "2026-12-17T16:07:26Z",
+      "lastUpdated": "2026-12-17T20:35:14Z",
       "homeTeam": {
         "id": 2994,
         "name": "Braga",
@@ -1034,8 +1034,8 @@
         "winner": null,
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 2,
+          "away": 0
         },
         "halfTime": {
           "home": null,
@@ -1046,8 +1046,8 @@
           "away": null
         },
         "fulltime": {
-          "home": null,
-          "away": null
+          "home": 2,
+          "away": 0
         },
         "extratime": {
           "home": null,
@@ -1117,8 +1117,8 @@
           "city": null
         },
         "status": {
-          "long": "Not Started",
-          "short": "NS",
+          "long": "In Play",
+          "short": "1H",
           "elapsed": null,
           "extra": null
         }
@@ -1148,8 +1148,8 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 2,
+        "away": 0
       }
     },
     {
@@ -1175,11 +1175,11 @@
       },
       "id": 401915615,
       "utcDate": "2026-12-17T20:00:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "matchday": 6,
       "stage": "LEAGUE_STAGE",
       "group": null,
-      "lastUpdated": "2026-12-17T16:07:26Z",
+      "lastUpdated": "2026-12-17T20:35:14Z",
       "homeTeam": {
         "id": 10834,
         "name": "CSKA Sofia",
@@ -1198,8 +1198,8 @@
         "winner": null,
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 0
         },
         "halfTime": {
           "home": null,
@@ -1210,8 +1210,8 @@
           "away": null
         },
         "fulltime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 0
         },
         "extratime": {
           "home": null,
@@ -1281,8 +1281,8 @@
           "city": null
         },
         "status": {
-          "long": "Not Started",
-          "short": "NS",
+          "long": "In Play",
+          "short": "1H",
           "elapsed": null,
           "extra": null
         }
@@ -1312,8 +1312,8 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 0
       }
     },
     {
@@ -1339,11 +1339,11 @@
       },
       "id": 401915625,
       "utcDate": "2026-12-17T20:00:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "matchday": 6,
       "stage": "LEAGUE_STAGE",
       "group": null,
-      "lastUpdated": "2026-12-17T16:07:26Z",
+      "lastUpdated": "2026-12-17T20:35:14Z",
       "homeTeam": {
         "id": 7672,
         "name": "FC Lugano",
@@ -1362,8 +1362,8 @@
         "winner": null,
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 2,
+          "away": 0
         },
         "halfTime": {
           "home": null,
@@ -1374,8 +1374,8 @@
           "away": null
         },
         "fulltime": {
-          "home": null,
-          "away": null
+          "home": 2,
+          "away": 0
         },
         "extratime": {
           "home": null,
@@ -1445,8 +1445,8 @@
           "city": null
         },
         "status": {
-          "long": "Not Started",
-          "short": "NS",
+          "long": "In Play",
+          "short": "1H",
           "elapsed": null,
           "extra": null
         }
@@ -1476,8 +1476,8 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 2,
+        "away": 0
       }
     },
     {
@@ -1503,11 +1503,11 @@
       },
       "id": 401915730,
       "utcDate": "2026-12-17T20:00:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "matchday": 6,
       "stage": "LEAGUE_STAGE",
       "group": null,
-      "lastUpdated": "2026-12-17T16:07:26Z",
+      "lastUpdated": "2026-12-17T20:35:14Z",
       "homeTeam": {
         "id": 572,
         "name": "FC Midtjylland",
@@ -1526,8 +1526,8 @@
         "winner": null,
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 0
         },
         "halfTime": {
           "home": null,
@@ -1538,8 +1538,8 @@
           "away": null
         },
         "fulltime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 0
         },
         "extratime": {
           "home": null,
@@ -1609,8 +1609,8 @@
           "city": null
         },
         "status": {
-          "long": "Not Started",
-          "short": "NS",
+          "long": "In Play",
+          "short": "1H",
           "elapsed": null,
           "extra": null
         }
@@ -1640,8 +1640,8 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 0
       }
     },
     {
@@ -1667,11 +1667,11 @@
       },
       "id": 401915729,
       "utcDate": "2026-12-17T20:00:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "matchday": 6,
       "stage": "LEAGUE_STAGE",
       "group": null,
-      "lastUpdated": "2026-12-17T16:07:26Z",
+      "lastUpdated": "2026-12-17T20:35:14Z",
       "homeTeam": {
         "id": 3101,
         "name": "FC Nordsjælland",
@@ -1690,8 +1690,8 @@
         "winner": null,
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 0
         },
         "halfTime": {
           "home": null,
@@ -1702,8 +1702,8 @@
           "away": null
         },
         "fulltime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 0
         },
         "extratime": {
           "home": null,
@@ -1773,8 +1773,8 @@
           "city": null
         },
         "status": {
-          "long": "Not Started",
-          "short": "NS",
+          "long": "In Play",
+          "short": "1H",
           "elapsed": null,
           "extra": null
         }
@@ -1804,8 +1804,8 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 0
       }
     },
     {
@@ -1831,11 +1831,11 @@
       },
       "id": 401915624,
       "utcDate": "2026-12-17T20:00:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "matchday": 6,
       "stage": "LEAGUE_STAGE",
       "group": null,
-      "lastUpdated": "2026-12-17T16:07:26Z",
+      "lastUpdated": "2026-12-17T20:35:14Z",
       "homeTeam": {
         "id": 152,
         "name": "FC Twente",
@@ -1854,8 +1854,8 @@
         "winner": null,
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 0
         },
         "halfTime": {
           "home": null,
@@ -1866,8 +1866,8 @@
           "away": null
         },
         "fulltime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 0
         },
         "extratime": {
           "home": null,
@@ -1937,8 +1937,8 @@
           "city": null
         },
         "status": {
-          "long": "Not Started",
-          "short": "NS",
+          "long": "In Play",
+          "short": "1H",
           "elapsed": null,
           "extra": null
         }
@@ -1968,8 +1968,8 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 0
       }
     },
     {
@@ -1995,11 +1995,11 @@
       },
       "id": 401915619,
       "utcDate": "2026-12-17T20:00:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "matchday": 6,
       "stage": "LEAGUE_STAGE",
       "group": null,
-      "lastUpdated": "2026-12-17T16:07:26Z",
+      "lastUpdated": "2026-12-17T20:35:14Z",
       "homeTeam": {
         "id": 20703,
         "name": "Inter D'Escaldes",
@@ -2018,8 +2018,8 @@
         "winner": null,
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 0
         },
         "halfTime": {
           "home": null,
@@ -2030,8 +2030,8 @@
           "away": null
         },
         "fulltime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 0
         },
         "extratime": {
           "home": null,
@@ -2101,8 +2101,8 @@
           "city": null
         },
         "status": {
-          "long": "Not Started",
-          "short": "NS",
+          "long": "In Play",
+          "short": "1H",
           "elapsed": null,
           "extra": null
         }
@@ -2132,8 +2132,8 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 0
       }
     },
     {
@@ -2159,11 +2159,11 @@
       },
       "id": 401915621,
       "utcDate": "2026-12-17T20:00:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "matchday": 6,
       "stage": "LEAGUE_STAGE",
       "group": null,
-      "lastUpdated": "2026-12-17T16:07:26Z",
+      "lastUpdated": "2026-12-17T20:35:14Z",
       "homeTeam": {
         "id": 7922,
         "name": "Jablonec",
@@ -2182,8 +2182,8 @@
         "winner": null,
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 0
         },
         "halfTime": {
           "home": null,
@@ -2194,8 +2194,8 @@
           "away": null
         },
         "fulltime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 0
         },
         "extratime": {
           "home": null,
@@ -2265,8 +2265,8 @@
           "city": null
         },
         "status": {
-          "long": "Not Started",
-          "short": "NS",
+          "long": "In Play",
+          "short": "1H",
           "elapsed": null,
           "extra": null
         }
@@ -2296,8 +2296,8 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 0
       }
     },
     {
@@ -2323,11 +2323,11 @@
       },
       "id": 401915618,
       "utcDate": "2026-12-17T20:00:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "matchday": 6,
       "stage": "LEAGUE_STAGE",
       "group": null,
-      "lastUpdated": "2026-12-17T16:07:26Z",
+      "lastUpdated": "2026-12-17T20:35:14Z",
       "homeTeam": {
         "id": 3611,
         "name": "KAA Gent",
@@ -2346,8 +2346,8 @@
         "winner": null,
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 0
         },
         "halfTime": {
           "home": null,
@@ -2358,8 +2358,8 @@
           "away": null
         },
         "fulltime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 0
         },
         "extratime": {
           "home": null,
@@ -2429,8 +2429,8 @@
           "city": null
         },
         "status": {
-          "long": "Not Started",
-          "short": "NS",
+          "long": "In Play",
+          "short": "1H",
           "elapsed": null,
           "extra": null
         }
@@ -2460,8 +2460,8 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 0
       }
     },
     {
@@ -2487,11 +2487,11 @@
       },
       "id": 401915620,
       "utcDate": "2026-12-17T20:00:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "matchday": 6,
       "stage": "LEAGUE_STAGE",
       "group": null,
-      "lastUpdated": "2026-12-17T16:07:26Z",
+      "lastUpdated": "2026-12-17T20:35:14Z",
       "homeTeam": {
         "id": 20028,
         "name": "Kauno Zalgiris",
@@ -2510,8 +2510,8 @@
         "winner": null,
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 0
         },
         "halfTime": {
           "home": null,
@@ -2522,8 +2522,8 @@
           "away": null
         },
         "fulltime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 0
         },
         "extratime": {
           "home": null,
@@ -2593,8 +2593,8 @@
           "city": null
         },
         "status": {
-          "long": "Not Started",
-          "short": "NS",
+          "long": "In Play",
+          "short": "1H",
           "elapsed": null,
           "extra": null
         }
@@ -2624,8 +2624,8 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 0
       }
     },
     {
@@ -2651,11 +2651,11 @@
       },
       "id": 401915617,
       "utcDate": "2026-12-17T20:00:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "matchday": 6,
       "stage": "LEAGUE_STAGE",
       "group": null,
-      "lastUpdated": "2026-12-17T16:07:26Z",
+      "lastUpdated": "2026-12-17T20:35:14Z",
       "homeTeam": {
         "id": 22281,
         "name": "Pafos",
@@ -2674,8 +2674,8 @@
         "winner": null,
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 1
         },
         "halfTime": {
           "home": null,
@@ -2686,8 +2686,8 @@
           "away": null
         },
         "fulltime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 1
         },
         "extratime": {
           "home": null,
@@ -2757,8 +2757,8 @@
           "city": null
         },
         "status": {
-          "long": "Not Started",
-          "short": "NS",
+          "long": "In Play",
+          "short": "1H",
           "elapsed": null,
           "extra": null
         }
@@ -2788,8 +2788,8 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 1
       }
     },
     {
@@ -2815,11 +2815,11 @@
       },
       "id": 401915616,
       "utcDate": "2026-12-17T20:00:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "matchday": 6,
       "stage": "LEAGUE_STAGE",
       "group": null,
-      "lastUpdated": "2026-12-17T16:07:26Z",
+      "lastUpdated": "2026-12-17T20:35:14Z",
       "homeTeam": {
         "id": 443,
         "name": "Panathinaikos",
@@ -2838,8 +2838,8 @@
         "winner": null,
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 1
         },
         "halfTime": {
           "home": null,
@@ -2850,8 +2850,8 @@
           "away": null
         },
         "fulltime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 1
         },
         "extratime": {
           "home": null,
@@ -2921,8 +2921,8 @@
           "city": null
         },
         "status": {
-          "long": "Not Started",
-          "short": "NS",
+          "long": "In Play",
+          "short": "1H",
           "elapsed": null,
           "extra": null
         }
@@ -2952,8 +2952,8 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 1
       }
     },
     {
@@ -2979,11 +2979,11 @@
       },
       "id": 401915622,
       "utcDate": "2026-12-17T20:00:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "matchday": 6,
       "stage": "LEAGUE_STAGE",
       "group": null,
-      "lastUpdated": "2026-12-17T16:07:26Z",
+      "lastUpdated": "2026-12-17T20:35:14Z",
       "homeTeam": {
         "id": 2290,
         "name": "Red Star Belgrade",
@@ -3002,8 +3002,8 @@
         "winner": null,
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 0
         },
         "halfTime": {
           "home": null,
@@ -3014,8 +3014,8 @@
           "away": null
         },
         "fulltime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 0
         },
         "extratime": {
           "home": null,
@@ -3085,8 +3085,8 @@
           "city": null
         },
         "status": {
-          "long": "Not Started",
-          "short": "NS",
+          "long": "In Play",
+          "short": "1H",
           "elapsed": null,
           "extra": null
         }
@@ -3116,8 +3116,8 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 0
       }
     },
     {
@@ -3143,11 +3143,11 @@
       },
       "id": 401915613,
       "utcDate": "2026-12-17T20:00:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "matchday": 6,
       "stage": "LEAGUE_STAGE",
       "group": null,
-      "lastUpdated": "2026-12-17T16:07:26Z",
+      "lastUpdated": "2026-12-17T20:35:14Z",
       "homeTeam": {
         "id": 8089,
         "name": "Universitatea Craiova",
@@ -3166,8 +3166,8 @@
         "winner": null,
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 1
         },
         "halfTime": {
           "home": null,
@@ -3178,8 +3178,8 @@
           "away": null
         },
         "fulltime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 1
         },
         "extratime": {
           "home": null,
@@ -3249,8 +3249,8 @@
           "city": null
         },
         "status": {
-          "long": "Not Started",
-          "short": "NS",
+          "long": "In Play",
+          "short": "1H",
           "elapsed": null,
           "extra": null
         }
@@ -3280,8 +3280,8 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 1
       }
     },
     {
@@ -3307,11 +3307,11 @@
       },
       "id": 401938070,
       "utcDate": "2026-12-17T20:00:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "matchday": 32,
       "stage": "ROUND_OF_32",
       "group": null,
-      "lastUpdated": "2026-12-17T16:07:26Z",
+      "lastUpdated": "2026-12-17T20:35:14Z",
       "homeTeam": {
         "id": 3747,
         "name": "Granada",
@@ -3330,8 +3330,8 @@
         "winner": null,
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 3
         },
         "halfTime": {
           "home": null,
@@ -3342,8 +3342,8 @@
           "away": null
         },
         "fulltime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 3
         },
         "extratime": {
           "home": null,
@@ -3415,8 +3415,8 @@
           "city": null
         },
         "status": {
-          "long": "Not Started",
-          "short": "NS",
+          "long": "In Play",
+          "short": "1H",
           "elapsed": null,
           "extra": null
         }
@@ -3446,8 +3446,8 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 3
       }
     },
     {
@@ -3473,11 +3473,11 @@
       },
       "id": 401938083,
       "utcDate": "2026-12-17T20:00:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "matchday": 32,
       "stage": "ROUND_OF_32",
       "group": null,
-      "lastUpdated": "2026-12-17T16:07:26Z",
+      "lastUpdated": "2026-12-17T20:35:14Z",
       "homeTeam": {
         "id": 22439,
         "name": "Real Ávila",
@@ -3496,8 +3496,8 @@
         "winner": null,
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 1
         },
         "halfTime": {
           "home": null,
@@ -3508,8 +3508,8 @@
           "away": null
         },
         "fulltime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 1
         },
         "extratime": {
           "home": null,
@@ -3581,8 +3581,8 @@
           "city": null
         },
         "status": {
-          "long": "Not Started",
-          "short": "NS",
+          "long": "In Play",
+          "short": "1H",
           "elapsed": null,
           "extra": null
         }
@@ -3612,8 +3612,8 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 1
       }
     },
     {
@@ -3639,11 +3639,11 @@
       },
       "id": 401932186,
       "utcDate": "2026-12-17T20:00:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "matchday": 8,
       "stage": "QUARTERFINALS",
       "group": null,
-      "lastUpdated": "2026-12-17T16:07:26Z",
+      "lastUpdated": "2026-12-17T20:35:14Z",
       "homeTeam": {
         "id": 3891,
         "name": "Fleetwood Town",
@@ -3662,8 +3662,8 @@
         "winner": null,
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 1
         },
         "halfTime": {
           "home": null,
@@ -3674,8 +3674,8 @@
           "away": null
         },
         "fulltime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 1
         },
         "extratime": {
           "home": null,
@@ -3745,8 +3745,8 @@
           "city": null
         },
         "status": {
-          "long": "Not Started",
-          "short": "NS",
+          "long": "In Play",
+          "short": "1H",
           "elapsed": null,
           "extra": null
         }
@@ -3776,10 +3776,10 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 1
       }
     }
   ],
-  "updated_at": "2026-12-17T16:07:26.165Z"
+  "updated_at": "2026-12-17T20:35:14.576Z"
 }
