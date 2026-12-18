@@ -120,15 +120,15 @@
                   "tla": "LAZ",
                   "crest": "https://crests.football-data.org/110.png"
                 },
-                "playedGames": 15,
+                "playedGames": 16,
                 "form": null,
-                "won": 12,
+                "won": 13,
                 "draw": 3,
                 "lost": 0,
-                "points": 39,
-                "goalsFor": 34,
-                "goalsAgainst": 13,
-                "goalDifference": 21
+                "points": 42,
+                "goalsFor": 40,
+                "goalsAgainst": 15,
+                "goalDifference": 25
               },
               {
                 "position": 2,
@@ -139,15 +139,15 @@
                   "tla": "INT",
                   "crest": "https://crests.football-data.org/108.png"
                 },
-                "playedGames": 15,
+                "playedGames": 16,
                 "form": null,
-                "won": 10,
+                "won": 11,
                 "draw": 4,
                 "lost": 1,
-                "points": 34,
-                "goalsFor": 43,
-                "goalsAgainst": 24,
-                "goalDifference": 19
+                "points": 37,
+                "goalsFor": 47,
+                "goalsAgainst": 25,
+                "goalDifference": 22
               },
               {
                 "position": 3,
@@ -215,15 +215,15 @@
                   "tla": "FRO",
                   "crest": "https://crests.football-data.org/470.png"
                 },
-                "playedGames": 15,
+                "playedGames": 16,
                 "form": null,
                 "won": 8,
                 "draw": 3,
-                "lost": 4,
+                "lost": 5,
                 "points": 27,
-                "goalsFor": 35,
-                "goalsAgainst": 26,
-                "goalDifference": 9
+                "goalsFor": 37,
+                "goalsAgainst": 32,
+                "goalDifference": 5
               },
               {
                 "position": 7,
@@ -386,15 +386,15 @@
                   "tla": "USL",
                   "crest": "https://crests.football-data.org/5890.png"
                 },
-                "playedGames": 15,
+                "playedGames": 16,
                 "form": null,
                 "won": 4,
                 "draw": 1,
-                "lost": 10,
+                "lost": 11,
                 "points": 13,
-                "goalsFor": 14,
-                "goalsAgainst": 28,
-                "goalDifference": -14
+                "goalsFor": 15,
+                "goalsAgainst": 32,
+                "goalDifference": -17
               },
               {
                 "position": 16,
@@ -627,7 +627,14 @@
       "odds": {
         "msg": "Activate Odds-Package in User-Panel to retrieve odds."
       },
-      "referees": [],
+      "referees": [
+        {
+          "id": 81350,
+          "name": "Alex Bos",
+          "type": "REFEREE",
+          "nationality": "Netherlands"
+        }
+      ],
       "app_standings": {
         "filters": {
           "season": "2026"
@@ -927,6 +934,25 @@
               {
                 "position": 15,
                 "team": {
+                  "id": 1912,
+                  "name": "Telstar 1963",
+                  "shortName": "Telstar",
+                  "tla": "TEL",
+                  "crest": "https://crests.football-data.org/1912.png"
+                },
+                "playedGames": 17,
+                "form": null,
+                "won": 3,
+                "draw": 5,
+                "lost": 9,
+                "points": 14,
+                "goalsFor": 23,
+                "goalsAgainst": 34,
+                "goalDifference": -11
+              },
+              {
+                "position": 16,
+                "team": {
                   "id": 6806,
                   "name": "Sparta Rotterdam",
                   "shortName": "Sparta",
@@ -942,25 +968,6 @@
                 "goalsFor": 24,
                 "goalsAgainst": 39,
                 "goalDifference": -15
-              },
-              {
-                "position": 16,
-                "team": {
-                  "id": 1912,
-                  "name": "Telstar 1963",
-                  "shortName": "Telstar",
-                  "tla": "TEL",
-                  "crest": "https://crests.football-data.org/1912.png"
-                },
-                "playedGames": 16,
-                "form": null,
-                "won": 2,
-                "draw": 5,
-                "lost": 9,
-                "points": 11,
-                "goalsFor": 21,
-                "goalsAgainst": 34,
-                "goalDifference": -13
               },
               {
                 "position": 17,
@@ -990,15 +997,15 @@
                   "tla": "WII",
                   "crest": "https://crests.football-data.org/672.png"
                 },
-                "playedGames": 16,
+                "playedGames": 17,
                 "form": null,
                 "won": 1,
                 "draw": 5,
-                "lost": 10,
+                "lost": 11,
                 "points": 8,
                 "goalsFor": 14,
-                "goalsAgainst": 43,
-                "goalDifference": -29
+                "goalsAgainst": 45,
+                "goalDifference": -31
               }
             ]
           }
@@ -1014,7 +1021,7 @@
       ],
       "fixture": {
         "id": 558794,
-        "referee": "",
+        "referee": "Alex Bos",
         "timezone": "UTC",
         "date": "2026-12-18T19:00:00Z",
         "timestamp": 1797620400,
@@ -1086,11 +1093,11 @@
       },
       "id": 565894,
       "utcDate": "2026-12-18T19:30:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "matchday": 14,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-18T00:20:28Z",
+      "lastUpdated": "2026-12-18T21:08:36Z",
       "homeTeam": {
         "id": 5,
         "name": "FC Bayern München",
@@ -1106,23 +1113,23 @@
         "crest": "https://crests.football-data.org/12.png"
       },
       "score": {
-        "winner": null,
+        "winner": "HOME_TEAM",
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 2,
+          "away": 0
         },
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 0
         },
         "halftime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 0
         },
         "fulltime": {
-          "home": null,
-          "away": null
+          "home": 2,
+          "away": 0
         },
         "extratime": {
           "home": null,
@@ -1136,7 +1143,14 @@
       "odds": {
         "msg": "Activate Odds-Package in User-Panel to retrieve odds."
       },
-      "referees": [],
+      "referees": [
+        {
+          "id": 57527,
+          "name": "Timo Gerach",
+          "type": "REFEREE",
+          "nationality": "Germany"
+        }
+      ],
       "app_standings": {
         "filters": {
           "season": "2026"
@@ -1189,6 +1203,25 @@
               {
                 "position": 2,
                 "team": {
+                  "id": 5,
+                  "name": "FC Bayern München",
+                  "shortName": "Bayern",
+                  "tla": "FCB",
+                  "crest": "https://crests.football-data.org/5.png"
+                },
+                "playedGames": 14,
+                "form": null,
+                "won": 8,
+                "draw": 5,
+                "lost": 1,
+                "points": 29,
+                "goalsFor": 34,
+                "goalsAgainst": 13,
+                "goalDifference": 21
+              },
+              {
+                "position": 3,
+                "team": {
                   "id": 3,
                   "name": "Bayer 04 Leverkusen",
                   "shortName": "Leverkusen",
@@ -1206,7 +1239,7 @@
                 "goalDifference": 13
               },
               {
-                "position": 3,
+                "position": 4,
                 "team": {
                   "id": 17,
                   "name": "SC Freiburg",
@@ -1223,25 +1256,6 @@
                 "goalsFor": 28,
                 "goalsAgainst": 14,
                 "goalDifference": 14
-              },
-              {
-                "position": 4,
-                "team": {
-                  "id": 5,
-                  "name": "FC Bayern München",
-                  "shortName": "Bayern",
-                  "tla": "FCB",
-                  "crest": "https://crests.football-data.org/5.png"
-                },
-                "playedGames": 13,
-                "form": null,
-                "won": 7,
-                "draw": 5,
-                "lost": 1,
-                "points": 26,
-                "goalsFor": 32,
-                "goalsAgainst": 13,
-                "goalDifference": 19
               },
               {
                 "position": 5,
@@ -1290,15 +1304,15 @@
                   "tla": "SVW",
                   "crest": "https://crests.football-data.org/12.png"
                 },
-                "playedGames": 13,
+                "playedGames": 14,
                 "form": null,
                 "won": 5,
                 "draw": 4,
-                "lost": 4,
+                "lost": 5,
                 "points": 19,
                 "goalsFor": 25,
-                "goalsAgainst": 23,
-                "goalDifference": 2
+                "goalsAgainst": 25,
+                "goalDifference": 0
               },
               {
                 "position": 8,
@@ -1523,7 +1537,7 @@
       ],
       "fixture": {
         "id": 565894,
-        "referee": "",
+        "referee": "Timo Gerach",
         "timezone": "UTC",
         "date": "2026-12-18T19:30:00Z",
         "timestamp": 1797622200,
@@ -1537,8 +1551,8 @@
           "city": null
         },
         "status": {
-          "long": "Not Started",
-          "short": "NS",
+          "long": "In Play",
+          "short": "1H",
           "elapsed": null,
           "extra": null
         }
@@ -1558,18 +1572,18 @@
           "id": 5,
           "name": "FC Bayern München",
           "logo": "https://crests.football-data.org/5.png",
-          "winner": null
+          "winner": true
         },
         "away": {
           "id": 12,
           "name": "SV Werder Bremen",
           "logo": "https://crests.football-data.org/12.png",
-          "winner": null
+          "winner": false
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 2,
+        "away": 0
       }
     },
     {
@@ -1645,7 +1659,14 @@
       "odds": {
         "msg": "Activate Odds-Package in User-Panel to retrieve odds."
       },
-      "referees": [],
+      "referees": [
+        {
+          "id": 206189,
+          "name": "Juan Luca Sacchi",
+          "type": "REFEREE",
+          "nationality": "Italy"
+        }
+      ],
       "app_standings": {
         "filters": {
           "season": "2026"
@@ -1685,15 +1706,15 @@
                   "tla": "LAZ",
                   "crest": "https://crests.football-data.org/110.png"
                 },
-                "playedGames": 15,
+                "playedGames": 16,
                 "form": null,
-                "won": 12,
+                "won": 13,
                 "draw": 3,
                 "lost": 0,
-                "points": 39,
-                "goalsFor": 34,
-                "goalsAgainst": 13,
-                "goalDifference": 21
+                "points": 42,
+                "goalsFor": 40,
+                "goalsAgainst": 15,
+                "goalDifference": 25
               },
               {
                 "position": 2,
@@ -1704,15 +1725,15 @@
                   "tla": "INT",
                   "crest": "https://crests.football-data.org/108.png"
                 },
-                "playedGames": 15,
+                "playedGames": 16,
                 "form": null,
-                "won": 10,
+                "won": 11,
                 "draw": 4,
                 "lost": 1,
-                "points": 34,
-                "goalsFor": 43,
-                "goalsAgainst": 24,
-                "goalDifference": 19
+                "points": 37,
+                "goalsFor": 47,
+                "goalsAgainst": 25,
+                "goalDifference": 22
               },
               {
                 "position": 3,
@@ -1780,15 +1801,15 @@
                   "tla": "FRO",
                   "crest": "https://crests.football-data.org/470.png"
                 },
-                "playedGames": 15,
+                "playedGames": 16,
                 "form": null,
                 "won": 8,
                 "draw": 3,
-                "lost": 4,
+                "lost": 5,
                 "points": 27,
-                "goalsFor": 35,
-                "goalsAgainst": 26,
-                "goalDifference": 9
+                "goalsFor": 37,
+                "goalsAgainst": 32,
+                "goalDifference": 5
               },
               {
                 "position": 7,
@@ -1951,15 +1972,15 @@
                   "tla": "USL",
                   "crest": "https://crests.football-data.org/5890.png"
                 },
-                "playedGames": 15,
+                "playedGames": 16,
                 "form": null,
                 "won": 4,
                 "draw": 1,
-                "lost": 10,
+                "lost": 11,
                 "points": 13,
-                "goalsFor": 14,
-                "goalsAgainst": 28,
-                "goalDifference": -14
+                "goalsFor": 15,
+                "goalsAgainst": 32,
+                "goalDifference": -17
               },
               {
                 "position": 16,
@@ -2070,7 +2091,7 @@
       ],
       "fixture": {
         "id": 558486,
-        "referee": "",
+        "referee": "Juan Luca Sacchi",
         "timezone": "UTC",
         "date": "2026-12-18T19:45:00Z",
         "timestamp": 1797623100,
@@ -2142,11 +2163,11 @@
       },
       "id": 562021,
       "utcDate": "2026-12-18T20:00:00Z",
-      "status": "SCHEDULED",
+      "status": "IN_PLAY",
       "matchday": 22,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-15T13:15:20Z",
+      "lastUpdated": "2026-12-18T21:08:56Z",
       "homeTeam": {
         "id": 74,
         "name": "West Bromwich Albion FC",
@@ -2162,23 +2183,23 @@
         "crest": "https://crests.football-data.org/356.png"
       },
       "score": {
-        "winner": null,
+        "winner": "HOME_TEAM",
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 0
         },
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 0
         },
         "halftime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 0
         },
         "fulltime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 0
         },
         "extratime": {
           "home": null,
@@ -2192,7 +2213,14 @@
       "odds": {
         "msg": "Activate Odds-Package in User-Panel to retrieve odds."
       },
-      "referees": [],
+      "referees": [
+        {
+          "id": 11626,
+          "name": "Matt Donohue",
+          "type": "REFEREE",
+          "nationality": "England"
+        }
+      ],
       "app_standings": {
         "filters": {
           "season": "2026"
@@ -2693,7 +2721,7 @@
       ],
       "fixture": {
         "id": 562021,
-        "referee": "",
+        "referee": "Matt Donohue",
         "timezone": "UTC",
         "date": "2026-12-18T20:00:00Z",
         "timestamp": 1797624000,
@@ -2707,8 +2735,8 @@
           "city": null
         },
         "status": {
-          "long": "Not Started",
-          "short": "NS",
+          "long": "In Play",
+          "short": "1H",
           "elapsed": null,
           "extra": null
         }
@@ -2728,20 +2756,20 @@
           "id": 74,
           "name": "West Bromwich Albion FC",
           "logo": "https://crests.football-data.org/74.png",
-          "winner": null
+          "winner": true
         },
         "away": {
           "id": 356,
           "name": "Sheffield United FC",
           "logo": "https://crests.football-data.org/356.png",
-          "winner": null
+          "winner": false
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 0
       }
     }
   ],
-  "updated_at": "2026-12-18T16:58:13.592Z"
+  "updated_at": "2026-12-18T21:10:34.978Z"
 }
