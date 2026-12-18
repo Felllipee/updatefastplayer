@@ -73,7 +73,14 @@
       "odds": {
         "msg": "Activate Odds-Package in User-Panel to retrieve odds."
       },
-      "referees": [],
+      "referees": [
+        {
+          "id": 57826,
+          "name": "Simone Sozza",
+          "type": "REFEREE",
+          "nationality": "Italy"
+        }
+      ],
       "app_standings": {
         "filters": {
           "season": "2026"
@@ -498,7 +505,7 @@
       ],
       "fixture": {
         "id": 558482,
-        "referee": "",
+        "referee": "Simone Sozza",
         "timezone": "UTC",
         "date": "2026-12-18T17:30:00Z",
         "timestamp": 1797615000,
@@ -2736,5 +2743,5 @@
       }
     }
   ],
-  "updated_at": "2026-12-18T03:59:16.475Z"
+  "updated_at": "2026-12-18T16:58:13.592Z"
 }
