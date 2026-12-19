@@ -40,4 +40,4 @@ jobs:
           git config --local user.name "GitHub Action"
           git add sports.json
           git commit -m "Automated update of daily sports games" || echo "No changes to commit"
-          git push
+          git push || (git fetch origin main && git rebase origin/main && git push)
