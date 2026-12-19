@@ -73,7 +73,14 @@
       "odds": {
         "msg": "Activate Odds-Package in User-Panel to retrieve odds."
       },
-      "referees": [],
+      "referees": [
+        {
+          "id": 11620,
+          "name": "Thomas Bramall",
+          "type": "REFEREE",
+          "nationality": "England"
+        }
+      ],
       "app_standings": {
         "filters": {
           "season": "2026"
@@ -498,7 +505,7 @@
       ],
       "fixture": {
         "id": 560695,
-        "referee": "",
+        "referee": "Thomas Bramall",
         "timezone": "UTC",
         "date": "2026-12-19T12:30:00Z",
         "timestamp": 1797683400,
@@ -3735,7 +3742,14 @@
       "odds": {
         "msg": "Activate Odds-Package in User-Panel to retrieve odds."
       },
-      "referees": [],
+      "referees": [
+        {
+          "id": 207113,
+          "name": "César Soto Grado",
+          "type": "REFEREE",
+          "nationality": "Spain"
+        }
+      ],
       "app_standings": {
         "filters": {
           "season": "2026"
@@ -4162,7 +4176,7 @@
       ],
       "fixture": {
         "id": 564797,
-        "referee": "",
+        "referee": "César Soto Grado",
         "timezone": "UTC",
         "date": "2026-12-19T13:00:00Z",
         "timestamp": 1797685200,
@@ -15919,7 +15933,7 @@
       "matchday": 15,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-19T00:20:32Z",
+      "lastUpdated": "2026-12-18T00:20:29Z",
       "homeTeam": {
         "id": 7822,
         "name": "FC Alverca",
@@ -18033,7 +18047,7 @@
       "matchday": 15,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-19T00:20:32Z",
+      "lastUpdated": "2026-12-18T00:20:29Z",
       "homeTeam": {
         "id": 712,
         "name": "FC Arouca",
@@ -18516,5 +18530,5 @@
       }
     }
   ],
-  "updated_at": "2026-12-19T04:14:31.260Z"
+  "updated_at": "2026-12-19T11:03:18.359Z"
 }
