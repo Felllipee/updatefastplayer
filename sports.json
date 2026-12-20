@@ -23,11 +23,11 @@
       },
       "id": 560695,
       "utcDate": "2026-12-19T12:30:00Z",
-      "status": "FINISHED",
+      "status": "TIMED",
       "matchday": 16,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-19T14:32:52Z",
+      "lastUpdated": "2026-12-19T00:20:32Z",
       "homeTeam": {
         "id": 402,
         "name": "Brentford FC",
@@ -43,23 +43,23 @@
         "crest": "https://crests.football-data.org/67.png"
       },
       "score": {
-        "winner": "AWAY_TEAM",
+        "winner": null,
         "duration": "REGULAR",
         "fullTime": {
-          "home": 1,
-          "away": 4
+          "home": null,
+          "away": null
         },
         "halfTime": {
-          "home": 1,
-          "away": 1
+          "home": null,
+          "away": null
         },
         "halftime": {
-          "home": 1,
-          "away": 1
+          "home": null,
+          "away": null
         },
         "fulltime": {
-          "home": 1,
-          "away": 4
+          "home": null,
+          "away": null
         },
         "extratime": {
           "home": null,
@@ -519,8 +519,8 @@
           "city": null
         },
         "status": {
-          "long": "Match Finished",
-          "short": "FT",
+          "long": "Not Started",
+          "short": "NS",
           "elapsed": null,
           "extra": null
         }
@@ -540,18 +540,18 @@
           "id": 402,
           "name": "Brentford FC",
           "logo": "https://crests.football-data.org/402.png",
-          "winner": false
+          "winner": null
         },
         "away": {
           "id": 67,
           "name": "Newcastle United FC",
           "logo": "https://crests.football-data.org/67.png",
-          "winner": true
+          "winner": null
         }
       },
       "goals": {
-        "home": 1,
-        "away": 4
+        "home": null,
+        "away": null
       }
     },
     {
@@ -581,7 +581,7 @@
       "matchday": 22,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-19T14:27:12Z",
+      "lastUpdated": "2026-12-19T15:22:14Z",
       "homeTeam": {
         "id": 387,
         "name": "Bristol City FC",
@@ -1211,7 +1211,7 @@
       "matchday": 22,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-19T14:27:12Z",
+      "lastUpdated": "2026-12-19T15:22:14Z",
       "homeTeam": {
         "id": 384,
         "name": "Millwall FC",
@@ -1841,7 +1841,7 @@
       "matchday": 22,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-19T14:29:27Z",
+      "lastUpdated": "2026-12-19T15:33:50Z",
       "homeTeam": {
         "id": 332,
         "name": "Birmingham City FC",
@@ -2471,7 +2471,7 @@
       "matchday": 22,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-19T14:28:29Z",
+      "lastUpdated": "2026-12-19T15:23:31Z",
       "homeTeam": {
         "id": 72,
         "name": "Swansea City AFC",
@@ -3107,7 +3107,7 @@
       "matchday": 22,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-19T14:30:14Z",
+      "lastUpdated": "2026-12-19T15:25:16Z",
       "homeTeam": {
         "id": 346,
         "name": "Watford FC",
@@ -3737,7 +3737,7 @@
       "matchday": 17,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-19T15:00:36Z",
+      "lastUpdated": "2026-12-20T00:20:30Z",
       "homeTeam": {
         "id": 559,
         "name": "Sevilla FC",
@@ -4293,7 +4293,7 @@
       "matchday": 16,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-19T16:01:24Z",
+      "lastUpdated": "2026-12-20T00:20:30Z",
       "homeTeam": {
         "id": 471,
         "name": "US Sassuolo Calcio",
@@ -4847,7 +4847,7 @@
       "matchday": 14,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-19T16:29:40Z",
+      "lastUpdated": "2026-12-20T00:20:29Z",
       "homeTeam": {
         "id": 719,
         "name": "SV 07 Elversberg",
@@ -5363,7 +5363,7 @@
       "matchday": 14,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-19T16:32:52Z",
+      "lastUpdated": "2026-12-20T00:20:29Z",
       "homeTeam": {
         "id": 3,
         "name": "Bayer 04 Leverkusen",
@@ -5879,7 +5879,7 @@
       "matchday": 14,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-19T16:28:36Z",
+      "lastUpdated": "2026-12-20T00:20:29Z",
       "homeTeam": {
         "id": 15,
         "name": "1. FSV Mainz 05",
@@ -6395,7 +6395,7 @@
       "matchday": 14,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-19T16:28:36Z",
+      "lastUpdated": "2026-12-20T00:20:29Z",
       "homeTeam": {
         "id": 16,
         "name": "FC Augsburg",
@@ -6907,11 +6907,11 @@
       },
       "id": 560692,
       "utcDate": "2026-12-19T15:00:00Z",
-      "status": "FINISHED",
+      "status": "TIMED",
       "matchday": 16,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-19T17:08:36Z",
+      "lastUpdated": "2026-12-19T00:20:32Z",
       "homeTeam": {
         "id": 341,
         "name": "Leeds United FC",
@@ -6927,23 +6927,23 @@
         "crest": "https://crests.football-data.org/63.png"
       },
       "score": {
-        "winner": "HOME_TEAM",
+        "winner": null,
         "duration": "REGULAR",
         "fullTime": {
-          "home": 3,
-          "away": 0
+          "home": null,
+          "away": null
         },
         "halfTime": {
-          "home": 0,
-          "away": 0
+          "home": null,
+          "away": null
         },
         "halftime": {
-          "home": 0,
-          "away": 0
+          "home": null,
+          "away": null
         },
         "fulltime": {
-          "home": 3,
-          "away": 0
+          "home": null,
+          "away": null
         },
         "extratime": {
           "home": null,
@@ -7403,8 +7403,8 @@
           "city": null
         },
         "status": {
-          "long": "Match Finished",
-          "short": "FT",
+          "long": "Not Started",
+          "short": "NS",
           "elapsed": null,
           "extra": null
         }
@@ -7424,18 +7424,18 @@
           "id": 341,
           "name": "Leeds United FC",
           "logo": "https://crests.football-data.org/341.png",
-          "winner": true
+          "winner": null
         },
         "away": {
           "id": 63,
           "name": "Fulham FC",
           "logo": "https://crests.football-data.org/63.png",
-          "winner": false
+          "winner": null
         }
       },
       "goals": {
-        "home": 3,
-        "away": 0
+        "home": null,
+        "away": null
       }
     },
     {
@@ -7461,11 +7461,11 @@
       },
       "id": 560696,
       "utcDate": "2026-12-19T15:00:00Z",
-      "status": "FINISHED",
+      "status": "TIMED",
       "matchday": 16,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-19T17:05:56Z",
+      "lastUpdated": "2026-12-19T00:20:32Z",
       "homeTeam": {
         "id": 65,
         "name": "Manchester City FC",
@@ -7481,23 +7481,23 @@
         "crest": "https://crests.football-data.org/322.png"
       },
       "score": {
-        "winner": "HOME_TEAM",
+        "winner": null,
         "duration": "REGULAR",
         "fullTime": {
-          "home": 2,
-          "away": 1
+          "home": null,
+          "away": null
         },
         "halfTime": {
-          "home": 1,
-          "away": 0
+          "home": null,
+          "away": null
         },
         "halftime": {
-          "home": 1,
-          "away": 0
+          "home": null,
+          "away": null
         },
         "fulltime": {
-          "home": 2,
-          "away": 1
+          "home": null,
+          "away": null
         },
         "extratime": {
           "home": null,
@@ -7957,8 +7957,8 @@
           "city": null
         },
         "status": {
-          "long": "Match Finished",
-          "short": "FT",
+          "long": "Not Started",
+          "short": "NS",
           "elapsed": null,
           "extra": null
         }
@@ -7978,18 +7978,18 @@
           "id": 65,
           "name": "Manchester City FC",
           "logo": "https://crests.football-data.org/65.png",
-          "winner": true
+          "winner": null
         },
         "away": {
           "id": 322,
           "name": "Hull City AFC",
           "logo": "https://crests.football-data.org/322.png",
-          "winner": false
+          "winner": null
         }
       },
       "goals": {
-        "home": 2,
-        "away": 1
+        "home": null,
+        "away": null
       }
     },
     {
@@ -8015,11 +8015,11 @@
       },
       "id": 560698,
       "utcDate": "2026-12-19T15:00:00Z",
-      "status": "FINISHED",
+      "status": "TIMED",
       "matchday": 16,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-19T16:59:00Z",
+      "lastUpdated": "2026-12-19T00:20:32Z",
       "homeTeam": {
         "id": 1044,
         "name": "AFC Bournemouth",
@@ -8035,23 +8035,23 @@
         "crest": "https://crests.football-data.org/1076.png"
       },
       "score": {
-        "winner": "DRAW",
+        "winner": null,
         "duration": "REGULAR",
         "fullTime": {
-          "home": 1,
-          "away": 1
+          "home": null,
+          "away": null
         },
         "halfTime": {
-          "home": 1,
-          "away": 0
+          "home": null,
+          "away": null
         },
         "halftime": {
-          "home": 1,
-          "away": 0
+          "home": null,
+          "away": null
         },
         "fulltime": {
-          "home": 1,
-          "away": 1
+          "home": null,
+          "away": null
         },
         "extratime": {
           "home": null,
@@ -8511,8 +8511,8 @@
           "city": null
         },
         "status": {
-          "long": "Match Finished",
-          "short": "FT",
+          "long": "Not Started",
+          "short": "NS",
           "elapsed": null,
           "extra": null
         }
@@ -8542,8 +8542,8 @@
         }
       },
       "goals": {
-        "home": 1,
-        "away": 1
+        "home": null,
+        "away": null
       }
     },
     {
@@ -8573,7 +8573,7 @@
       "matchday": 22,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-19T16:59:31Z",
+      "lastUpdated": "2026-12-19T17:54:33Z",
       "homeTeam": {
         "id": 343,
         "name": "Middlesbrough FC",
@@ -9203,7 +9203,7 @@
       "matchday": 22,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-19T17:02:40Z",
+      "lastUpdated": "2026-12-19T17:57:42Z",
       "homeTeam": {
         "id": 68,
         "name": "Norwich City FC",
@@ -9833,7 +9833,7 @@
       "matchday": 22,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-19T16:59:15Z",
+      "lastUpdated": "2026-12-19T17:54:17Z",
       "homeTeam": {
         "id": 328,
         "name": "Burnley FC",
@@ -10463,7 +10463,7 @@
       "matchday": 22,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-19T17:04:28Z",
+      "lastUpdated": "2026-12-19T18:56:47Z",
       "homeTeam": {
         "id": 342,
         "name": "Derby County FC",
@@ -11099,7 +11099,7 @@
       "matchday": 22,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-19T16:56:54Z",
+      "lastUpdated": "2026-12-19T17:51:56Z",
       "homeTeam": {
         "id": 404,
         "name": "Wrexham AFC",
@@ -11735,7 +11735,7 @@
       "matchday": 22,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-19T16:59:32Z",
+      "lastUpdated": "2026-12-19T17:54:34Z",
       "homeTeam": {
         "id": 340,
         "name": "Southampton FC",
@@ -12365,7 +12365,7 @@
       "matchday": 17,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-19T17:17:08Z",
+      "lastUpdated": "2026-12-20T00:20:30Z",
       "homeTeam": {
         "id": 95,
         "name": "Valencia CF",
@@ -12921,7 +12921,7 @@
       "matchday": 17,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-19T17:28:20Z",
+      "lastUpdated": "2026-12-20T00:20:29Z",
       "homeTeam": {
         "id": 670,
         "name": "SBV Excelsior",
@@ -13437,7 +13437,7 @@
       "matchday": 16,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-19T19:03:48Z",
+      "lastUpdated": "2026-12-20T00:20:30Z",
       "homeTeam": {
         "id": 98,
         "name": "AC Milan",
@@ -13987,11 +13987,11 @@
       },
       "id": 560700,
       "utcDate": "2026-12-19T17:30:00Z",
-      "status": "FINISHED",
+      "status": "TIMED",
       "matchday": 16,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-19T19:29:56Z",
+      "lastUpdated": "2026-12-19T00:20:32Z",
       "homeTeam": {
         "id": 64,
         "name": "Liverpool FC",
@@ -14007,23 +14007,23 @@
         "crest": "https://crests.football-data.org/73.png"
       },
       "score": {
-        "winner": "HOME_TEAM",
+        "winner": null,
         "duration": "REGULAR",
         "fullTime": {
-          "home": 2,
-          "away": 1
+          "home": null,
+          "away": null
         },
         "halfTime": {
-          "home": 1,
-          "away": 0
+          "home": null,
+          "away": null
         },
         "halftime": {
-          "home": 1,
-          "away": 0
+          "home": null,
+          "away": null
         },
         "fulltime": {
-          "home": 2,
-          "away": 1
+          "home": null,
+          "away": null
         },
         "extratime": {
           "home": null,
@@ -14483,8 +14483,8 @@
           "city": null
         },
         "status": {
-          "long": "Match Finished",
-          "short": "FT",
+          "long": "Not Started",
+          "short": "NS",
           "elapsed": null,
           "extra": null
         }
@@ -14504,18 +14504,18 @@
           "id": 64,
           "name": "Liverpool FC",
           "logo": "https://crests.football-data.org/64.png",
-          "winner": true
+          "winner": null
         },
         "away": {
           "id": 73,
           "name": "Tottenham Hotspur FC",
           "logo": "https://crests.football-data.org/73.png",
-          "winner": false
+          "winner": null
         }
       },
       "goals": {
-        "home": 2,
-        "away": 1
+        "home": null,
+        "away": null
       }
     },
     {
@@ -14545,7 +14545,7 @@
       "matchday": 17,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-19T19:34:12Z",
+      "lastUpdated": "2026-12-20T00:20:30Z",
       "homeTeam": {
         "id": 79,
         "name": "CA Osasuna",
@@ -15101,7 +15101,7 @@
       "matchday": 14,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-19T19:28:52Z",
+      "lastUpdated": "2026-12-20T00:20:29Z",
       "homeTeam": {
         "id": 721,
         "name": "RB Leipzig",
@@ -15617,7 +15617,7 @@
       "matchday": 17,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-19T19:44:52Z",
+      "lastUpdated": "2026-12-20T00:20:29Z",
       "homeTeam": {
         "id": 1920,
         "name": "Fortuna Sittard",
@@ -16133,7 +16133,7 @@
       "matchday": 15,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-19T20:06:12Z",
+      "lastUpdated": "2026-12-20T00:20:30Z",
       "homeTeam": {
         "id": 7822,
         "name": "FC Alverca",
@@ -16649,7 +16649,7 @@
       "matchday": 16,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-19T21:44:52Z",
+      "lastUpdated": "2026-12-20T00:20:30Z",
       "homeTeam": {
         "id": 100,
         "name": "AS Roma",
@@ -17203,7 +17203,7 @@
       "matchday": 17,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-19T22:08:20Z",
+      "lastUpdated": "2026-12-20T00:20:30Z",
       "homeTeam": {
         "id": 81,
         "name": "FC Barcelona",
@@ -17759,7 +17759,7 @@
       "matchday": 17,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-19T22:01:56Z",
+      "lastUpdated": "2026-12-20T00:20:29Z",
       "homeTeam": {
         "id": 676,
         "name": "FC Utrecht",
@@ -18275,7 +18275,7 @@
       "matchday": 15,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-19T22:35:00Z",
+      "lastUpdated": "2026-12-20T00:20:30Z",
       "homeTeam": {
         "id": 712,
         "name": "FC Arouca",
@@ -18765,5 +18765,5 @@
       }
     }
   ],
-  "updated_at": "2026-12-19T23:02:44.577Z"
+  "updated_at": "2026-12-20T01:57:32.010Z"
 }
