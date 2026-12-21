@@ -222,6 +222,8 @@ function fetchEspnMatches(dateStr) {
                                 halfTime: { home: null, away: null }
                             },
                             odds: { msg: 'Activate Odds-Package in User-Panel to retrieve odds.' },
+                            venue: (comp.venue && comp.venue.fullName) || null,
+                            venueCity: (comp.venue && comp.venue.address && comp.venue.address.city) || null,
                             referees: officials
                         };
                     }).filter(m => m.homeTeam.name && m.awayTeam.name && m.utcDate);
@@ -261,7 +263,19 @@ function toLegacyMatch(match) {
     const fullTime = (match.score && match.score.fullTime) || { home: null, away: null };
     const halfTime = (match.score && match.score.halfTime) || { home: null, away: null };
     const winner = match.score && match.score.winner;
-    const { app_round: appRound, ...cleanMatch } = match;
+    const { app_round: appRound, venueCity, ...cleanMatch } = match;
+    const venueName = (typeof match.venue === 'string' && match.venue) || null;
+    // Minuto ao vivo: usa match.minute quando a fonte manda; senao calcula
+    // pelo horario de inicio (aproximado, teto 130; intervalo = 45).
+    let elapsed = null;
+    if (match.status === 'IN_PLAY' || match.status === 'PAUSED') {
+        if (typeof match.minute === 'number') elapsed = match.minute;
+        else if (match.status === 'PAUSED') elapsed = 45;
+        else {
+            const mins = Math.floor((Date.now() - new Date(match.utcDate).getTime()) / 60000);
+            elapsed = Math.max(1, Math.min(130, mins));
+        }
+    }
     return {
         ...cleanMatch,
         fixture: {
@@ -271,8 +285,8 @@ function toLegacyMatch(match) {
             date: match.utcDate,
             timestamp: Math.floor(new Date(match.utcDate).getTime() / 1000),
             periods: { first: null, second: null },
-            venue: { id: null, name: null, city: null },
-            status: { long: status.long, short: status.short, elapsed: null, extra: null }
+            venue: { id: null, name: venueName, city: venueCity || null },
+            status: { long: status.long, short: status.short, elapsed, extra: null }
         },
         league: {
             id: match.competition && match.competition.id,
