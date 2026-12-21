@@ -385,6 +385,92 @@ async function updateSportsData() {
         // Ordena por horário
         filteredMatches.sort((a, b) => new Date(a.utcDate) - new Date(b.utcDate));
 
+        // ===== CALENDÁRIO 7 DIAS + CLASSIFICAÇÃO (telas Calendário/Classificação do app) =====
+        // Reaproveita o calendário do dia se ele já foi gerado hoje (a fonte
+        // tem limite de 10 req/min; o workflow roda a cada 30 min, mas o
+        // calendário só precisa nascer 1x por dia).
+        let calendarMatches = [];
+        let calendarioData = dateStr;
+        let existingSports = null;
+        try {
+            if (fs.existsSync(SPORTS_JSON_PATH)) {
+                existingSports = JSON.parse(fs.readFileSync(SPORTS_JSON_PATH, 'utf8'));
+            }
+        } catch (e) {
+            console.warn('Nao foi possivel ler o sports.json atual para o calendario:', e.message);
+        }
+
+        if (existingSports && existingSports.calendario_data === dateStr &&
+            Array.isArray(existingSports.CALENDARIO_7_DIAS) && existingSports.CALENDARIO_7_DIAS.length > 0) {
+            calendarMatches = existingSports.CALENDARIO_7_DIAS;
+            console.log(`Calendario reaproveitado (${calendarMatches.length} jogos, gerado hoje).`);
+        } else {
+            const calEndDate = new Date(`${dateStr}T12:00:00Z`);
+            calEndDate.setUTCDate(calEndDate.getUTCDate() + 8); // +7 dias BRT + 1 de margem UTC
+            const calEndStr = calEndDate.toISOString().slice(0, 10);
+            const calStartMs = new Date(`${dateStr}T00:00:00-03:00`).getTime();
+            const calEndMs = calStartMs + (7 * 24 * 60 * 60 * 1000);
+            const calAll = [];
+            for (const code of FOOTBALL_DATA_COMPETITIONS) {
+                console.log(`Buscando calendario: ${code}`);
+                const resp = await fetchFootballData(`/v4/competitions/${code}/matches?dateFrom=${dateStr}&dateTo=${calEndStr}`);
+                const matches = (resp && resp.matches) || [];
+                calAll.push(...matches);
+                await delay(6500);
+            }
+            // ESPN (EL/ECL): um dia por vez, hoje + 6 dias
+            for (let d = 0; d < 7; d++) {
+                const dayDate = new Date(`${dateStr}T12:00:00Z`);
+                dayDate.setUTCDate(dayDate.getUTCDate() + d);
+                const dayStr = dayDate.toISOString().slice(0, 10);
+                const espnDay = await fetchEspnMatches(dayStr);
+                calAll.push(...espnDay);
+            }
+            const seenCalIds = new Set();
+            calendarMatches = calAll.filter(match => {
+                const t = new Date(match.utcDate).getTime();
+                if (!TARGET_COMPETITIONS.includes(match.competition.code)) return false;
+                if (t < calStartMs || t >= calEndMs) return false;
+                if (seenCalIds.has(match.id)) return false;
+                seenCalIds.add(match.id);
+                return true;
+            });
+            // Tabelas das competicoes do calendario que ainda nao foram buscadas
+            const calCompetitions = [...new Set(calendarMatches.map(m => m.competition.code))]
+                .filter(code => FOOTBALL_DATA_COMPETITIONS.includes(code) && !standingsCache[code]);
+            for (const code of calCompetitions) {
+                console.log(`Buscando tabela (calendario): ${code}`);
+                await delay(6500);
+                standingsCache[code] = await fetchFootballData(`/v4/competitions/${code}/standings`);
+            }
+            for (const match of calendarMatches) {
+                match.app_standings = standingsCache[match.competition.code] || {
+                    filters: { season: String(match.season.startDate).slice(0, 4) },
+                    area: match.area,
+                    competition: match.competition,
+                    season: match.season,
+                    standings: [{ stage: match.stage || 'LEAGUE_STAGE', type: 'TOTAL', group: 'League phase', table: [] }]
+                };
+                match.onde_assistir_br = BROADCAST_BR[match.competition.code] || [];
+                match.app_broadcast_br = match.onde_assistir_br;
+            }
+            for (let i = 0; i < calendarMatches.length; i++) {
+                calendarMatches[i] = toLegacyMatch(calendarMatches[i]);
+            }
+            calendarMatches.sort((a, b) => new Date(a.utcDate) - new Date(b.utcDate));
+            console.log(`Calendario gerado: ${calendarMatches.length} jogos em 7 dias.`);
+        }
+
+        // Classificacao agregada por liga (a tela Classificacao le daqui;
+        // app_standings continua em cada jogo, como o app ja espera).
+        const classificacaoPorLiga = {};
+        for (const code of Object.keys(standingsCache)) {
+            if (standingsCache[code]) classificacaoPorLiga[code] = standingsCache[code];
+        }
+        if (Object.keys(classificacaoPorLiga).length === 0 && existingSports && existingSports.CLASSIFICACAO_POR_LIGA) {
+            Object.assign(classificacaoPorLiga, existingSports.CLASSIFICACAO_POR_LIGA);
+        }
+
         // Se os jogos nao mudaram, preserva o updated_at anterior.
         // Assim execucoes frequentes nao geram commit quando nada mudou.
         let updatedAt = new Date().toISOString();
@@ -392,7 +478,8 @@ async function updateSportsData() {
             if (fs.existsSync(SPORTS_JSON_PATH)) {
                 const existing = JSON.parse(fs.readFileSync(SPORTS_JSON_PATH, 'utf8'));
                 if (existing && existing.updated_at &&
-                    JSON.stringify(existing.JOGOS_ESPORTES) === JSON.stringify(filteredMatches)) {
+                    JSON.stringify(existing.JOGOS_ESPORTES) === JSON.stringify(filteredMatches) &&
+                    JSON.stringify(existing.CALENDARIO_7_DIAS || []) === JSON.stringify(calendarMatches)) {
                     updatedAt = existing.updated_at;
                     console.log('Sem mudancas nos jogos; mantendo updated_at anterior.');
                 }
@@ -403,6 +490,9 @@ async function updateSportsData() {
 
         const updateData = {
             JOGOS_ESPORTES: filteredMatches,
+            CALENDARIO_7_DIAS: calendarMatches,
+            CLASSIFICACAO_POR_LIGA: classificacaoPorLiga,
+            calendario_data: calendarioData,
             updated_at: updatedAt
         };
 
@@ -423,6 +513,9 @@ async function updateSportsData() {
             if (fs.existsSync(APP_UPDATE_JSON_PATH)) {
                 const appData = JSON.parse(fs.readFileSync(APP_UPDATE_JSON_PATH, 'utf8'));
                 appData.JOGOS_ESPORTES = filteredMatches;
+                appData.CALENDARIO_7_DIAS = calendarMatches;
+                appData.CLASSIFICACAO_POR_LIGA = classificacaoPorLiga;
+                appData.calendario_data = calendarioData;
                 appData.sports_updated_at = updateData.updated_at;
                 fs.writeFileSync(APP_UPDATE_JSON_PATH, JSON.stringify(appData, null, 2), 'utf8');
                 console.log('Sucesso: JOGOS_ESPORTES atualizado dentro do update.json do app.');
