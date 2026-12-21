@@ -73,7 +73,14 @@
       "odds": {
         "msg": "Activate Odds-Package in User-Panel to retrieve odds."
       },
-      "referees": [],
+      "referees": [
+        {
+          "id": 37629,
+          "name": "Luís Godinho",
+          "type": "REFEREE",
+          "nationality": "Portugal"
+        }
+      ],
       "app_standings": {
         "filters": {
           "season": "2026"
@@ -460,7 +467,7 @@
       ],
       "fixture": {
         "id": 567383,
-        "referee": "",
+        "referee": "Luís Godinho",
         "timezone": "UTC",
         "date": "2026-12-21T18:45:00Z",
         "timestamp": 1797878700,
@@ -2115,5 +2122,5 @@
       }
     }
   ],
-  "updated_at": "2026-12-21T03:59:57.725Z"
+  "updated_at": "2026-12-21T17:55:56.522Z"
 }
