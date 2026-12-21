@@ -27,7 +27,7 @@
       "matchday": 17,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-20T13:23:20Z",
+      "lastUpdated": "2026-12-21T00:20:27Z",
       "homeTeam": {
         "id": 1915,
         "name": "NEC",
@@ -543,7 +543,7 @@
       "matchday": 16,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-20T13:34:12Z",
+      "lastUpdated": "2026-12-21T00:20:28Z",
       "homeTeam": {
         "id": 99,
         "name": "ACF Fiorentina",
@@ -1097,7 +1097,7 @@
       "matchday": 17,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-20T15:02:12Z",
+      "lastUpdated": "2026-12-21T00:20:28Z",
       "homeTeam": {
         "id": 87,
         "name": "Rayo Vallecano de Madrid",
@@ -1653,7 +1653,7 @@
       "matchday": 17,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-20T15:31:00Z",
+      "lastUpdated": "2026-12-21T00:20:27Z",
       "homeTeam": {
         "id": 1909,
         "name": "SC Cambuur-Leeuwarden",
@@ -2169,7 +2169,7 @@
       "matchday": 17,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-20T15:31:00Z",
+      "lastUpdated": "2026-12-21T00:20:27Z",
       "homeTeam": {
         "id": 675,
         "name": "Feyenoord Rotterdam",
@@ -2681,11 +2681,11 @@
       },
       "id": 560693,
       "utcDate": "2026-12-20T14:00:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "matchday": 16,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-20T01:32:00Z",
+      "lastUpdated": "2026-12-21T00:20:28Z",
       "homeTeam": {
         "id": 397,
         "name": "Brighton & Hove Albion FC",
@@ -2701,23 +2701,23 @@
         "crest": "https://crests.football-data.org/349.png"
       },
       "score": {
-        "winner": null,
+        "winner": "HOME_TEAM",
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 4,
+          "away": 0
         },
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 0
         },
         "halftime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 0
         },
         "fulltime": {
-          "home": null,
-          "away": null
+          "home": 4,
+          "away": 0
         },
         "extratime": {
           "home": null,
@@ -3177,8 +3177,8 @@
           "city": null
         },
         "status": {
-          "long": "Not Started",
-          "short": "NS",
+          "long": "Match Finished",
+          "short": "FT",
           "elapsed": null,
           "extra": null
         }
@@ -3198,18 +3198,18 @@
           "id": 397,
           "name": "Brighton & Hove Albion FC",
           "logo": "https://crests.football-data.org/397.png",
-          "winner": null
+          "winner": true
         },
         "away": {
           "id": 349,
           "name": "Ipswich Town FC",
           "logo": "https://crests.football-data.org/349.png",
-          "winner": null
+          "winner": false
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 4,
+        "away": 0
       }
     },
     {
@@ -3235,11 +3235,11 @@
       },
       "id": 560694,
       "utcDate": "2026-12-20T14:00:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "matchday": 16,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-20T01:32:00Z",
+      "lastUpdated": "2026-12-21T00:20:28Z",
       "homeTeam": {
         "id": 351,
         "name": "Nottingham Forest FC",
@@ -3255,23 +3255,23 @@
         "crest": "https://crests.football-data.org/62.png"
       },
       "score": {
-        "winner": null,
+        "winner": "HOME_TEAM",
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 2,
+          "away": 1
         },
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 0
         },
         "halftime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 0
         },
         "fulltime": {
-          "home": null,
-          "away": null
+          "home": 2,
+          "away": 1
         },
         "extratime": {
           "home": null,
@@ -3731,8 +3731,8 @@
           "city": null
         },
         "status": {
-          "long": "Not Started",
-          "short": "NS",
+          "long": "Match Finished",
+          "short": "FT",
           "elapsed": null,
           "extra": null
         }
@@ -3752,18 +3752,18 @@
           "id": 351,
           "name": "Nottingham Forest FC",
           "logo": "https://crests.football-data.org/351.png",
-          "winner": null
+          "winner": true
         },
         "away": {
           "id": 62,
           "name": "Everton FC",
           "logo": "https://crests.football-data.org/62.png",
-          "winner": null
+          "winner": false
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 2,
+        "away": 1
       }
     },
     {
@@ -3789,11 +3789,11 @@
       },
       "id": 560697,
       "utcDate": "2026-12-20T14:00:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "matchday": 16,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-20T00:20:30Z",
+      "lastUpdated": "2026-12-21T00:20:28Z",
       "homeTeam": {
         "id": 71,
         "name": "Sunderland AFC",
@@ -3809,23 +3809,23 @@
         "crest": "https://crests.football-data.org/354.png"
       },
       "score": {
-        "winner": null,
+        "winner": "DRAW",
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 2,
+          "away": 2
         },
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 2
         },
         "halftime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 2
         },
         "fulltime": {
-          "home": null,
-          "away": null
+          "home": 2,
+          "away": 2
         },
         "extratime": {
           "home": null,
@@ -4285,8 +4285,8 @@
           "city": null
         },
         "status": {
-          "long": "Not Started",
-          "short": "NS",
+          "long": "Match Finished",
+          "short": "FT",
           "elapsed": null,
           "extra": null
         }
@@ -4316,8 +4316,8 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 2,
+        "away": 2
       }
     },
     {
@@ -4347,7 +4347,7 @@
       "matchday": 16,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-20T16:10:16Z",
+      "lastUpdated": "2026-12-21T00:20:28Z",
       "homeTeam": {
         "id": 586,
         "name": "Torino FC",
@@ -4901,7 +4901,7 @@
       "matchday": 16,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-20T15:59:48Z",
+      "lastUpdated": "2026-12-21T00:20:28Z",
       "homeTeam": {
         "id": 454,
         "name": "Venezia FC",
@@ -5455,7 +5455,7 @@
       "matchday": 14,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-20T16:31:48Z",
+      "lastUpdated": "2026-12-21T00:20:27Z",
       "homeTeam": {
         "id": 17,
         "name": "SC Freiburg",
@@ -5971,7 +5971,7 @@
       "matchday": 17,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-20T17:13:56Z",
+      "lastUpdated": "2026-12-21T00:20:28Z",
       "homeTeam": {
         "id": 558,
         "name": "RC Celta de Vigo",
@@ -6527,7 +6527,7 @@
       "matchday": 15,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-20T17:34:12Z",
+      "lastUpdated": "2026-12-21T00:20:28Z",
       "homeTeam": {
         "id": 5529,
         "name": "CD Nacional",
@@ -6680,12 +6680,12 @@
                 "playedGames": 15,
                 "form": null,
                 "won": 7,
-                "draw": 4,
-                "lost": 4,
-                "points": 25,
-                "goalsFor": 20,
+                "draw": 5,
+                "lost": 3,
+                "points": 26,
+                "goalsFor": 21,
                 "goalsAgainst": 13,
-                "goalDifference": 7
+                "goalDifference": 8
               },
               {
                 "position": 5,
@@ -6785,25 +6785,6 @@
               {
                 "position": 10,
                 "team": {
-                  "id": 5543,
-                  "name": "Vitória SC",
-                  "shortName": "Vitória SC",
-                  "tla": "GUI",
-                  "crest": "https://crests.football-data.org/5543.png"
-                },
-                "playedGames": 15,
-                "form": null,
-                "won": 4,
-                "draw": 5,
-                "lost": 6,
-                "points": 17,
-                "goalsFor": 15,
-                "goalsAgainst": 14,
-                "goalDifference": 1
-              },
-              {
-                "position": 11,
-                "team": {
                   "id": 5531,
                   "name": "FC Famalicão",
                   "shortName": "Famalicão",
@@ -6821,7 +6802,7 @@
                 "goalDifference": -1
               },
               {
-                "position": 12,
+                "position": 11,
                 "team": {
                   "id": 5529,
                   "name": "CD Nacional",
@@ -6840,7 +6821,7 @@
                 "goalDifference": -10
               },
               {
-                "position": 13,
+                "position": 12,
                 "team": {
                   "id": 583,
                   "name": "Moreirense FC",
@@ -6857,6 +6838,25 @@
                 "goalsFor": 18,
                 "goalsAgainst": 27,
                 "goalDifference": -9
+              },
+              {
+                "position": 13,
+                "team": {
+                  "id": 5543,
+                  "name": "Vitória SC",
+                  "shortName": "Vitória SC",
+                  "tla": "GUI",
+                  "crest": "https://crests.football-data.org/5543.png"
+                },
+                "playedGames": 15,
+                "form": null,
+                "won": 3,
+                "draw": 6,
+                "lost": 6,
+                "points": 15,
+                "goalsFor": 15,
+                "goalsAgainst": 15,
+                "goalDifference": 0
               },
               {
                 "position": 14,
@@ -7043,7 +7043,7 @@
       "matchday": 17,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-20T17:44:52Z",
+      "lastUpdated": "2026-12-21T00:20:27Z",
       "homeTeam": {
         "id": 718,
         "name": "Go Ahead Eagles",
@@ -7555,11 +7555,11 @@
       },
       "id": 560699,
       "utcDate": "2026-12-20T16:30:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "matchday": 16,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-20T00:20:30Z",
+      "lastUpdated": "2026-12-21T00:20:28Z",
       "homeTeam": {
         "id": 57,
         "name": "Arsenal FC",
@@ -7575,23 +7575,23 @@
         "crest": "https://crests.football-data.org/66.png"
       },
       "score": {
-        "winner": null,
+        "winner": "HOME_TEAM",
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 3,
+          "away": 2
         },
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 2,
+          "away": 1
         },
         "halftime": {
-          "home": null,
-          "away": null
+          "home": 2,
+          "away": 1
         },
         "fulltime": {
-          "home": null,
-          "away": null
+          "home": 3,
+          "away": 2
         },
         "extratime": {
           "home": null,
@@ -8051,8 +8051,8 @@
           "city": null
         },
         "status": {
-          "long": "Not Started",
-          "short": "NS",
+          "long": "Match Finished",
+          "short": "FT",
           "elapsed": null,
           "extra": null
         }
@@ -8072,18 +8072,18 @@
           "id": 57,
           "name": "Arsenal FC",
           "logo": "https://crests.football-data.org/57.png",
-          "winner": null
+          "winner": true
         },
         "away": {
           "id": 66,
           "name": "Manchester United FC",
           "logo": "https://crests.football-data.org/66.png",
-          "winner": null
+          "winner": false
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 3,
+        "away": 2
       }
     },
     {
@@ -8113,7 +8113,7 @@
       "matchday": 14,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-20T18:28:36Z",
+      "lastUpdated": "2026-12-21T00:20:27Z",
       "homeTeam": {
         "id": 28,
         "name": "1. FC Union Berlin",
@@ -8629,7 +8629,7 @@
       "matchday": 16,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-20T18:57:56Z",
+      "lastUpdated": "2026-12-21T00:20:28Z",
       "homeTeam": {
         "id": 107,
         "name": "Genoa CFC",
@@ -9183,7 +9183,7 @@
       "matchday": 17,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-20T19:36:20Z",
+      "lastUpdated": "2026-12-21T00:20:28Z",
       "homeTeam": {
         "id": 82,
         "name": "Getafe CF",
@@ -9739,7 +9739,7 @@
       "matchday": 17,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-20T19:28:52Z",
+      "lastUpdated": "2026-12-21T00:20:28Z",
       "homeTeam": {
         "id": 263,
         "name": "Deportivo Alavés",
@@ -10295,7 +10295,7 @@
       "matchday": 15,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-20T20:04:04Z",
+      "lastUpdated": "2026-12-21T00:20:28Z",
       "homeTeam": {
         "id": 9136,
         "name": "CF Estrela da Amadora",
@@ -10448,12 +10448,12 @@
                 "playedGames": 15,
                 "form": null,
                 "won": 7,
-                "draw": 4,
-                "lost": 4,
-                "points": 25,
-                "goalsFor": 20,
+                "draw": 5,
+                "lost": 3,
+                "points": 26,
+                "goalsFor": 21,
                 "goalsAgainst": 13,
-                "goalDifference": 7
+                "goalDifference": 8
               },
               {
                 "position": 5,
@@ -10553,25 +10553,6 @@
               {
                 "position": 10,
                 "team": {
-                  "id": 5543,
-                  "name": "Vitória SC",
-                  "shortName": "Vitória SC",
-                  "tla": "GUI",
-                  "crest": "https://crests.football-data.org/5543.png"
-                },
-                "playedGames": 15,
-                "form": null,
-                "won": 4,
-                "draw": 5,
-                "lost": 6,
-                "points": 17,
-                "goalsFor": 15,
-                "goalsAgainst": 14,
-                "goalDifference": 1
-              },
-              {
-                "position": 11,
-                "team": {
                   "id": 5531,
                   "name": "FC Famalicão",
                   "shortName": "Famalicão",
@@ -10589,7 +10570,7 @@
                 "goalDifference": -1
               },
               {
-                "position": 12,
+                "position": 11,
                 "team": {
                   "id": 5529,
                   "name": "CD Nacional",
@@ -10608,7 +10589,7 @@
                 "goalDifference": -10
               },
               {
-                "position": 13,
+                "position": 12,
                 "team": {
                   "id": 583,
                   "name": "Moreirense FC",
@@ -10625,6 +10606,25 @@
                 "goalsFor": 18,
                 "goalsAgainst": 27,
                 "goalDifference": -9
+              },
+              {
+                "position": 13,
+                "team": {
+                  "id": 5543,
+                  "name": "Vitória SC",
+                  "shortName": "Vitória SC",
+                  "tla": "GUI",
+                  "crest": "https://crests.football-data.org/5543.png"
+                },
+                "playedGames": 15,
+                "form": null,
+                "won": 3,
+                "draw": 6,
+                "lost": 6,
+                "points": 15,
+                "goalsFor": 15,
+                "goalsAgainst": 15,
+                "goalDifference": 0
               },
               {
                 "position": 14,
@@ -10811,7 +10811,7 @@
       "matchday": 14,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-20T20:27:32Z",
+      "lastUpdated": "2026-12-21T00:20:27Z",
       "homeTeam": {
         "id": 6,
         "name": "FC Schalke 04",
@@ -11327,7 +11327,7 @@
       "matchday": 17,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-20T21:00:04Z",
+      "lastUpdated": "2026-12-21T00:20:27Z",
       "homeTeam": {
         "id": 674,
         "name": "PSV",
@@ -11843,7 +11843,7 @@
       "matchday": 16,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-20T21:45:56Z",
+      "lastUpdated": "2026-12-21T00:20:28Z",
       "homeTeam": {
         "id": 102,
         "name": "Atalanta BC",
@@ -12397,7 +12397,7 @@
       "matchday": 17,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-20T21:57:40Z",
+      "lastUpdated": "2026-12-21T00:20:28Z",
       "homeTeam": {
         "id": 560,
         "name": "RC Deportivo La Coruña",
@@ -12949,11 +12949,11 @@
       },
       "id": 567389,
       "utcDate": "2026-12-20T20:30:00Z",
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "matchday": 15,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-20T22:20:36Z",
+      "lastUpdated": "2026-12-21T00:20:28Z",
       "homeTeam": {
         "id": 5530,
         "name": "CD Santa Clara",
@@ -12969,10 +12969,10 @@
         "crest": "https://crests.football-data.org/5543.png"
       },
       "score": {
-        "winner": "AWAY_TEAM",
+        "winner": "DRAW",
         "duration": "REGULAR",
         "fullTime": {
-          "home": 0,
+          "home": 1,
           "away": 1
         },
         "halfTime": {
@@ -12984,7 +12984,7 @@
           "away": 0
         },
         "fulltime": {
-          "home": 0,
+          "home": 1,
           "away": 1
         },
         "extratime": {
@@ -13106,12 +13106,12 @@
                 "playedGames": 15,
                 "form": null,
                 "won": 7,
-                "draw": 4,
-                "lost": 4,
-                "points": 25,
-                "goalsFor": 20,
+                "draw": 5,
+                "lost": 3,
+                "points": 26,
+                "goalsFor": 21,
                 "goalsAgainst": 13,
-                "goalDifference": 7
+                "goalDifference": 8
               },
               {
                 "position": 5,
@@ -13211,25 +13211,6 @@
               {
                 "position": 10,
                 "team": {
-                  "id": 5543,
-                  "name": "Vitória SC",
-                  "shortName": "Vitória SC",
-                  "tla": "GUI",
-                  "crest": "https://crests.football-data.org/5543.png"
-                },
-                "playedGames": 15,
-                "form": null,
-                "won": 4,
-                "draw": 5,
-                "lost": 6,
-                "points": 17,
-                "goalsFor": 15,
-                "goalsAgainst": 14,
-                "goalDifference": 1
-              },
-              {
-                "position": 11,
-                "team": {
                   "id": 5531,
                   "name": "FC Famalicão",
                   "shortName": "Famalicão",
@@ -13247,7 +13228,7 @@
                 "goalDifference": -1
               },
               {
-                "position": 12,
+                "position": 11,
                 "team": {
                   "id": 5529,
                   "name": "CD Nacional",
@@ -13266,7 +13247,7 @@
                 "goalDifference": -10
               },
               {
-                "position": 13,
+                "position": 12,
                 "team": {
                   "id": 583,
                   "name": "Moreirense FC",
@@ -13283,6 +13264,25 @@
                 "goalsFor": 18,
                 "goalsAgainst": 27,
                 "goalDifference": -9
+              },
+              {
+                "position": 13,
+                "team": {
+                  "id": 5543,
+                  "name": "Vitória SC",
+                  "shortName": "Vitória SC",
+                  "tla": "GUI",
+                  "crest": "https://crests.football-data.org/5543.png"
+                },
+                "playedGames": 15,
+                "form": null,
+                "won": 3,
+                "draw": 6,
+                "lost": 6,
+                "points": 15,
+                "goalsFor": 15,
+                "goalsAgainst": 15,
+                "goalDifference": 0
               },
               {
                 "position": 14,
@@ -13407,8 +13407,8 @@
           "city": null
         },
         "status": {
-          "long": "In Play",
-          "short": "1H",
+          "long": "Match Finished",
+          "short": "FT",
           "elapsed": null,
           "extra": null
         }
@@ -13428,20 +13428,20 @@
           "id": 5530,
           "name": "CD Santa Clara",
           "logo": "https://crests.football-data.org/5530.png",
-          "winner": false
+          "winner": null
         },
         "away": {
           "id": 5543,
           "name": "Vitória SC",
           "logo": "https://crests.football-data.org/5543.png",
-          "winner": true
+          "winner": null
         }
       },
       "goals": {
-        "home": 0,
+        "home": 1,
         "away": 1
       }
     }
   ],
-  "updated_at": "2026-12-20T22:23:15.626Z"
+  "updated_at": "2026-12-21T01:35:59.922Z"
 }
