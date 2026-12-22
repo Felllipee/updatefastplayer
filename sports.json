@@ -27,7 +27,7 @@
       "matchday": 15,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-21T20:42:28Z",
+      "lastUpdated": "2026-12-21T23:25:10Z",
       "homeTeam": {
         "id": 496,
         "name": "Rio Ave FC",
@@ -126,9 +126,9 @@
                 "draw": 1,
                 "lost": 0,
                 "points": 43,
-                "goalsFor": 37,
-                "goalsAgainst": 10,
-                "goalDifference": 27
+                "goalsFor": 38,
+                "goalsAgainst": 12,
+                "goalDifference": 26
               },
               {
                 "position": 2,
@@ -297,9 +297,9 @@
                 "draw": 5,
                 "lost": 6,
                 "points": 17,
-                "goalsFor": 21,
-                "goalsAgainst": 24,
-                "goalDifference": -3
+                "goalsFor": 23,
+                "goalsAgainst": 25,
+                "goalDifference": -2
               },
               {
                 "position": 11,
@@ -539,11 +539,11 @@
       },
       "id": 560701,
       "utcDate": "2026-12-21T20:00:00Z",
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "matchday": 16,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-21T21:52:20Z",
+      "lastUpdated": "2026-12-21T23:25:13Z",
       "homeTeam": {
         "id": 61,
         "name": "Chelsea FC",
@@ -1035,9 +1035,9 @@
           "city": null
         },
         "status": {
-          "long": "In Play",
-          "short": "1H",
-          "elapsed": 115,
+          "long": "Match Finished",
+          "short": "FT",
+          "elapsed": null,
           "extra": null
         }
       },
@@ -1093,11 +1093,11 @@
       },
       "id": 564788,
       "utcDate": "2026-12-21T20:00:00Z",
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "matchday": 17,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-21T21:53:24Z",
+      "lastUpdated": "2026-12-21T23:25:08Z",
       "homeTeam": {
         "id": 77,
         "name": "Athletic Club",
@@ -1591,9 +1591,9 @@
           "city": null
         },
         "status": {
-          "long": "In Play",
-          "short": "1H",
-          "elapsed": 115,
+          "long": "Match Finished",
+          "short": "FT",
+          "elapsed": null,
           "extra": null
         }
       },
@@ -1649,11 +1649,11 @@
       },
       "id": 567387,
       "utcDate": "2026-12-21T20:45:00Z",
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "matchday": 15,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-21T21:42:44Z",
+      "lastUpdated": "2026-12-21T23:25:10Z",
       "homeTeam": {
         "id": 5531,
         "name": "FC Famalicão",
@@ -1672,8 +1672,8 @@
         "winner": "AWAY_TEAM",
         "duration": "REGULAR",
         "fullTime": {
-          "home": 1,
-          "away": 3
+          "home": 3,
+          "away": 4
         },
         "halfTime": {
           "home": 1,
@@ -1684,8 +1684,8 @@
           "away": 3
         },
         "fulltime": {
-          "home": 1,
-          "away": 3
+          "home": 3,
+          "away": 4
         },
         "extratime": {
           "home": null,
@@ -1752,9 +1752,9 @@
                 "draw": 1,
                 "lost": 0,
                 "points": 43,
-                "goalsFor": 37,
-                "goalsAgainst": 10,
-                "goalDifference": 27
+                "goalsFor": 38,
+                "goalsAgainst": 12,
+                "goalDifference": 26
               },
               {
                 "position": 2,
@@ -1923,9 +1923,9 @@
                 "draw": 5,
                 "lost": 6,
                 "points": 17,
-                "goalsFor": 21,
-                "goalsAgainst": 24,
-                "goalDifference": -3
+                "goalsFor": 23,
+                "goalsAgainst": 25,
+                "goalDifference": -2
               },
               {
                 "position": 11,
@@ -2107,9 +2107,9 @@
           "city": null
         },
         "status": {
-          "long": "In Play",
-          "short": "1H",
-          "elapsed": 70,
+          "long": "Match Finished",
+          "short": "FT",
+          "elapsed": null,
           "extra": null
         }
       },
@@ -2138,8 +2138,8 @@
         }
       },
       "goals": {
-        "home": 1,
-        "away": 3
+        "home": 3,
+        "away": 4
       }
     }
   ],
@@ -19634,9 +19634,9 @@
               "draw": 1,
               "lost": 0,
               "points": 43,
-              "goalsFor": 37,
-              "goalsAgainst": 10,
-              "goalDifference": 27
+              "goalsFor": 38,
+              "goalsAgainst": 12,
+              "goalDifference": 26
             },
             {
               "position": 2,
@@ -19805,9 +19805,9 @@
               "draw": 5,
               "lost": 6,
               "points": 17,
-              "goalsFor": 21,
-              "goalsAgainst": 24,
-              "goalDifference": -3
+              "goalsFor": 23,
+              "goalsAgainst": 25,
+              "goalDifference": -2
             },
             {
               "position": 11,
@@ -19967,5 +19967,5 @@
     }
   },
   "calendario_data": "2026-12-21",
-  "updated_at": "2026-12-21T21:55:04.176Z"
+  "updated_at": "2026-12-22T00:34:39.368Z"
 }
