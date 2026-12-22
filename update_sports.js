@@ -40,6 +40,65 @@ const ESPN_COMPETITIONS = [
     { slug: 'fifa.intercontinental_cup', code: 'FIC', name: 'FIFA Intercontinental Cup', id: 22902, emblemFallback: 'https://r2.thesportsdb.com/images/media/league/badge/p35wxr1765813800.png', area: { id: 2267, name: 'World', code: 'INT', flag: null } }
 ];
 
+// Ligas da football-data.org tambem existem no scoreboard da ESPN, que
+// informa o estadio (a football-data gratuita devolve venue null).
+// Usado SO para preencher fixture.venue cruzando pelo time da casa.
+const ESPN_VENUE_SLUGS = ['eng.1', 'esp.1', 'por.1', 'ita.1', 'ger.1', 'fra.1', 'ned.1', 'eng.2', 'bra.1', 'uefa.champions'];
+let VENUE_MAP = new Map();
+
+function normalizeTeamName(name) {
+    return String(name || '')
+        .normalize('NFD').replace(/[\u0300-\u036f]/g, '')
+        .toLowerCase()
+        .replace(/\b(fc|cf|sc|ac|club|de|do|da|futebol|clube)\b/g, ' ')
+        .replace(/[^a-z0-9 ]/g, ' ')
+        .replace(/\s+/g, ' ')
+        .trim();
+}
+
+function fetchEspnJson(url) {
+    return new Promise((resolve) => {
+        const req = https.get(url, { headers: { 'User-Agent': 'Mozilla/5.0' } }, (res) => {
+            let data = '';
+            res.on('data', (chunk) => { data += chunk; });
+            res.on('end', () => {
+                try { resolve(JSON.parse(data)); } catch (e) { resolve(null); }
+            });
+        });
+        req.on('error', () => resolve(null));
+        req.end();
+    });
+}
+
+// Busca estadios do dia nas ligas ESPN e acumula no VENUE_MAP
+// (chave: nome normalizado do time da casa).
+async function fetchEspnVenues(dateStr) {
+    const compact = dateStr.replace(/-/g, '');
+    await Promise.all(ESPN_VENUE_SLUGS.map(async (slug) => {
+        const json = await fetchEspnJson(
+            `https://site.api.espn.com/apis/site/v2/sports/soccer/${slug}/scoreboard?dates=${compact}`
+        );
+        for (const event of (json && json.events) || []) {
+            const comp = (event.competitions && event.competitions[0]) || {};
+            const venue = comp.venue;
+            if (!venue || !venue.fullName) continue;
+            const home = (comp.competitors || []).find(c => c.homeAway === 'home');
+            const names = [
+                home && home.team && home.team.displayName,
+                home && home.team && home.team.name,
+                home && home.team && home.team.shortDisplayName,
+                home && home.team && home.team.abbreviation
+            ].filter(Boolean);
+            const info = {
+                name: venue.fullName,
+                city: (venue.address && venue.address.city) || null
+            };
+            for (const n of names) VENUE_MAP.set(normalizeTeamName(n), info);
+        }
+    }));
+    console.log(`  Estadios ESPN (${dateStr}): mapa com ${VENUE_MAP.size} times.`);
+}
+
 // Onde assistir no Brasil, por competição.
 // A API football-data.org NÃO informa transmissão, então isso é uma tabela manual.
 const BROADCAST_BR = {
@@ -264,7 +323,16 @@ function toLegacyMatch(match) {
     const halfTime = (match.score && match.score.halfTime) || { home: null, away: null };
     const winner = match.score && match.score.winner;
     const { app_round: appRound, venueCity, ...cleanMatch } = match;
-    const venueName = (typeof match.venue === 'string' && match.venue) || null;
+    let venueName = (typeof match.venue === 'string' && match.venue) || null;
+    let venueCityFinal = venueCity || null;
+    if (!venueName && match.homeTeam) {
+        const keys = [match.homeTeam.name, match.homeTeam.shortName, match.homeTeam.tla]
+            .filter(Boolean).map(normalizeTeamName);
+        for (const k of keys) {
+            const hit = VENUE_MAP.get(k);
+            if (hit) { venueName = hit.name; venueCityFinal = hit.city; break; }
+        }
+    }
     // Minuto ao vivo: usa match.minute quando a fonte manda; senao calcula
     // pelo horario de inicio (aproximado, teto 130; intervalo = 45).
     let elapsed = null;
@@ -285,7 +353,7 @@ function toLegacyMatch(match) {
             date: match.utcDate,
             timestamp: Math.floor(new Date(match.utcDate).getTime() / 1000),
             periods: { first: null, second: null },
-            venue: { id: null, name: venueName, city: venueCity || null },
+            venue: { id: null, name: venueName, city: venueCityFinal },
             status: { long: status.long, short: status.short, elapsed, extra: null }
         },
         league: {
@@ -392,6 +460,9 @@ async function updateSportsData() {
             match.app_broadcast_br = match.onde_assistir_br;
         }
 
+        // Estadios via ESPN (a football-data gratuita nao informa).
+        await fetchEspnVenues(dateStr);
+
         for (let i = 0; i < filteredMatches.length; i++) {
             filteredMatches[i] = toLegacyMatch(filteredMatches[i]);
         }
@@ -467,6 +538,11 @@ async function updateSportsData() {
                 };
                 match.onde_assistir_br = BROADCAST_BR[match.competition.code] || [];
                 match.app_broadcast_br = match.onde_assistir_br;
+            }
+            for (let d = 0; d < 7; d++) {
+                const dayDate = new Date(`${dateStr}T12:00:00Z`);
+                dayDate.setUTCDate(dayDate.getUTCDate() + d);
+                await fetchEspnVenues(dayDate.toISOString().slice(0, 10));
             }
             for (let i = 0; i < calendarMatches.length; i++) {
                 calendarMatches[i] = toLegacyMatch(calendarMatches[i]);
