@@ -23,11 +23,11 @@
       },
       "id": 567384,
       "utcDate": "2026-12-22T18:45:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "matchday": 15,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-22T00:20:29Z",
+      "lastUpdated": "2026-12-22T20:44:36Z",
       "homeTeam": {
         "id": 5613,
         "name": "Sporting Clube de Braga",
@@ -43,23 +43,23 @@
         "crest": "https://crests.football-data.org/5527.png"
       },
       "score": {
-        "winner": null,
+        "winner": "HOME_TEAM",
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 3,
+          "away": 2
         },
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 0
         },
         "halftime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 0
         },
         "fulltime": {
-          "home": null,
-          "away": null
+          "home": 3,
+          "away": 2
         },
         "extratime": {
           "home": null,
@@ -73,7 +73,14 @@
       "odds": {
         "msg": "Activate Odds-Package in User-Panel to retrieve odds."
       },
-      "referees": [],
+      "referees": [
+        {
+          "id": 220577,
+          "name": "João Gonçalves",
+          "type": "REFEREE",
+          "nationality": "Portugal"
+        }
+      ],
       "app_standings": {
         "filters": {
           "season": "2026"
@@ -151,12 +158,12 @@
                   "tla": "SPO",
                   "crest": "https://crests.football-data.org/498.png"
                 },
-                "playedGames": 14,
+                "playedGames": 15,
                 "form": null,
                 "won": 9,
-                "draw": 3,
+                "draw": 4,
                 "lost": 2,
-                "points": 30,
+                "points": 31,
                 "goalsFor": 31,
                 "goalsAgainst": 15,
                 "goalDifference": 16
@@ -183,6 +190,25 @@
               {
                 "position": 5,
                 "team": {
+                  "id": 5613,
+                  "name": "Sporting Clube de Braga",
+                  "shortName": "Braga",
+                  "tla": "SCB",
+                  "crest": "https://crests.football-data.org/5613.png"
+                },
+                "playedGames": 15,
+                "form": null,
+                "won": 7,
+                "draw": 3,
+                "lost": 5,
+                "points": 24,
+                "goalsFor": 22,
+                "goalsAgainst": 19,
+                "goalDifference": 3
+              },
+              {
+                "position": 6,
+                "team": {
                   "id": 5533,
                   "name": "Gil Vicente FC",
                   "shortName": "Gil Vicente",
@@ -200,7 +226,7 @@
                 "goalDifference": 1
               },
               {
-                "position": 6,
+                "position": 7,
                 "team": {
                   "id": 712,
                   "name": "FC Arouca",
@@ -219,25 +245,6 @@
                 "goalDifference": 4
               },
               {
-                "position": 7,
-                "team": {
-                  "id": 5613,
-                  "name": "Sporting Clube de Braga",
-                  "shortName": "Braga",
-                  "tla": "SCB",
-                  "crest": "https://crests.football-data.org/5613.png"
-                },
-                "playedGames": 14,
-                "form": null,
-                "won": 6,
-                "draw": 3,
-                "lost": 5,
-                "points": 21,
-                "goalsFor": 19,
-                "goalsAgainst": 17,
-                "goalDifference": 2
-              },
-              {
                 "position": 8,
                 "team": {
                   "id": 5527,
@@ -246,15 +253,15 @@
                   "tla": "ACV",
                   "crest": "https://crests.football-data.org/5527.png"
                 },
-                "playedGames": 14,
+                "playedGames": 15,
                 "form": null,
                 "won": 6,
                 "draw": 3,
-                "lost": 5,
+                "lost": 6,
                 "points": 21,
-                "goalsFor": 18,
-                "goalsAgainst": 19,
-                "goalDifference": -1
+                "goalsFor": 20,
+                "goalsAgainst": 22,
+                "goalDifference": -2
               },
               {
                 "position": 9,
@@ -436,12 +443,12 @@
                   "tla": "EST",
                   "crest": "https://crests.football-data.org/582.png"
                 },
-                "playedGames": 13,
+                "playedGames": 14,
                 "form": null,
                 "won": 1,
-                "draw": 3,
+                "draw": 4,
                 "lost": 9,
-                "points": 6,
+                "points": 7,
                 "goalsFor": 8,
                 "goalsAgainst": 23,
                 "goalDifference": -15
@@ -460,7 +467,7 @@
       ],
       "fixture": {
         "id": 567384,
-        "referee": "",
+        "referee": "João Gonçalves",
         "timezone": "UTC",
         "date": "2026-12-22T18:45:00Z",
         "timestamp": 1797965100,
@@ -474,8 +481,8 @@
           "city": "Braga"
         },
         "status": {
-          "long": "Not Started",
-          "short": "NS",
+          "long": "Match Finished",
+          "short": "FT",
           "elapsed": null,
           "extra": null
         }
@@ -495,18 +502,18 @@
           "id": 5613,
           "name": "Sporting Clube de Braga",
           "logo": "https://crests.football-data.org/5613.png",
-          "winner": null
+          "winner": true
         },
         "away": {
           "id": 5527,
           "name": "Académico de Viseu FC",
           "logo": "https://crests.football-data.org/5527.png",
-          "winner": null
+          "winner": false
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 3,
+        "away": 2
       }
     },
     {
@@ -532,11 +539,11 @@
       },
       "id": 567385,
       "utcDate": "2026-12-22T20:45:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "matchday": 15,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-22T00:20:29Z",
+      "lastUpdated": "2026-12-22T20:50:28Z",
       "homeTeam": {
         "id": 498,
         "name": "Sporting Clube de Portugal",
@@ -552,11 +559,11 @@
         "crest": "https://crests.football-data.org/582.png"
       },
       "score": {
-        "winner": null,
+        "winner": "DRAW",
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 0
         },
         "halfTime": {
           "home": null,
@@ -567,8 +574,8 @@
           "away": null
         },
         "fulltime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 0
         },
         "extratime": {
           "home": null,
@@ -582,7 +589,14 @@
       "odds": {
         "msg": "Activate Odds-Package in User-Panel to retrieve odds."
       },
-      "referees": [],
+      "referees": [
+        {
+          "id": 98928,
+          "name": "David Silva",
+          "type": "REFEREE",
+          "nationality": "Portugal"
+        }
+      ],
       "app_standings": {
         "filters": {
           "season": "2026"
@@ -660,12 +674,12 @@
                   "tla": "SPO",
                   "crest": "https://crests.football-data.org/498.png"
                 },
-                "playedGames": 14,
+                "playedGames": 15,
                 "form": null,
                 "won": 9,
-                "draw": 3,
+                "draw": 4,
                 "lost": 2,
-                "points": 30,
+                "points": 31,
                 "goalsFor": 31,
                 "goalsAgainst": 15,
                 "goalDifference": 16
@@ -692,6 +706,25 @@
               {
                 "position": 5,
                 "team": {
+                  "id": 5613,
+                  "name": "Sporting Clube de Braga",
+                  "shortName": "Braga",
+                  "tla": "SCB",
+                  "crest": "https://crests.football-data.org/5613.png"
+                },
+                "playedGames": 15,
+                "form": null,
+                "won": 7,
+                "draw": 3,
+                "lost": 5,
+                "points": 24,
+                "goalsFor": 22,
+                "goalsAgainst": 19,
+                "goalDifference": 3
+              },
+              {
+                "position": 6,
+                "team": {
                   "id": 5533,
                   "name": "Gil Vicente FC",
                   "shortName": "Gil Vicente",
@@ -709,7 +742,7 @@
                 "goalDifference": 1
               },
               {
-                "position": 6,
+                "position": 7,
                 "team": {
                   "id": 712,
                   "name": "FC Arouca",
@@ -728,25 +761,6 @@
                 "goalDifference": 4
               },
               {
-                "position": 7,
-                "team": {
-                  "id": 5613,
-                  "name": "Sporting Clube de Braga",
-                  "shortName": "Braga",
-                  "tla": "SCB",
-                  "crest": "https://crests.football-data.org/5613.png"
-                },
-                "playedGames": 14,
-                "form": null,
-                "won": 6,
-                "draw": 3,
-                "lost": 5,
-                "points": 21,
-                "goalsFor": 19,
-                "goalsAgainst": 17,
-                "goalDifference": 2
-              },
-              {
                 "position": 8,
                 "team": {
                   "id": 5527,
@@ -755,15 +769,15 @@
                   "tla": "ACV",
                   "crest": "https://crests.football-data.org/5527.png"
                 },
-                "playedGames": 14,
+                "playedGames": 15,
                 "form": null,
                 "won": 6,
                 "draw": 3,
-                "lost": 5,
+                "lost": 6,
                 "points": 21,
-                "goalsFor": 18,
-                "goalsAgainst": 19,
-                "goalDifference": -1
+                "goalsFor": 20,
+                "goalsAgainst": 22,
+                "goalDifference": -2
               },
               {
                 "position": 9,
@@ -945,12 +959,12 @@
                   "tla": "EST",
                   "crest": "https://crests.football-data.org/582.png"
                 },
-                "playedGames": 13,
+                "playedGames": 14,
                 "form": null,
                 "won": 1,
-                "draw": 3,
+                "draw": 4,
                 "lost": 9,
-                "points": 6,
+                "points": 7,
                 "goalsFor": 8,
                 "goalsAgainst": 23,
                 "goalDifference": -15
@@ -969,7 +983,7 @@
       ],
       "fixture": {
         "id": 567385,
-        "referee": "",
+        "referee": "David Silva",
         "timezone": "UTC",
         "date": "2026-12-22T20:45:00Z",
         "timestamp": 1797972300,
@@ -983,9 +997,9 @@
           "city": "Lisbon"
         },
         "status": {
-          "long": "Not Started",
-          "short": "NS",
-          "elapsed": null,
+          "long": "In Play",
+          "short": "1H",
+          "elapsed": 7,
           "extra": null
         }
       },
@@ -1014,8 +1028,8 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 0
       }
     }
   ],
@@ -17099,12 +17113,12 @@
                 "tla": "SPO",
                 "crest": "https://crests.football-data.org/498.png"
               },
-              "playedGames": 14,
+              "playedGames": 15,
               "form": null,
               "won": 9,
-              "draw": 3,
+              "draw": 4,
               "lost": 2,
-              "points": 30,
+              "points": 31,
               "goalsFor": 31,
               "goalsAgainst": 15,
               "goalDifference": 16
@@ -17131,6 +17145,25 @@
             {
               "position": 5,
               "team": {
+                "id": 5613,
+                "name": "Sporting Clube de Braga",
+                "shortName": "Braga",
+                "tla": "SCB",
+                "crest": "https://crests.football-data.org/5613.png"
+              },
+              "playedGames": 15,
+              "form": null,
+              "won": 7,
+              "draw": 3,
+              "lost": 5,
+              "points": 24,
+              "goalsFor": 22,
+              "goalsAgainst": 19,
+              "goalDifference": 3
+            },
+            {
+              "position": 6,
+              "team": {
                 "id": 5533,
                 "name": "Gil Vicente FC",
                 "shortName": "Gil Vicente",
@@ -17148,7 +17181,7 @@
               "goalDifference": 1
             },
             {
-              "position": 6,
+              "position": 7,
               "team": {
                 "id": 712,
                 "name": "FC Arouca",
@@ -17167,25 +17200,6 @@
               "goalDifference": 4
             },
             {
-              "position": 7,
-              "team": {
-                "id": 5613,
-                "name": "Sporting Clube de Braga",
-                "shortName": "Braga",
-                "tla": "SCB",
-                "crest": "https://crests.football-data.org/5613.png"
-              },
-              "playedGames": 14,
-              "form": null,
-              "won": 6,
-              "draw": 3,
-              "lost": 5,
-              "points": 21,
-              "goalsFor": 19,
-              "goalsAgainst": 17,
-              "goalDifference": 2
-            },
-            {
               "position": 8,
               "team": {
                 "id": 5527,
@@ -17194,15 +17208,15 @@
                 "tla": "ACV",
                 "crest": "https://crests.football-data.org/5527.png"
               },
-              "playedGames": 14,
+              "playedGames": 15,
               "form": null,
               "won": 6,
               "draw": 3,
-              "lost": 5,
+              "lost": 6,
               "points": 21,
-              "goalsFor": 18,
-              "goalsAgainst": 19,
-              "goalDifference": -1
+              "goalsFor": 20,
+              "goalsAgainst": 22,
+              "goalDifference": -2
             },
             {
               "position": 9,
@@ -17384,12 +17398,12 @@
                 "tla": "EST",
                 "crest": "https://crests.football-data.org/582.png"
               },
-              "playedGames": 13,
+              "playedGames": 14,
               "form": null,
               "won": 1,
-              "draw": 3,
+              "draw": 4,
               "lost": 9,
-              "points": 6,
+              "points": 7,
               "goalsFor": 8,
               "goalsAgainst": 23,
               "goalDifference": -15
@@ -17400,5 +17414,5 @@
     }
   },
   "calendario_data": "2026-12-22",
-  "updated_at": "2026-12-22T13:08:39.998Z"
+  "updated_at": "2026-12-22T20:52:57.593Z"
 }
