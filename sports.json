@@ -23,11 +23,11 @@
       },
       "id": 401896717,
       "utcDate": "2026-12-23T18:00:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "matchday": 6,
       "stage": "LEAGUE_STAGE",
       "group": null,
-      "lastUpdated": "2026-12-23T15:48:39Z",
+      "lastUpdated": "2026-12-23T20:57:13Z",
       "homeTeam": {
         "id": 435,
         "name": "Olympiacos",
@@ -43,11 +43,11 @@
         "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/887.png"
       },
       "score": {
-        "winner": null,
+        "winner": "DRAW",
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 1
         },
         "halfTime": {
           "home": null,
@@ -58,8 +58,8 @@
           "away": null
         },
         "fulltime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 1
         },
         "extratime": {
           "home": null,
@@ -130,8 +130,8 @@
           "city": "Piraeus"
         },
         "status": {
-          "long": "Not Started",
-          "short": "NS",
+          "long": "Match Finished",
+          "short": "FT",
           "elapsed": null,
           "extra": null
         }
@@ -161,8 +161,8 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 1
       }
     },
     {
@@ -188,11 +188,11 @@
       },
       "id": 401878501,
       "utcDate": "2026-12-23T19:30:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "matchday": 6,
       "stage": "LEAGUE_STAGE",
       "group": null,
-      "lastUpdated": "2026-12-23T15:48:39Z",
+      "lastUpdated": "2026-12-23T20:57:13Z",
       "homeTeam": {
         "id": 252,
         "name": "Arbroath",
@@ -211,8 +211,8 @@
         "winner": null,
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 0
         },
         "halfTime": {
           "home": null,
@@ -223,8 +223,8 @@
           "away": null
         },
         "fulltime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 0
         },
         "extratime": {
           "home": null,
@@ -291,9 +291,9 @@
           "city": "Arbroath"
         },
         "status": {
-          "long": "Not Started",
-          "short": "NS",
-          "elapsed": null,
+          "long": "In Play",
+          "short": "1H",
+          "elapsed": 87,
           "extra": null
         }
       },
@@ -322,8 +322,8 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 0
       }
     },
     {
@@ -349,11 +349,11 @@
       },
       "id": 401878500,
       "utcDate": "2026-12-23T19:45:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "matchday": 6,
       "stage": "LEAGUE_STAGE",
       "group": null,
-      "lastUpdated": "2026-12-23T15:48:39Z",
+      "lastUpdated": "2026-12-23T20:57:13Z",
       "homeTeam": {
         "id": 248,
         "name": "Ayr United",
@@ -372,8 +372,8 @@
         "winner": null,
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 0
         },
         "halfTime": {
           "home": null,
@@ -384,8 +384,8 @@
           "away": null
         },
         "fulltime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 0
         },
         "extratime": {
           "home": null,
@@ -452,9 +452,9 @@
           "city": "Ayr"
         },
         "status": {
-          "long": "Not Started",
-          "short": "NS",
-          "elapsed": null,
+          "long": "In Play",
+          "short": "1H",
+          "elapsed": 72,
           "extra": null
         }
       },
@@ -483,8 +483,8 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 0
       }
     }
   ],
@@ -29510,5 +29510,5 @@
     }
   },
   "calendario_data": "2026-12-23",
-  "updated_at": "2026-12-23T15:48:39.400Z"
+  "updated_at": "2026-12-23T20:57:13.645Z"
 }
