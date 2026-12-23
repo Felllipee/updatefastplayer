@@ -27,7 +27,7 @@
       "matchday": 6,
       "stage": "LEAGUE_STAGE",
       "group": null,
-      "lastUpdated": "2026-12-23T07:53:23Z",
+      "lastUpdated": "2026-12-23T15:48:39Z",
       "homeTeam": {
         "id": 435,
         "name": "Olympiacos",
@@ -192,7 +192,7 @@
       "matchday": 6,
       "stage": "LEAGUE_STAGE",
       "group": null,
-      "lastUpdated": "2026-12-23T07:53:23Z",
+      "lastUpdated": "2026-12-23T15:48:39Z",
       "homeTeam": {
         "id": 252,
         "name": "Arbroath",
@@ -353,7 +353,7 @@
       "matchday": 6,
       "stage": "LEAGUE_STAGE",
       "group": null,
-      "lastUpdated": "2026-12-23T07:53:23Z",
+      "lastUpdated": "2026-12-23T15:48:39Z",
       "homeTeam": {
         "id": 248,
         "name": "Ayr United",
@@ -29510,5 +29510,5 @@
     }
   },
   "calendario_data": "2026-12-23",
-  "updated_at": "2026-12-23T07:53:23.348Z"
+  "updated_at": "2026-12-23T15:48:39.400Z"
 }
