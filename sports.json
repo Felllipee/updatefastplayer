@@ -27,7 +27,7 @@
       "matchday": 15,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-22T20:44:36Z",
+      "lastUpdated": "2026-12-23T00:20:28Z",
       "homeTeam": {
         "id": 5613,
         "name": "Sporting Clube de Braga",
@@ -160,13 +160,13 @@
                 },
                 "playedGames": 15,
                 "form": null,
-                "won": 9,
-                "draw": 4,
+                "won": 10,
+                "draw": 3,
                 "lost": 2,
-                "points": 31,
-                "goalsFor": 31,
-                "goalsAgainst": 15,
-                "goalDifference": 16
+                "points": 33,
+                "goalsFor": 34,
+                "goalsAgainst": 16,
+                "goalDifference": 18
               },
               {
                 "position": 4,
@@ -446,12 +446,12 @@
                 "playedGames": 14,
                 "form": null,
                 "won": 1,
-                "draw": 4,
-                "lost": 9,
-                "points": 7,
-                "goalsFor": 8,
-                "goalsAgainst": 23,
-                "goalDifference": -15
+                "draw": 3,
+                "lost": 10,
+                "points": 6,
+                "goalsFor": 9,
+                "goalsAgainst": 26,
+                "goalDifference": -17
               }
             ]
           }
@@ -539,11 +539,11 @@
       },
       "id": 567385,
       "utcDate": "2026-12-22T20:45:00Z",
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "matchday": 15,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-22T20:50:28Z",
+      "lastUpdated": "2026-12-23T00:20:28Z",
       "homeTeam": {
         "id": 498,
         "name": "Sporting Clube de Portugal",
@@ -559,23 +559,23 @@
         "crest": "https://crests.football-data.org/582.png"
       },
       "score": {
-        "winner": "DRAW",
+        "winner": "HOME_TEAM",
         "duration": "REGULAR",
         "fullTime": {
-          "home": 0,
-          "away": 0
+          "home": 3,
+          "away": 1
         },
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 1
         },
         "halftime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 1
         },
         "fulltime": {
-          "home": 0,
-          "away": 0
+          "home": 3,
+          "away": 1
         },
         "extratime": {
           "home": null,
@@ -676,13 +676,13 @@
                 },
                 "playedGames": 15,
                 "form": null,
-                "won": 9,
-                "draw": 4,
+                "won": 10,
+                "draw": 3,
                 "lost": 2,
-                "points": 31,
-                "goalsFor": 31,
-                "goalsAgainst": 15,
-                "goalDifference": 16
+                "points": 33,
+                "goalsFor": 34,
+                "goalsAgainst": 16,
+                "goalDifference": 18
               },
               {
                 "position": 4,
@@ -962,12 +962,12 @@
                 "playedGames": 14,
                 "form": null,
                 "won": 1,
-                "draw": 4,
-                "lost": 9,
-                "points": 7,
-                "goalsFor": 8,
-                "goalsAgainst": 23,
-                "goalDifference": -15
+                "draw": 3,
+                "lost": 10,
+                "points": 6,
+                "goalsFor": 9,
+                "goalsAgainst": 26,
+                "goalDifference": -17
               }
             ]
           }
@@ -997,9 +997,9 @@
           "city": "Lisbon"
         },
         "status": {
-          "long": "In Play",
-          "short": "1H",
-          "elapsed": 7,
+          "long": "Match Finished",
+          "short": "FT",
+          "elapsed": null,
           "extra": null
         }
       },
@@ -1018,18 +1018,18 @@
           "id": 498,
           "name": "Sporting Clube de Portugal",
           "logo": "https://crests.football-data.org/498.png",
-          "winner": null
+          "winner": true
         },
         "away": {
           "id": 582,
           "name": "GD Estoril Praia",
           "logo": "https://crests.football-data.org/582.png",
-          "winner": null
+          "winner": false
         }
       },
       "goals": {
-        "home": 0,
-        "away": 0
+        "home": 3,
+        "away": 1
       }
     }
   ],
@@ -17115,13 +17115,13 @@
               },
               "playedGames": 15,
               "form": null,
-              "won": 9,
-              "draw": 4,
+              "won": 10,
+              "draw": 3,
               "lost": 2,
-              "points": 31,
-              "goalsFor": 31,
-              "goalsAgainst": 15,
-              "goalDifference": 16
+              "points": 33,
+              "goalsFor": 34,
+              "goalsAgainst": 16,
+              "goalDifference": 18
             },
             {
               "position": 4,
@@ -17401,12 +17401,12 @@
               "playedGames": 14,
               "form": null,
               "won": 1,
-              "draw": 4,
-              "lost": 9,
-              "points": 7,
-              "goalsFor": 8,
-              "goalsAgainst": 23,
-              "goalDifference": -15
+              "draw": 3,
+              "lost": 10,
+              "points": 6,
+              "goalsFor": 9,
+              "goalsAgainst": 26,
+              "goalDifference": -17
             }
           ]
         }
@@ -17414,5 +17414,5 @@
     }
   },
   "calendario_data": "2026-12-22",
-  "updated_at": "2026-12-22T20:52:57.593Z"
+  "updated_at": "2026-12-23T01:25:17.325Z"
 }
