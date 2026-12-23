@@ -14,7 +14,7 @@ const APP_UPDATE_JSON_PATH = path.join(__dirname, '.github', 'workflows', 'updat
 // League (ECL). Em quintas de rodada europeia isso gerava catalogo vazio
 // (ex.: 2026-12-10, 0 jogos). EL/ECL vem da fonte complementar ESPN abaixo.
 const FOOTBALL_DATA_COMPETITIONS = ['PL', 'PD', 'BL1', 'SA', 'FL1', 'CL', 'DED', 'PPL', 'ELC', 'BSA', 'WC', 'EC'];
-const TARGET_COMPETITIONS = [...FOOTBALL_DATA_COMPETITIONS, 'EL', 'ECL', 'CDR', 'CIT', 'LCUP', 'FIC'];
+const TARGET_COMPETITIONS = [...FOOTBALL_DATA_COMPETITIONS, 'EL', 'ECL', 'CDR', 'CIT', 'LCUP', 'FIC', 'GRE', 'ITB', 'SCH', 'KSA'];
 
 // Fonte complementar gratuita, sem chave: scoreboard publico da ESPN.
 // slug ESPN -> codigo interno do catalogo
@@ -37,7 +37,19 @@ const ESPN_COMPETITIONS = [
     // football-data.org. A ESPN devolve logos vazio nesta liga, entao o
     // emblema reserva (badge da liga, URL conferida com HTTP 200 em
     // 2026-12-15) preenche emblem e a bandeira da area.
-    { slug: 'fifa.intercontinental_cup', code: 'FIC', name: 'FIFA Intercontinental Cup', id: 22902, emblemFallback: 'https://r2.thesportsdb.com/images/media/league/badge/p35wxr1765813800.png', area: { id: 2267, name: 'World', code: 'INT', flag: null } }
+    { slug: 'fifa.intercontinental_cup', code: 'FIC', name: 'FIFA Intercontinental Cup', id: 22902, emblemFallback: 'https://r2.thesportsdb.com/images/media/league/badge/p35wxr1765813800.png', area: { id: 2267, name: 'World', code: 'INT', flag: null } },
+    // Ligas de recesso de Natal: em 2026-12-23 nenhuma fonte acima jogava
+    // (pausa das grandes ligas) e o catalogo zerava de novo. Estas ligas
+    // ESPN jogam no recesso e tem transmissao no Brasil (Grecia/Serie B
+    // italiana na SportyNet, Arabia Saudita na Band/Sportv/GOAT). Slugs e
+    // eventos conferidos na API publica da ESPN em 2026-12-23 (gre.1:
+    // Olympiacos x AEK; sco.2: 2 jogos). ids numericos padrao api-sports
+    // (GRE=197, ITB=136, SCH=180, KSA=307); area sem bandeira usa o
+    // emblema da liga, como no Intercontinental.
+    { slug: 'gre.1', code: 'GRE', name: 'Greek Super League', id: 197, area: { id: 3955, name: 'Greece', code: 'GRC', flag: null } },
+    { slug: 'ita.2', code: 'ITB', name: 'Italian Serie B', id: 136, area: { id: 3931, name: 'Italy', code: 'ITA', flag: 'https://crests.football-data.org/784.svg' } },
+    { slug: 'sco.2', code: 'SCH', name: 'Scottish Championship', id: 180, area: { id: 3940, name: 'Scotland', code: 'SCO', flag: null } },
+    { slug: 'ksa.1', code: 'KSA', name: 'Saudi Pro League', id: 307, area: { id: 21231, name: 'Saudi Arabia', code: 'KSA', flag: null } }
 ];
 
 // Ligas da football-data.org tambem existem no scoreboard da ESPN, que
@@ -121,7 +133,11 @@ const BROADCAST_BR = {
     LCUP: ['ESPN'],
     // Final de 2026-12-16: Globo, SporTV, Globoplay, GE TV e CazéTV
     // (conferido em 2026-12-15). Revisar a cada edicao do torneio.
-    FIC: ['Globo', 'SporTV', 'Globoplay', 'GE TV', 'CazéTV']
+    FIC: ['Globo', 'SporTV', 'Globoplay', 'GE TV', 'CazéTV'],
+    GRE: ['SportyNet'],
+    ITB: ['SportyNet'],
+    SCH: [],
+    KSA: ['Band', 'BandSports', 'Sportv', 'Canal GOAT']
 };
 
 if (!API_KEY) {
