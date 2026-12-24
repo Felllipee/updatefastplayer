@@ -27,7 +27,7 @@
       "matchday": 14,
       "stage": "LEAGUE_STAGE",
       "group": null,
-      "lastUpdated": "2026-12-24T15:43:32Z",
+      "lastUpdated": "2026-12-24T20:53:44Z",
       "homeTeam": {
         "id": 152723,
         "name": "Pattani",
@@ -184,11 +184,11 @@
       },
       "id": 2533345,
       "utcDate": "2026-12-24T17:30:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "matchday": 18,
       "stage": "LEAGUE_STAGE",
       "group": null,
-      "lastUpdated": "2026-12-24T15:43:32Z",
+      "lastUpdated": "2026-12-24T20:53:44Z",
       "homeTeam": {
         "id": 134055,
         "name": "Teuta Durrës",
@@ -204,11 +204,11 @@
         "crest": "https://r2.thesportsdb.com/images/media/team/badge/4tufos1639086825.png"
       },
       "score": {
-        "winner": null,
+        "winner": "HOME_TEAM",
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 3,
+          "away": 0
         },
         "halfTime": {
           "home": null,
@@ -219,8 +219,8 @@
           "away": null
         },
         "fulltime": {
-          "home": null,
-          "away": null
+          "home": 3,
+          "away": 0
         },
         "extratime": {
           "home": null,
@@ -291,8 +291,8 @@
           "city": null
         },
         "status": {
-          "long": "Not Started",
-          "short": "NS",
+          "long": "Match Finished",
+          "short": "FT",
           "elapsed": null,
           "extra": null
         }
@@ -312,18 +312,18 @@
           "id": 134055,
           "name": "Teuta Durrës",
           "logo": "https://r2.thesportsdb.com/images/media/team/badge/6gnk601753811901.png",
-          "winner": null
+          "winner": true
         },
         "away": {
           "id": 140667,
           "name": "Egnatia",
           "logo": "https://r2.thesportsdb.com/images/media/team/badge/4tufos1639086825.png",
-          "winner": null
+          "winner": false
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 3,
+        "away": 0
       }
     },
     {
@@ -349,11 +349,11 @@
       },
       "id": 2533346,
       "utcDate": "2026-12-24T17:30:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "matchday": 18,
       "stage": "LEAGUE_STAGE",
       "group": null,
-      "lastUpdated": "2026-12-24T15:43:32Z",
+      "lastUpdated": "2026-12-24T20:53:44Z",
       "homeTeam": {
         "id": 140666,
         "name": "Dinamo City",
@@ -369,11 +369,11 @@
         "crest": "https://r2.thesportsdb.com/images/media/team/badge/lro9191753812144.png"
       },
       "score": {
-        "winner": null,
+        "winner": "HOME_TEAM",
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 0
         },
         "halfTime": {
           "home": null,
@@ -384,8 +384,8 @@
           "away": null
         },
         "fulltime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 0
         },
         "extratime": {
           "home": null,
@@ -456,8 +456,8 @@
           "city": null
         },
         "status": {
-          "long": "Not Started",
-          "short": "NS",
+          "long": "Match Finished",
+          "short": "FT",
           "elapsed": null,
           "extra": null
         }
@@ -477,18 +477,18 @@
           "id": 140666,
           "name": "Dinamo City",
           "logo": "https://r2.thesportsdb.com/images/media/team/badge/mdqmna1743410388.png",
-          "winner": null
+          "winner": true
         },
         "away": {
           "id": 134037,
           "name": "Tirana",
           "logo": "https://r2.thesportsdb.com/images/media/team/badge/lro9191753812144.png",
-          "winner": null
+          "winner": false
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 0
       }
     }
   ],
@@ -33856,5 +33856,5 @@
     }
   },
   "calendario_data": "2026-12-24",
-  "updated_at": "2026-12-24T15:43:32.893Z"
+  "updated_at": "2026-12-24T20:53:44.387Z"
 }
