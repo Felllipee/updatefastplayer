@@ -23,11 +23,11 @@
       },
       "id": 2544304,
       "utcDate": "2026-12-24T11:00:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "matchday": 14,
       "stage": "LEAGUE_STAGE",
       "group": null,
-      "lastUpdated": "2026-12-24T07:54:50Z",
+      "lastUpdated": "2026-12-24T15:43:32Z",
       "homeTeam": {
         "id": 152723,
         "name": "Pattani",
@@ -43,11 +43,11 @@
         "crest": "https://r2.thesportsdb.com/images/media/team/badge/ik5ifa1748658144.png"
       },
       "score": {
-        "winner": null,
+        "winner": "DRAW",
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 1
         },
         "halfTime": {
           "home": null,
@@ -58,8 +58,8 @@
           "away": null
         },
         "fulltime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 1
         },
         "extratime": {
           "home": null,
@@ -126,8 +126,8 @@
           "city": null
         },
         "status": {
-          "long": "Not Started",
-          "short": "NS",
+          "long": "Match Finished",
+          "short": "FT",
           "elapsed": null,
           "extra": null
         }
@@ -157,8 +157,8 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 1
       }
     },
     {
@@ -188,7 +188,7 @@
       "matchday": 18,
       "stage": "LEAGUE_STAGE",
       "group": null,
-      "lastUpdated": "2026-12-24T07:54:50Z",
+      "lastUpdated": "2026-12-24T15:43:32Z",
       "homeTeam": {
         "id": 134055,
         "name": "Teuta Durrës",
@@ -353,7 +353,7 @@
       "matchday": 18,
       "stage": "LEAGUE_STAGE",
       "group": null,
-      "lastUpdated": "2026-12-24T07:54:50Z",
+      "lastUpdated": "2026-12-24T15:43:32Z",
       "homeTeam": {
         "id": 140666,
         "name": "Dinamo City",
@@ -33856,5 +33856,5 @@
     }
   },
   "calendario_data": "2026-12-24",
-  "updated_at": "2026-12-24T07:54:50.741Z"
+  "updated_at": "2026-12-24T15:43:32.893Z"
 }
