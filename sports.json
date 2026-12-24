@@ -27,7 +27,7 @@
       "matchday": 14,
       "stage": "LEAGUE_STAGE",
       "group": null,
-      "lastUpdated": "2026-12-24T04:53:39Z",
+      "lastUpdated": "2026-12-24T07:54:50Z",
       "homeTeam": {
         "id": 152723,
         "name": "Pattani",
@@ -188,7 +188,7 @@
       "matchday": 18,
       "stage": "LEAGUE_STAGE",
       "group": null,
-      "lastUpdated": "2026-12-24T04:53:39Z",
+      "lastUpdated": "2026-12-24T07:54:50Z",
       "homeTeam": {
         "id": 134055,
         "name": "Teuta Durrës",
@@ -353,7 +353,7 @@
       "matchday": 18,
       "stage": "LEAGUE_STAGE",
       "group": null,
-      "lastUpdated": "2026-12-24T04:53:39Z",
+      "lastUpdated": "2026-12-24T07:54:50Z",
       "homeTeam": {
         "id": 140666,
         "name": "Dinamo City",
@@ -33856,5 +33856,5 @@
     }
   },
   "calendario_data": "2026-12-24",
-  "updated_at": "2026-12-24T04:55:28.658Z"
+  "updated_at": "2026-12-24T07:54:50.741Z"
 }
