@@ -27,7 +27,7 @@
       "matchday": 6,
       "stage": "LEAGUE_STAGE",
       "group": null,
-      "lastUpdated": "2026-12-23T20:57:13Z",
+      "lastUpdated": "2026-12-24T01:30:05Z",
       "homeTeam": {
         "id": 435,
         "name": "Olympiacos",
@@ -188,11 +188,11 @@
       },
       "id": 401878501,
       "utcDate": "2026-12-23T19:30:00Z",
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "matchday": 6,
       "stage": "LEAGUE_STAGE",
       "group": null,
-      "lastUpdated": "2026-12-23T20:57:13Z",
+      "lastUpdated": "2026-12-24T01:30:05Z",
       "homeTeam": {
         "id": 252,
         "name": "Arbroath",
@@ -208,11 +208,11 @@
         "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/253.png"
       },
       "score": {
-        "winner": null,
+        "winner": "AWAY_TEAM",
         "duration": "REGULAR",
         "fullTime": {
           "home": 0,
-          "away": 0
+          "away": 1
         },
         "halfTime": {
           "home": null,
@@ -224,7 +224,7 @@
         },
         "fulltime": {
           "home": 0,
-          "away": 0
+          "away": 1
         },
         "extratime": {
           "home": null,
@@ -291,9 +291,9 @@
           "city": "Arbroath"
         },
         "status": {
-          "long": "In Play",
-          "short": "1H",
-          "elapsed": 87,
+          "long": "Match Finished",
+          "short": "FT",
+          "elapsed": null,
           "extra": null
         }
       },
@@ -312,18 +312,18 @@
           "id": 252,
           "name": "Arbroath",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/252.png",
-          "winner": null
+          "winner": false
         },
         "away": {
           "id": 253,
           "name": "Inverness Caledonian Thistle",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/253.png",
-          "winner": null
+          "winner": true
         }
       },
       "goals": {
         "home": 0,
-        "away": 0
+        "away": 1
       }
     },
     {
@@ -349,11 +349,11 @@
       },
       "id": 401878500,
       "utcDate": "2026-12-23T19:45:00Z",
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "matchday": 6,
       "stage": "LEAGUE_STAGE",
       "group": null,
-      "lastUpdated": "2026-12-23T20:57:13Z",
+      "lastUpdated": "2026-12-24T01:30:05Z",
       "homeTeam": {
         "id": 248,
         "name": "Ayr United",
@@ -369,10 +369,10 @@
         "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/411.png"
       },
       "score": {
-        "winner": null,
+        "winner": "HOME_TEAM",
         "duration": "REGULAR",
         "fullTime": {
-          "home": 0,
+          "home": 1,
           "away": 0
         },
         "halfTime": {
@@ -384,7 +384,7 @@
           "away": null
         },
         "fulltime": {
-          "home": 0,
+          "home": 1,
           "away": 0
         },
         "extratime": {
@@ -452,9 +452,9 @@
           "city": "Ayr"
         },
         "status": {
-          "long": "In Play",
-          "short": "1H",
-          "elapsed": 72,
+          "long": "Match Finished",
+          "short": "FT",
+          "elapsed": null,
           "extra": null
         }
       },
@@ -473,17 +473,17 @@
           "id": 248,
           "name": "Ayr United",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/248.png",
-          "winner": null
+          "winner": true
         },
         "away": {
           "id": 411,
           "name": "Greenock Morton",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/411.png",
-          "winner": null
+          "winner": false
         }
       },
       "goals": {
-        "home": 0,
+        "home": 1,
         "away": 0
       }
     }
@@ -29510,5 +29510,5 @@
     }
   },
   "calendario_data": "2026-12-23",
-  "updated_at": "2026-12-23T20:57:13.645Z"
+  "updated_at": "2026-12-24T01:30:05.598Z"
 }
