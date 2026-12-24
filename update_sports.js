@@ -137,7 +137,15 @@ const BROADCAST_BR = {
     GRE: ['SportyNet'],
     ITB: ['SportyNet'],
     SCH: [],
-    KSA: ['Band', 'BandSports', 'Sportv', 'Canal GOAT']
+    KSA: ['Band', 'BandSports', 'Sportv', 'Canal GOAT'],
+    // Reserva TheSportsDB (recesso): Albânia passa no DAZN no Brasil
+    // (conferido em 2026-12-24); as demais sem canal brasileiro confirmado.
+    ALB: ['DAZN'],
+    THL: [],
+    TCUP: [],
+    EGY: [],
+    MAR: [],
+    UAE: []
 };
 
 if (!API_KEY) {
@@ -320,6 +328,130 @@ function fetchEspnMatches(dateStr) {
 }
 
 
+// Fonte reserva TheSportsDB (chave publica gratuita 123), SO quando
+// football-data.org + ESPN retornam 0 jogos no dia. Em 2026-12-24
+// (vespera de Natal) a ESPN nao tinha nenhum jogo de futebol cadastrado
+// e as grandes ligas estavam em recesso, mas havia jogos reais (Albania
+// no DAZN, Tailandia). O eventsday gratuito e limitado (poucos eventos
+// por dia), por isso e reserva, nunca fonte principal: nunca inventar
+// jogo, horario ou placar; so entra evento real retornado pela API.
+// ids numericos padrao api-sports quando conhecidos; area sem bandeira
+// usa o emblema da liga, como nas demais fontes ESPN.
+const TSDB_LEAGUES = {
+    'albanian superliga': { code: 'ALB', id: 310, area: { id: 3901, name: 'Albania', code: 'ALB', flag: null } },
+    'thai league 1': { code: 'THL', id: 296, area: { id: 3967, name: 'Thailand', code: 'THA', flag: null } },
+    'turkish cup': { code: 'TCUP', id: 206, area: { id: 3966, name: 'Turkey', code: 'TUR', flag: null } },
+    'ziraat turkiye kupasi': { code: 'TCUP', id: 206, area: { id: 3966, name: 'Turkey', code: 'TUR', flag: null } },
+    'egyptian premier league': { code: 'EGY', id: 233, area: { id: 3933, name: 'Egypt', code: 'EGY', flag: null } },
+    'botola pro': { code: 'MAR', id: 200, area: { id: 3951, name: 'Morocco', code: 'MAR', flag: null } },
+    'moroccan botola pro': { code: 'MAR', id: 200, area: { id: 3951, name: 'Morocco', code: 'MAR', flag: null } },
+    'uae pro league': { code: 'UAE', id: 302, area: { id: 3973, name: 'United Arab Emirates', code: 'UAE', flag: null } }
+};
+
+function fetchTsdbMatches(dateStr) {
+    // Janela de 2 dias UTC + filtro BRT depois, igual a ESPN.
+    const nextDay = new Date(`${dateStr}T12:00:00Z`);
+    nextDay.setUTCDate(nextDay.getUTCDate() + 1);
+    const dayList = [dateStr, nextDay.toISOString().slice(0, 10)];
+    const fetchDay = (oneDate) => new Promise((resolve) => {
+        const options = {
+            hostname: 'www.thesportsdb.com',
+            path: `/api/v1/json/123/eventsday.php?d=${oneDate}&s=Soccer`,
+            method: 'GET',
+            headers: { 'User-Agent': 'Mozilla/5.0', 'Accept': 'application/json' }
+        };
+        const req = https.request(options, (res) => {
+            let data = '';
+            res.on('data', (chunk) => { data += chunk; });
+            res.on('end', () => {
+                try {
+                    if (res.statusCode !== 200) {
+                        console.warn(`TheSportsDB ${oneDate}: status ${res.statusCode} — pulando.`);
+                        return resolve([]);
+                    }
+                    const json = JSON.parse(data);
+                    const events = (json && (json.events || json.results)) || [];
+                    const matches = events.map((event) => {
+                        const leagueName = event.strLeague || '';
+                        const known = TSDB_LEAGUES[leagueName.trim().toLowerCase()];
+                        const leagueId = Number(event.idLeague) || 0;
+                        const code = known ? known.code : `L${leagueId}`;
+                        const competitionId = known ? known.id : (900000 + leagueId);
+                        const emblem = event.strLeagueBadge || event.strHomeTeamBadge || event.strAwayTeamBadge || null;
+                        const areaBase = known ? known.area
+                            : { id: 9000 + leagueId, name: event.strCountry || leagueName, code: 'EXT', flag: null };
+                        const areaOut = { ...areaBase, flag: areaBase.flag || emblem };
+                        const ts = event.strTimestamp
+                            ? new Date(event.strTimestamp.endsWith('Z') ? event.strTimestamp : `${event.strTimestamp}Z`)
+                            : new Date(`${event.dateEvent}T${event.strTime || '00:00:00'}Z`);
+                        const statusText = String(event.strStatus || '').toLowerCase();
+                        const finished = statusText.includes('finished') || statusText === 'ft';
+                        const inPlay = !finished && statusText && !statusText.includes('not started') && statusText !== 'ns';
+                        const status = finished ? 'FINISHED' : inPlay ? 'IN_PLAY' : 'TIMED';
+                        const started = finished || inPlay;
+                        const homeGoals = started && event.intHomeScore != null ? Number(event.intHomeScore) : null;
+                        const awayGoals = started && event.intAwayScore != null ? Number(event.intAwayScore) : null;
+                        const seasonYear = event.strSeason ? Number(String(event.strSeason).slice(0, 4)) : Number(dateStr.slice(0, 4));
+                        const matchday = Number(event.intRound) || 1;
+                        const team = (id, name, badge) => ({
+                            id: Number(id) || null,
+                            name: name || null,
+                            shortName: name || null,
+                            tla: null,
+                            crest: badge || emblem
+                        });
+                        return {
+                            area: areaOut,
+                            competition: { id: competitionId, name: leagueName, code, type: 'LEAGUE', emblem },
+                            season: { id: seasonYear, startDate: `${seasonYear}-07-01`, endDate: `${seasonYear + 1}-05-31`, currentMatchday: matchday, winner: null },
+                            id: Number(event.idEvent) || event.idEvent,
+                            utcDate: ts.toISOString().replace(/\.000Z$/, 'Z'),
+                            status,
+                            matchday,
+                            stage: 'LEAGUE_STAGE',
+                            app_round: null,
+                            group: null,
+                            lastUpdated: new Date().toISOString().replace(/\.\d{3}Z$/, 'Z'),
+                            homeTeam: team(event.idHomeTeam, event.strHomeTeam, event.strHomeTeamBadge),
+                            awayTeam: team(event.idAwayTeam, event.strAwayTeam, event.strAwayTeamBadge),
+                            score: {
+                                winner: finished
+                                    ? (homeGoals > awayGoals ? 'HOME_TEAM' : awayGoals > homeGoals ? 'AWAY_TEAM' : 'DRAW')
+                                    : null,
+                                duration: 'REGULAR',
+                                fullTime: { home: homeGoals, away: awayGoals },
+                                halfTime: { home: null, away: null }
+                            },
+                            odds: { msg: 'Activate Odds-Package in User-Panel to retrieve odds.' },
+                            venue: event.strVenue || null,
+                            venueCity: null,
+                            referees: []
+                        };
+                    }).filter(m => m.homeTeam.name && m.awayTeam.name && m.utcDate && !isNaN(new Date(m.utcDate).getTime()));
+                    console.log(`  TheSportsDB ${oneDate}: ${matches.length} jogos`);
+                    resolve(matches);
+                } catch (e) {
+                    console.warn(`TheSportsDB ${oneDate}: erro ao ler resposta (${e.message}) — pulando.`);
+                    resolve([]);
+                }
+            });
+        });
+        req.on('error', (e) => {
+            console.warn(`TheSportsDB ${oneDate}: erro de rede (${e.message}) — pulando.`);
+            resolve([]);
+        });
+        req.end();
+    });
+    return Promise.all(dayList.map(fetchDay)).then(lists => {
+        const seen = new Set();
+        return lists.flat().filter(m => {
+            if (seen.has(m.id)) return false;
+            seen.add(m.id);
+            return true;
+        });
+    });
+}
+
 // Compatibilidade com o formato antigo do aplicativo (api-sports):
 // mantem os campos novos da football-data.org e adiciona fixture/league/teams/goals,
 // para o catalogo funcionar nas versoes novas e antigas do app.
@@ -436,12 +568,24 @@ async function updateSportsData() {
         const espnMatches = await fetchEspnMatches(dateStr);
         allMatches.push(...espnMatches);
 
-        const filteredMatches = allMatches.filter(match =>
+        let filteredMatches = allMatches.filter(match =>
             TARGET_COMPETITIONS.includes(match.competition.code) &&
             new Date(new Date(match.utcDate).getTime() - (3 * 60 * 60 * 1000)).toISOString().slice(0, 10) === dateStr
         );
 
         console.log(`Jogos encontrados hoje: ${filteredMatches.length}`);
+
+        // Reserva de recesso: se as fontes principais zerarem (ex.:
+        // 2026-12-24, vespera de Natal, ESPN sem nenhum jogo), busca
+        // jogos reais do dia no TheSportsDB antes de desistir.
+        if (filteredMatches.length === 0) {
+            console.log('Fontes principais com 0 jogos; tentando reserva TheSportsDB...');
+            const tsdbMatches = await fetchTsdbMatches(dateStr);
+            filteredMatches = tsdbMatches.filter(match =>
+                new Date(new Date(match.utcDate).getTime() - (3 * 60 * 60 * 1000)).toISOString().slice(0, 10) === dateStr
+            );
+            console.log(`Jogos da reserva hoje: ${filteredMatches.length}`);
+        }
 
         // Nunca subir catalogo vazio: sem jogos, falha sem escrever nada,
         // preservando o catalogo anterior em vez de deixar o app em branco.
@@ -565,6 +709,16 @@ async function updateSportsData() {
             }
             calendarMatches.sort((a, b) => new Date(a.utcDate) - new Date(b.utcDate));
             console.log(`Calendario gerado: ${calendarMatches.length} jogos em 7 dias.`);
+        }
+
+        // Jogos de hoje tambem entram no calendario (a reserva de
+        // recesso nao vem das fontes do calendario).
+        {
+            const calIds = new Set(calendarMatches.map(m => m.id));
+            for (const m of filteredMatches) {
+                if (!calIds.has(m.id)) calendarMatches.push(m);
+            }
+            calendarMatches.sort((a, b) => new Date(a.utcDate) - new Date(b.utcDate));
         }
 
         // Classificacao agregada por liga (a tela Classificacao le daqui;
