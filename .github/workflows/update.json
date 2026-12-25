@@ -296,45 +296,45 @@
   "JOGOS_ESPORTES": [
     {
       "area": {
-        "id": 13743,
+        "id": 13744,
         "name": "Thailand",
         "code": "EXT",
-        "flag": "https://r2.thesportsdb.com/images/media/league/badge/t67ge21797065517.png"
+        "flag": "https://r2.thesportsdb.com/images/media/league/badge/9or6j41644248130.png"
       },
       "competition": {
-        "id": 904743,
-        "name": "Thai Premier League",
-        "code": "L4743",
+        "id": 904744,
+        "name": "Thai League 2",
+        "code": "L4744",
         "type": "LEAGUE",
-        "emblem": "https://r2.thesportsdb.com/images/media/league/badge/t67ge21797065517.png"
+        "emblem": "https://r2.thesportsdb.com/images/media/league/badge/9or6j41644248130.png"
       },
       "season": {
         "id": 2026,
         "startDate": "2026-07-01",
         "endDate": "2027-05-31",
-        "currentMatchday": 14,
+        "currentMatchday": 17,
         "winner": null
       },
-      "id": 2544304,
-      "utcDate": "2026-12-24T11:00:00Z",
+      "id": 2547000,
+      "utcDate": "2026-12-25T12:00:00Z",
       "status": "TIMED",
-      "matchday": 14,
+      "matchday": 17,
       "stage": "LEAGUE_STAGE",
       "group": null,
-      "lastUpdated": "2026-12-24T04:53:39Z",
+      "lastUpdated": "2026-12-25T04:01:01Z",
       "homeTeam": {
-        "id": 152723,
-        "name": "Pattani",
-        "shortName": "Pattani",
+        "id": 139215,
+        "name": "Chainat Hornbill",
+        "shortName": "Chainat Hornbill",
         "tla": null,
-        "crest": "https://r2.thesportsdb.com/images/media/team/badge/ej9tgg1754281976.png"
+        "crest": "https://r2.thesportsdb.com/images/media/team/badge/7481ke1748657798.png"
       },
       "awayTeam": {
-        "id": 139209,
-        "name": "Chonburi",
-        "shortName": "Chonburi",
+        "id": 139233,
+        "name": "Police Tero",
+        "shortName": "Police Tero",
         "tla": null,
-        "crest": "https://r2.thesportsdb.com/images/media/team/badge/ik5ifa1748658144.png"
+        "crest": "https://r2.thesportsdb.com/images/media/team/badge/1y75s91582396479.png"
       },
       "score": {
         "winner": null,
@@ -367,30 +367,30 @@
       "odds": {
         "msg": "Activate Odds-Package in User-Panel to retrieve odds."
       },
-      "venue": "Rainbow Stadium",
+      "venue": "Khao Plong Stadium",
       "referees": [],
       "app_standings": {
         "filters": {
           "season": "2026"
         },
         "area": {
-          "id": 13743,
+          "id": 13744,
           "name": "Thailand",
           "code": "EXT",
-          "flag": "https://r2.thesportsdb.com/images/media/league/badge/t67ge21797065517.png"
+          "flag": "https://r2.thesportsdb.com/images/media/league/badge/9or6j41644248130.png"
         },
         "competition": {
-          "id": 904743,
-          "name": "Thai Premier League",
-          "code": "L4743",
+          "id": 904744,
+          "name": "Thai League 2",
+          "code": "L4744",
           "type": "LEAGUE",
-          "emblem": "https://r2.thesportsdb.com/images/media/league/badge/t67ge21797065517.png"
+          "emblem": "https://r2.thesportsdb.com/images/media/league/badge/9or6j41644248130.png"
         },
         "season": {
           "id": 2026,
           "startDate": "2026-07-01",
           "endDate": "2027-05-31",
-          "currentMatchday": 14,
+          "currentMatchday": 17,
           "winner": null
         },
         "standings": [
@@ -405,18 +405,18 @@
       "onde_assistir_br": [],
       "app_broadcast_br": [],
       "fixture": {
-        "id": 2544304,
+        "id": 2547000,
         "referee": "",
         "timezone": "UTC",
-        "date": "2026-12-24T11:00:00Z",
-        "timestamp": 1798110000,
+        "date": "2026-12-25T12:00:00Z",
+        "timestamp": 1798200000,
         "periods": {
           "first": null,
           "second": null
         },
         "venue": {
           "id": null,
-          "name": "Rainbow Stadium",
+          "name": "Khao Plong Stadium",
           "city": null
         },
         "status": {
@@ -427,26 +427,26 @@
         }
       },
       "league": {
-        "id": 904743,
-        "name": "Thai Premier League",
+        "id": 904744,
+        "name": "Thai League 2",
         "country": "Thailand",
-        "logo": "https://r2.thesportsdb.com/images/media/league/badge/t67ge21797065517.png",
-        "flag": "https://r2.thesportsdb.com/images/media/league/badge/t67ge21797065517.png",
+        "logo": "https://r2.thesportsdb.com/images/media/league/badge/9or6j41644248130.png",
+        "flag": "https://r2.thesportsdb.com/images/media/league/badge/9or6j41644248130.png",
         "season": 2026,
-        "round": "Regular Season - 14",
+        "round": "Regular Season - 17",
         "standings": true
       },
       "teams": {
         "home": {
-          "id": 152723,
-          "name": "Pattani",
-          "logo": "https://r2.thesportsdb.com/images/media/team/badge/ej9tgg1754281976.png",
+          "id": 139215,
+          "name": "Chainat Hornbill",
+          "logo": "https://r2.thesportsdb.com/images/media/team/badge/7481ke1748657798.png",
           "winner": null
         },
         "away": {
-          "id": 139209,
-          "name": "Chonburi",
-          "logo": "https://r2.thesportsdb.com/images/media/team/badge/ik5ifa1748658144.png",
+          "id": 139233,
+          "name": "Police Tero",
+          "logo": "https://r2.thesportsdb.com/images/media/team/badge/1y75s91582396479.png",
           "winner": null
         }
       },
@@ -457,45 +457,45 @@
     },
     {
       "area": {
-        "id": 3901,
-        "name": "Albania",
-        "code": "ALB",
-        "flag": "https://r2.thesportsdb.com/images/media/league/badge/torbg81711693424.png"
+        "id": 13828,
+        "name": "Tunisia",
+        "code": "EXT",
+        "flag": "https://r2.thesportsdb.com/images/media/league/badge/nafgck1791695405.png"
       },
       "competition": {
-        "id": 310,
-        "name": "Albanian Superliga",
-        "code": "ALB",
+        "id": 904828,
+        "name": "Tunisian Ligue 1",
+        "code": "L4828",
         "type": "LEAGUE",
-        "emblem": "https://r2.thesportsdb.com/images/media/league/badge/torbg81711693424.png"
+        "emblem": "https://r2.thesportsdb.com/images/media/league/badge/nafgck1791695405.png"
       },
       "season": {
         "id": 2026,
         "startDate": "2026-07-01",
         "endDate": "2027-05-31",
-        "currentMatchday": 18,
+        "currentMatchday": 12,
         "winner": null
       },
-      "id": 2533345,
-      "utcDate": "2026-12-24T17:30:00Z",
+      "id": 2553707,
+      "utcDate": "2026-12-25T13:00:00Z",
       "status": "TIMED",
-      "matchday": 18,
+      "matchday": 12,
       "stage": "LEAGUE_STAGE",
       "group": null,
-      "lastUpdated": "2026-12-24T04:53:39Z",
+      "lastUpdated": "2026-12-25T04:01:01Z",
       "homeTeam": {
-        "id": 134055,
-        "name": "Teuta Durrës",
-        "shortName": "Teuta Durrës",
+        "id": 139863,
+        "name": "CA Bizertin",
+        "shortName": "CA Bizertin",
         "tla": null,
-        "crest": "https://r2.thesportsdb.com/images/media/team/badge/6gnk601753811901.png"
+        "crest": "https://r2.thesportsdb.com/images/media/team/badge/wlof3v1589897978.png"
       },
       "awayTeam": {
-        "id": 140667,
-        "name": "Egnatia",
-        "shortName": "Egnatia",
+        "id": 156381,
+        "name": "Sakiet Eddaïer",
+        "shortName": "Sakiet Eddaïer",
         "tla": null,
-        "crest": "https://r2.thesportsdb.com/images/media/team/badge/4tufos1639086825.png"
+        "crest": "https://r2.thesportsdb.com/images/media/team/badge/r0o21i1791695547.png"
       },
       "score": {
         "winner": null,
@@ -528,30 +528,30 @@
       "odds": {
         "msg": "Activate Odds-Package in User-Panel to retrieve odds."
       },
-      "venue": "Stadiumi Niko Dovana",
+      "venue": "Stade du 15 Octobre",
       "referees": [],
       "app_standings": {
         "filters": {
           "season": "2026"
         },
         "area": {
-          "id": 3901,
-          "name": "Albania",
-          "code": "ALB",
-          "flag": "https://r2.thesportsdb.com/images/media/league/badge/torbg81711693424.png"
+          "id": 13828,
+          "name": "Tunisia",
+          "code": "EXT",
+          "flag": "https://r2.thesportsdb.com/images/media/league/badge/nafgck1791695405.png"
         },
         "competition": {
-          "id": 310,
-          "name": "Albanian Superliga",
-          "code": "ALB",
+          "id": 904828,
+          "name": "Tunisian Ligue 1",
+          "code": "L4828",
           "type": "LEAGUE",
-          "emblem": "https://r2.thesportsdb.com/images/media/league/badge/torbg81711693424.png"
+          "emblem": "https://r2.thesportsdb.com/images/media/league/badge/nafgck1791695405.png"
         },
         "season": {
           "id": 2026,
           "startDate": "2026-07-01",
           "endDate": "2027-05-31",
-          "currentMatchday": 18,
+          "currentMatchday": 12,
           "winner": null
         },
         "standings": [
@@ -563,25 +563,21 @@
           }
         ]
       },
-      "onde_assistir_br": [
-        "DAZN"
-      ],
-      "app_broadcast_br": [
-        "DAZN"
-      ],
+      "onde_assistir_br": [],
+      "app_broadcast_br": [],
       "fixture": {
-        "id": 2533345,
+        "id": 2553707,
         "referee": "",
         "timezone": "UTC",
-        "date": "2026-12-24T17:30:00Z",
-        "timestamp": 1798133400,
+        "date": "2026-12-25T13:00:00Z",
+        "timestamp": 1798203600,
         "periods": {
           "first": null,
           "second": null
         },
         "venue": {
           "id": null,
-          "name": "Stadiumi Niko Dovana",
+          "name": "Stade du 15 Octobre",
           "city": null
         },
         "status": {
@@ -592,26 +588,26 @@
         }
       },
       "league": {
-        "id": 310,
-        "name": "Albanian Superliga",
-        "country": "Albania",
-        "logo": "https://r2.thesportsdb.com/images/media/league/badge/torbg81711693424.png",
-        "flag": "https://r2.thesportsdb.com/images/media/league/badge/torbg81711693424.png",
+        "id": 904828,
+        "name": "Tunisian Ligue 1",
+        "country": "Tunisia",
+        "logo": "https://r2.thesportsdb.com/images/media/league/badge/nafgck1791695405.png",
+        "flag": "https://r2.thesportsdb.com/images/media/league/badge/nafgck1791695405.png",
         "season": 2026,
-        "round": "Regular Season - 18",
+        "round": "Regular Season - 12",
         "standings": true
       },
       "teams": {
         "home": {
-          "id": 134055,
-          "name": "Teuta Durrës",
-          "logo": "https://r2.thesportsdb.com/images/media/team/badge/6gnk601753811901.png",
+          "id": 139863,
+          "name": "CA Bizertin",
+          "logo": "https://r2.thesportsdb.com/images/media/team/badge/wlof3v1589897978.png",
           "winner": null
         },
         "away": {
-          "id": 140667,
-          "name": "Egnatia",
-          "logo": "https://r2.thesportsdb.com/images/media/team/badge/4tufos1639086825.png",
+          "id": 156381,
+          "name": "Sakiet Eddaïer",
+          "logo": "https://r2.thesportsdb.com/images/media/team/badge/r0o21i1791695547.png",
           "winner": null
         }
       },
@@ -622,45 +618,45 @@
     },
     {
       "area": {
-        "id": 3901,
-        "name": "Albania",
-        "code": "ALB",
-        "flag": "https://r2.thesportsdb.com/images/media/league/badge/torbg81711693424.png"
+        "id": 13974,
+        "name": "Ghana",
+        "code": "EXT",
+        "flag": "https://r2.thesportsdb.com/images/media/league/badge/fk51ll1691567032.png"
       },
       "competition": {
-        "id": 310,
-        "name": "Albanian Superliga",
-        "code": "ALB",
+        "id": 904974,
+        "name": "Ghanaian Premier League",
+        "code": "L4974",
         "type": "LEAGUE",
-        "emblem": "https://r2.thesportsdb.com/images/media/league/badge/torbg81711693424.png"
+        "emblem": "https://r2.thesportsdb.com/images/media/league/badge/fk51ll1691567032.png"
       },
       "season": {
         "id": 2026,
         "startDate": "2026-07-01",
         "endDate": "2027-05-31",
-        "currentMatchday": 18,
+        "currentMatchday": 16,
         "winner": null
       },
-      "id": 2533346,
-      "utcDate": "2026-12-24T17:30:00Z",
+      "id": 2547287,
+      "utcDate": "2026-12-25T15:00:00Z",
       "status": "TIMED",
-      "matchday": 18,
+      "matchday": 16,
       "stage": "LEAGUE_STAGE",
       "group": null,
-      "lastUpdated": "2026-12-24T04:53:39Z",
+      "lastUpdated": "2026-12-25T04:01:01Z",
       "homeTeam": {
-        "id": 140666,
-        "name": "Dinamo City",
-        "shortName": "Dinamo City",
+        "id": 156311,
+        "name": "Port City FC",
+        "shortName": "Port City FC",
         "tla": null,
-        "crest": "https://r2.thesportsdb.com/images/media/team/badge/mdqmna1743410388.png"
+        "crest": "https://r2.thesportsdb.com/images/media/team/badge/6ay3eg1784910803.png"
       },
       "awayTeam": {
-        "id": 134037,
-        "name": "Tirana",
-        "shortName": "Tirana",
+        "id": 153203,
+        "name": "Swedru All Blacks",
+        "shortName": "Swedru All Blacks",
         "tla": null,
-        "crest": "https://r2.thesportsdb.com/images/media/team/badge/lro9191753812144.png"
+        "crest": "https://r2.thesportsdb.com/images/media/team/badge/pocrul1758086842.png"
       },
       "score": {
         "winner": null,
@@ -693,30 +689,30 @@
       "odds": {
         "msg": "Activate Odds-Package in User-Panel to retrieve odds."
       },
-      "venue": "Elbasan Arena",
+      "venue": "Kukurantumi Ohene Park",
       "referees": [],
       "app_standings": {
         "filters": {
           "season": "2026"
         },
         "area": {
-          "id": 3901,
-          "name": "Albania",
-          "code": "ALB",
-          "flag": "https://r2.thesportsdb.com/images/media/league/badge/torbg81711693424.png"
+          "id": 13974,
+          "name": "Ghana",
+          "code": "EXT",
+          "flag": "https://r2.thesportsdb.com/images/media/league/badge/fk51ll1691567032.png"
         },
         "competition": {
-          "id": 310,
-          "name": "Albanian Superliga",
-          "code": "ALB",
+          "id": 904974,
+          "name": "Ghanaian Premier League",
+          "code": "L4974",
           "type": "LEAGUE",
-          "emblem": "https://r2.thesportsdb.com/images/media/league/badge/torbg81711693424.png"
+          "emblem": "https://r2.thesportsdb.com/images/media/league/badge/fk51ll1691567032.png"
         },
         "season": {
           "id": 2026,
           "startDate": "2026-07-01",
           "endDate": "2027-05-31",
-          "currentMatchday": 18,
+          "currentMatchday": 16,
           "winner": null
         },
         "standings": [
@@ -728,25 +724,21 @@
           }
         ]
       },
-      "onde_assistir_br": [
-        "DAZN"
-      ],
-      "app_broadcast_br": [
-        "DAZN"
-      ],
+      "onde_assistir_br": [],
+      "app_broadcast_br": [],
       "fixture": {
-        "id": 2533346,
+        "id": 2547287,
         "referee": "",
         "timezone": "UTC",
-        "date": "2026-12-24T17:30:00Z",
-        "timestamp": 1798133400,
+        "date": "2026-12-25T15:00:00Z",
+        "timestamp": 1798210800,
         "periods": {
           "first": null,
           "second": null
         },
         "venue": {
           "id": null,
-          "name": "Elbasan Arena",
+          "name": "Kukurantumi Ohene Park",
           "city": null
         },
         "status": {
@@ -757,26 +749,26 @@
         }
       },
       "league": {
-        "id": 310,
-        "name": "Albanian Superliga",
-        "country": "Albania",
-        "logo": "https://r2.thesportsdb.com/images/media/league/badge/torbg81711693424.png",
-        "flag": "https://r2.thesportsdb.com/images/media/league/badge/torbg81711693424.png",
+        "id": 904974,
+        "name": "Ghanaian Premier League",
+        "country": "Ghana",
+        "logo": "https://r2.thesportsdb.com/images/media/league/badge/fk51ll1691567032.png",
+        "flag": "https://r2.thesportsdb.com/images/media/league/badge/fk51ll1691567032.png",
         "season": 2026,
-        "round": "Regular Season - 18",
+        "round": "Regular Season - 16",
         "standings": true
       },
       "teams": {
         "home": {
-          "id": 140666,
-          "name": "Dinamo City",
-          "logo": "https://r2.thesportsdb.com/images/media/team/badge/mdqmna1743410388.png",
+          "id": 156311,
+          "name": "Port City FC",
+          "logo": "https://r2.thesportsdb.com/images/media/team/badge/6ay3eg1784910803.png",
           "winner": null
         },
         "away": {
-          "id": 134037,
-          "name": "Tirana",
-          "logo": "https://r2.thesportsdb.com/images/media/team/badge/lro9191753812144.png",
+          "id": 153203,
+          "name": "Swedru All Blacks",
+          "logo": "https://r2.thesportsdb.com/images/media/team/badge/pocrul1758086842.png",
           "winner": null
         }
       },
@@ -789,45 +781,45 @@
   "CALENDARIO_7_DIAS": [
     {
       "area": {
-        "id": 13743,
+        "id": 13744,
         "name": "Thailand",
         "code": "EXT",
-        "flag": "https://r2.thesportsdb.com/images/media/league/badge/t67ge21797065517.png"
+        "flag": "https://r2.thesportsdb.com/images/media/league/badge/9or6j41644248130.png"
       },
       "competition": {
-        "id": 904743,
-        "name": "Thai Premier League",
-        "code": "L4743",
+        "id": 904744,
+        "name": "Thai League 2",
+        "code": "L4744",
         "type": "LEAGUE",
-        "emblem": "https://r2.thesportsdb.com/images/media/league/badge/t67ge21797065517.png"
+        "emblem": "https://r2.thesportsdb.com/images/media/league/badge/9or6j41644248130.png"
       },
       "season": {
         "id": 2026,
         "startDate": "2026-07-01",
         "endDate": "2027-05-31",
-        "currentMatchday": 14,
+        "currentMatchday": 17,
         "winner": null
       },
-      "id": 2544304,
-      "utcDate": "2026-12-24T11:00:00Z",
+      "id": 2547000,
+      "utcDate": "2026-12-25T12:00:00Z",
       "status": "TIMED",
-      "matchday": 14,
+      "matchday": 17,
       "stage": "LEAGUE_STAGE",
       "group": null,
-      "lastUpdated": "2026-12-24T04:53:39Z",
+      "lastUpdated": "2026-12-25T04:01:01Z",
       "homeTeam": {
-        "id": 152723,
-        "name": "Pattani",
-        "shortName": "Pattani",
+        "id": 139215,
+        "name": "Chainat Hornbill",
+        "shortName": "Chainat Hornbill",
         "tla": null,
-        "crest": "https://r2.thesportsdb.com/images/media/team/badge/ej9tgg1754281976.png"
+        "crest": "https://r2.thesportsdb.com/images/media/team/badge/7481ke1748657798.png"
       },
       "awayTeam": {
-        "id": 139209,
-        "name": "Chonburi",
-        "shortName": "Chonburi",
+        "id": 139233,
+        "name": "Police Tero",
+        "shortName": "Police Tero",
         "tla": null,
-        "crest": "https://r2.thesportsdb.com/images/media/team/badge/ik5ifa1748658144.png"
+        "crest": "https://r2.thesportsdb.com/images/media/team/badge/1y75s91582396479.png"
       },
       "score": {
         "winner": null,
@@ -860,30 +852,30 @@
       "odds": {
         "msg": "Activate Odds-Package in User-Panel to retrieve odds."
       },
-      "venue": "Rainbow Stadium",
+      "venue": "Khao Plong Stadium",
       "referees": [],
       "app_standings": {
         "filters": {
           "season": "2026"
         },
         "area": {
-          "id": 13743,
+          "id": 13744,
           "name": "Thailand",
           "code": "EXT",
-          "flag": "https://r2.thesportsdb.com/images/media/league/badge/t67ge21797065517.png"
+          "flag": "https://r2.thesportsdb.com/images/media/league/badge/9or6j41644248130.png"
         },
         "competition": {
-          "id": 904743,
-          "name": "Thai Premier League",
-          "code": "L4743",
+          "id": 904744,
+          "name": "Thai League 2",
+          "code": "L4744",
           "type": "LEAGUE",
-          "emblem": "https://r2.thesportsdb.com/images/media/league/badge/t67ge21797065517.png"
+          "emblem": "https://r2.thesportsdb.com/images/media/league/badge/9or6j41644248130.png"
         },
         "season": {
           "id": 2026,
           "startDate": "2026-07-01",
           "endDate": "2027-05-31",
-          "currentMatchday": 14,
+          "currentMatchday": 17,
           "winner": null
         },
         "standings": [
@@ -898,18 +890,18 @@
       "onde_assistir_br": [],
       "app_broadcast_br": [],
       "fixture": {
-        "id": 2544304,
+        "id": 2547000,
         "referee": "",
         "timezone": "UTC",
-        "date": "2026-12-24T11:00:00Z",
-        "timestamp": 1798110000,
+        "date": "2026-12-25T12:00:00Z",
+        "timestamp": 1798200000,
         "periods": {
           "first": null,
           "second": null
         },
         "venue": {
           "id": null,
-          "name": "Rainbow Stadium",
+          "name": "Khao Plong Stadium",
           "city": null
         },
         "status": {
@@ -920,26 +912,26 @@
         }
       },
       "league": {
-        "id": 904743,
-        "name": "Thai Premier League",
+        "id": 904744,
+        "name": "Thai League 2",
         "country": "Thailand",
-        "logo": "https://r2.thesportsdb.com/images/media/league/badge/t67ge21797065517.png",
-        "flag": "https://r2.thesportsdb.com/images/media/league/badge/t67ge21797065517.png",
+        "logo": "https://r2.thesportsdb.com/images/media/league/badge/9or6j41644248130.png",
+        "flag": "https://r2.thesportsdb.com/images/media/league/badge/9or6j41644248130.png",
         "season": 2026,
-        "round": "Regular Season - 14",
+        "round": "Regular Season - 17",
         "standings": true
       },
       "teams": {
         "home": {
-          "id": 152723,
-          "name": "Pattani",
-          "logo": "https://r2.thesportsdb.com/images/media/team/badge/ej9tgg1754281976.png",
+          "id": 139215,
+          "name": "Chainat Hornbill",
+          "logo": "https://r2.thesportsdb.com/images/media/team/badge/7481ke1748657798.png",
           "winner": null
         },
         "away": {
-          "id": 139209,
-          "name": "Chonburi",
-          "logo": "https://r2.thesportsdb.com/images/media/team/badge/ik5ifa1748658144.png",
+          "id": 139233,
+          "name": "Police Tero",
+          "logo": "https://r2.thesportsdb.com/images/media/team/badge/1y75s91582396479.png",
           "winner": null
         }
       },
@@ -950,45 +942,45 @@
     },
     {
       "area": {
-        "id": 3901,
-        "name": "Albania",
-        "code": "ALB",
-        "flag": "https://r2.thesportsdb.com/images/media/league/badge/torbg81711693424.png"
+        "id": 13828,
+        "name": "Tunisia",
+        "code": "EXT",
+        "flag": "https://r2.thesportsdb.com/images/media/league/badge/nafgck1791695405.png"
       },
       "competition": {
-        "id": 310,
-        "name": "Albanian Superliga",
-        "code": "ALB",
+        "id": 904828,
+        "name": "Tunisian Ligue 1",
+        "code": "L4828",
         "type": "LEAGUE",
-        "emblem": "https://r2.thesportsdb.com/images/media/league/badge/torbg81711693424.png"
+        "emblem": "https://r2.thesportsdb.com/images/media/league/badge/nafgck1791695405.png"
       },
       "season": {
         "id": 2026,
         "startDate": "2026-07-01",
         "endDate": "2027-05-31",
-        "currentMatchday": 18,
+        "currentMatchday": 12,
         "winner": null
       },
-      "id": 2533345,
-      "utcDate": "2026-12-24T17:30:00Z",
+      "id": 2553707,
+      "utcDate": "2026-12-25T13:00:00Z",
       "status": "TIMED",
-      "matchday": 18,
+      "matchday": 12,
       "stage": "LEAGUE_STAGE",
       "group": null,
-      "lastUpdated": "2026-12-24T04:53:39Z",
+      "lastUpdated": "2026-12-25T04:01:01Z",
       "homeTeam": {
-        "id": 134055,
-        "name": "Teuta Durrës",
-        "shortName": "Teuta Durrës",
+        "id": 139863,
+        "name": "CA Bizertin",
+        "shortName": "CA Bizertin",
         "tla": null,
-        "crest": "https://r2.thesportsdb.com/images/media/team/badge/6gnk601753811901.png"
+        "crest": "https://r2.thesportsdb.com/images/media/team/badge/wlof3v1589897978.png"
       },
       "awayTeam": {
-        "id": 140667,
-        "name": "Egnatia",
-        "shortName": "Egnatia",
+        "id": 156381,
+        "name": "Sakiet Eddaïer",
+        "shortName": "Sakiet Eddaïer",
         "tla": null,
-        "crest": "https://r2.thesportsdb.com/images/media/team/badge/4tufos1639086825.png"
+        "crest": "https://r2.thesportsdb.com/images/media/team/badge/r0o21i1791695547.png"
       },
       "score": {
         "winner": null,
@@ -1021,30 +1013,30 @@
       "odds": {
         "msg": "Activate Odds-Package in User-Panel to retrieve odds."
       },
-      "venue": "Stadiumi Niko Dovana",
+      "venue": "Stade du 15 Octobre",
       "referees": [],
       "app_standings": {
         "filters": {
           "season": "2026"
         },
         "area": {
-          "id": 3901,
-          "name": "Albania",
-          "code": "ALB",
-          "flag": "https://r2.thesportsdb.com/images/media/league/badge/torbg81711693424.png"
+          "id": 13828,
+          "name": "Tunisia",
+          "code": "EXT",
+          "flag": "https://r2.thesportsdb.com/images/media/league/badge/nafgck1791695405.png"
         },
         "competition": {
-          "id": 310,
-          "name": "Albanian Superliga",
-          "code": "ALB",
+          "id": 904828,
+          "name": "Tunisian Ligue 1",
+          "code": "L4828",
           "type": "LEAGUE",
-          "emblem": "https://r2.thesportsdb.com/images/media/league/badge/torbg81711693424.png"
+          "emblem": "https://r2.thesportsdb.com/images/media/league/badge/nafgck1791695405.png"
         },
         "season": {
           "id": 2026,
           "startDate": "2026-07-01",
           "endDate": "2027-05-31",
-          "currentMatchday": 18,
+          "currentMatchday": 12,
           "winner": null
         },
         "standings": [
@@ -1056,25 +1048,21 @@
           }
         ]
       },
-      "onde_assistir_br": [
-        "DAZN"
-      ],
-      "app_broadcast_br": [
-        "DAZN"
-      ],
+      "onde_assistir_br": [],
+      "app_broadcast_br": [],
       "fixture": {
-        "id": 2533345,
+        "id": 2553707,
         "referee": "",
         "timezone": "UTC",
-        "date": "2026-12-24T17:30:00Z",
-        "timestamp": 1798133400,
+        "date": "2026-12-25T13:00:00Z",
+        "timestamp": 1798203600,
         "periods": {
           "first": null,
           "second": null
         },
         "venue": {
           "id": null,
-          "name": "Stadiumi Niko Dovana",
+          "name": "Stade du 15 Octobre",
           "city": null
         },
         "status": {
@@ -1085,26 +1073,26 @@
         }
       },
       "league": {
-        "id": 310,
-        "name": "Albanian Superliga",
-        "country": "Albania",
-        "logo": "https://r2.thesportsdb.com/images/media/league/badge/torbg81711693424.png",
-        "flag": "https://r2.thesportsdb.com/images/media/league/badge/torbg81711693424.png",
+        "id": 904828,
+        "name": "Tunisian Ligue 1",
+        "country": "Tunisia",
+        "logo": "https://r2.thesportsdb.com/images/media/league/badge/nafgck1791695405.png",
+        "flag": "https://r2.thesportsdb.com/images/media/league/badge/nafgck1791695405.png",
         "season": 2026,
-        "round": "Regular Season - 18",
+        "round": "Regular Season - 12",
         "standings": true
       },
       "teams": {
         "home": {
-          "id": 134055,
-          "name": "Teuta Durrës",
-          "logo": "https://r2.thesportsdb.com/images/media/team/badge/6gnk601753811901.png",
+          "id": 139863,
+          "name": "CA Bizertin",
+          "logo": "https://r2.thesportsdb.com/images/media/team/badge/wlof3v1589897978.png",
           "winner": null
         },
         "away": {
-          "id": 140667,
-          "name": "Egnatia",
-          "logo": "https://r2.thesportsdb.com/images/media/team/badge/4tufos1639086825.png",
+          "id": 156381,
+          "name": "Sakiet Eddaïer",
+          "logo": "https://r2.thesportsdb.com/images/media/team/badge/r0o21i1791695547.png",
           "winner": null
         }
       },
@@ -1115,45 +1103,45 @@
     },
     {
       "area": {
-        "id": 3901,
-        "name": "Albania",
-        "code": "ALB",
-        "flag": "https://r2.thesportsdb.com/images/media/league/badge/torbg81711693424.png"
+        "id": 13974,
+        "name": "Ghana",
+        "code": "EXT",
+        "flag": "https://r2.thesportsdb.com/images/media/league/badge/fk51ll1691567032.png"
       },
       "competition": {
-        "id": 310,
-        "name": "Albanian Superliga",
-        "code": "ALB",
+        "id": 904974,
+        "name": "Ghanaian Premier League",
+        "code": "L4974",
         "type": "LEAGUE",
-        "emblem": "https://r2.thesportsdb.com/images/media/league/badge/torbg81711693424.png"
+        "emblem": "https://r2.thesportsdb.com/images/media/league/badge/fk51ll1691567032.png"
       },
       "season": {
         "id": 2026,
         "startDate": "2026-07-01",
         "endDate": "2027-05-31",
-        "currentMatchday": 18,
+        "currentMatchday": 16,
         "winner": null
       },
-      "id": 2533346,
-      "utcDate": "2026-12-24T17:30:00Z",
+      "id": 2547287,
+      "utcDate": "2026-12-25T15:00:00Z",
       "status": "TIMED",
-      "matchday": 18,
+      "matchday": 16,
       "stage": "LEAGUE_STAGE",
       "group": null,
-      "lastUpdated": "2026-12-24T04:53:39Z",
+      "lastUpdated": "2026-12-25T04:01:01Z",
       "homeTeam": {
-        "id": 140666,
-        "name": "Dinamo City",
-        "shortName": "Dinamo City",
+        "id": 156311,
+        "name": "Port City FC",
+        "shortName": "Port City FC",
         "tla": null,
-        "crest": "https://r2.thesportsdb.com/images/media/team/badge/mdqmna1743410388.png"
+        "crest": "https://r2.thesportsdb.com/images/media/team/badge/6ay3eg1784910803.png"
       },
       "awayTeam": {
-        "id": 134037,
-        "name": "Tirana",
-        "shortName": "Tirana",
+        "id": 153203,
+        "name": "Swedru All Blacks",
+        "shortName": "Swedru All Blacks",
         "tla": null,
-        "crest": "https://r2.thesportsdb.com/images/media/team/badge/lro9191753812144.png"
+        "crest": "https://r2.thesportsdb.com/images/media/team/badge/pocrul1758086842.png"
       },
       "score": {
         "winner": null,
@@ -1186,30 +1174,30 @@
       "odds": {
         "msg": "Activate Odds-Package in User-Panel to retrieve odds."
       },
-      "venue": "Elbasan Arena",
+      "venue": "Kukurantumi Ohene Park",
       "referees": [],
       "app_standings": {
         "filters": {
           "season": "2026"
         },
         "area": {
-          "id": 3901,
-          "name": "Albania",
-          "code": "ALB",
-          "flag": "https://r2.thesportsdb.com/images/media/league/badge/torbg81711693424.png"
+          "id": 13974,
+          "name": "Ghana",
+          "code": "EXT",
+          "flag": "https://r2.thesportsdb.com/images/media/league/badge/fk51ll1691567032.png"
         },
         "competition": {
-          "id": 310,
-          "name": "Albanian Superliga",
-          "code": "ALB",
+          "id": 904974,
+          "name": "Ghanaian Premier League",
+          "code": "L4974",
           "type": "LEAGUE",
-          "emblem": "https://r2.thesportsdb.com/images/media/league/badge/torbg81711693424.png"
+          "emblem": "https://r2.thesportsdb.com/images/media/league/badge/fk51ll1691567032.png"
         },
         "season": {
           "id": 2026,
           "startDate": "2026-07-01",
           "endDate": "2027-05-31",
-          "currentMatchday": 18,
+          "currentMatchday": 16,
           "winner": null
         },
         "standings": [
@@ -1221,25 +1209,21 @@
           }
         ]
       },
-      "onde_assistir_br": [
-        "DAZN"
-      ],
-      "app_broadcast_br": [
-        "DAZN"
-      ],
+      "onde_assistir_br": [],
+      "app_broadcast_br": [],
       "fixture": {
-        "id": 2533346,
+        "id": 2547287,
         "referee": "",
         "timezone": "UTC",
-        "date": "2026-12-24T17:30:00Z",
-        "timestamp": 1798133400,
+        "date": "2026-12-25T15:00:00Z",
+        "timestamp": 1798210800,
         "periods": {
           "first": null,
           "second": null
         },
         "venue": {
           "id": null,
-          "name": "Elbasan Arena",
+          "name": "Kukurantumi Ohene Park",
           "city": null
         },
         "status": {
@@ -1250,26 +1234,26 @@
         }
       },
       "league": {
-        "id": 310,
-        "name": "Albanian Superliga",
-        "country": "Albania",
-        "logo": "https://r2.thesportsdb.com/images/media/league/badge/torbg81711693424.png",
-        "flag": "https://r2.thesportsdb.com/images/media/league/badge/torbg81711693424.png",
+        "id": 904974,
+        "name": "Ghanaian Premier League",
+        "country": "Ghana",
+        "logo": "https://r2.thesportsdb.com/images/media/league/badge/fk51ll1691567032.png",
+        "flag": "https://r2.thesportsdb.com/images/media/league/badge/fk51ll1691567032.png",
         "season": 2026,
-        "round": "Regular Season - 18",
+        "round": "Regular Season - 16",
         "standings": true
       },
       "teams": {
         "home": {
-          "id": 140666,
-          "name": "Dinamo City",
-          "logo": "https://r2.thesportsdb.com/images/media/team/badge/mdqmna1743410388.png",
+          "id": 156311,
+          "name": "Port City FC",
+          "logo": "https://r2.thesportsdb.com/images/media/team/badge/6ay3eg1784910803.png",
           "winner": null
         },
         "away": {
-          "id": 134037,
-          "name": "Tirana",
-          "logo": "https://r2.thesportsdb.com/images/media/team/badge/lro9191753812144.png",
+          "id": 153203,
+          "name": "Swedru All Blacks",
+          "logo": "https://r2.thesportsdb.com/images/media/team/badge/pocrul1758086842.png",
           "winner": null
         }
       },
@@ -1296,7 +1280,7 @@
         "id": 2502,
         "startDate": "2026-08-21",
         "endDate": "2027-05-30",
-        "currentMatchday": 16,
+        "currentMatchday": 17,
         "winner": null
       },
       "id": 560702,
@@ -1305,7 +1289,7 @@
       "matchday": 17,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-24T00:20:28Z",
+      "lastUpdated": "2026-12-25T00:20:30Z",
       "homeTeam": {
         "id": 58,
         "name": "Aston Villa FC",
@@ -1373,7 +1357,7 @@
           "id": 2502,
           "startDate": "2026-08-21",
           "endDate": "2027-05-30",
-          "currentMatchday": 16,
+          "currentMatchday": 17,
           "winner": null
         },
         "standings": [
@@ -3089,7 +3073,7 @@
         "id": 2502,
         "startDate": "2026-08-21",
         "endDate": "2027-05-30",
-        "currentMatchday": 16,
+        "currentMatchday": 17,
         "winner": null
       },
       "id": 560705,
@@ -3098,7 +3082,7 @@
       "matchday": 17,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-24T00:20:28Z",
+      "lastUpdated": "2026-12-25T00:20:30Z",
       "homeTeam": {
         "id": 62,
         "name": "Everton FC",
@@ -3166,7 +3150,7 @@
           "id": 2502,
           "startDate": "2026-08-21",
           "endDate": "2027-05-30",
-          "currentMatchday": 16,
+          "currentMatchday": 17,
           "winner": null
         },
         "standings": [
@@ -3636,7 +3620,7 @@
         "id": 2502,
         "startDate": "2026-08-21",
         "endDate": "2027-05-30",
-        "currentMatchday": 16,
+        "currentMatchday": 17,
         "winner": null
       },
       "id": 560708,
@@ -3645,7 +3629,7 @@
       "matchday": 17,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-24T00:20:28Z",
+      "lastUpdated": "2026-12-25T00:20:30Z",
       "homeTeam": {
         "id": 63,
         "name": "Fulham FC",
@@ -3713,7 +3697,7 @@
           "id": 2502,
           "startDate": "2026-08-21",
           "endDate": "2027-05-30",
-          "currentMatchday": 16,
+          "currentMatchday": 17,
           "winner": null
         },
         "standings": [
@@ -4183,7 +4167,7 @@
         "id": 2502,
         "startDate": "2026-08-21",
         "endDate": "2027-05-30",
-        "currentMatchday": 16,
+        "currentMatchday": 17,
         "winner": null
       },
       "id": 560709,
@@ -4192,7 +4176,7 @@
       "matchday": 17,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-24T00:20:28Z",
+      "lastUpdated": "2026-12-25T00:20:30Z",
       "homeTeam": {
         "id": 73,
         "name": "Tottenham Hotspur FC",
@@ -4260,7 +4244,7 @@
           "id": 2502,
           "startDate": "2026-08-21",
           "endDate": "2027-05-30",
-          "currentMatchday": 16,
+          "currentMatchday": 17,
           "winner": null
         },
         "standings": [
@@ -4730,7 +4714,7 @@
         "id": 2502,
         "startDate": "2026-08-21",
         "endDate": "2027-05-30",
-        "currentMatchday": 16,
+        "currentMatchday": 17,
         "winner": null
       },
       "id": 560711,
@@ -4739,7 +4723,7 @@
       "matchday": 17,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-24T00:20:28Z",
+      "lastUpdated": "2026-12-25T00:20:30Z",
       "homeTeam": {
         "id": 349,
         "name": "Ipswich Town FC",
@@ -4807,7 +4791,7 @@
           "id": 2502,
           "startDate": "2026-08-21",
           "endDate": "2027-05-30",
-          "currentMatchday": 16,
+          "currentMatchday": 17,
           "winner": null
         },
         "standings": [
@@ -11516,7 +11500,7 @@
       "matchday": 6,
       "stage": "LEAGUE_STAGE",
       "group": null,
-      "lastUpdated": "2026-12-24T04:55:04Z",
+      "lastUpdated": "2026-12-25T04:02:27Z",
       "homeTeam": {
         "id": 265,
         "name": "Dunfermline Athletic",
@@ -11677,7 +11661,7 @@
       "matchday": 6,
       "stage": "LEAGUE_STAGE",
       "group": null,
-      "lastUpdated": "2026-12-24T04:55:04Z",
+      "lastUpdated": "2026-12-25T04:02:27Z",
       "homeTeam": {
         "id": 259,
         "name": "Livingston",
@@ -11838,7 +11822,7 @@
       "matchday": 6,
       "stage": "LEAGUE_STAGE",
       "group": null,
-      "lastUpdated": "2026-12-24T04:55:04Z",
+      "lastUpdated": "2026-12-25T04:02:27Z",
       "homeTeam": {
         "id": 247,
         "name": "Partick Thistle",
@@ -11999,7 +11983,7 @@
       "matchday": 6,
       "stage": "LEAGUE_STAGE",
       "group": null,
-      "lastUpdated": "2026-12-24T04:55:04Z",
+      "lastUpdated": "2026-12-25T04:02:29Z",
       "homeTeam": {
         "id": 4055,
         "name": "US Avellino",
@@ -12155,7 +12139,7 @@
         "id": 2502,
         "startDate": "2026-08-21",
         "endDate": "2027-05-30",
-        "currentMatchday": 16,
+        "currentMatchday": 17,
         "winner": null
       },
       "id": 560710,
@@ -12164,7 +12148,7 @@
       "matchday": 17,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-24T00:20:28Z",
+      "lastUpdated": "2026-12-25T00:20:30Z",
       "homeTeam": {
         "id": 322,
         "name": "Hull City AFC",
@@ -12232,7 +12216,7 @@
           "id": 2502,
           "startDate": "2026-08-21",
           "endDate": "2027-05-30",
-          "currentMatchday": 16,
+          "currentMatchday": 17,
           "winner": null
         },
         "standings": [
@@ -12702,7 +12686,7 @@
         "id": 2502,
         "startDate": "2026-08-21",
         "endDate": "2027-05-30",
-        "currentMatchday": 16,
+        "currentMatchday": 17,
         "winner": null
       },
       "id": 560707,
@@ -12711,7 +12695,7 @@
       "matchday": 17,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-24T00:20:28Z",
+      "lastUpdated": "2026-12-25T00:20:30Z",
       "homeTeam": {
         "id": 67,
         "name": "Newcastle United FC",
@@ -12779,7 +12763,7 @@
           "id": 2502,
           "startDate": "2026-08-21",
           "endDate": "2027-05-30",
-          "currentMatchday": 16,
+          "currentMatchday": 17,
           "winner": null
         },
         "standings": [
@@ -13258,7 +13242,7 @@
       "matchday": 6,
       "stage": "LEAGUE_STAGE",
       "group": null,
-      "lastUpdated": "2026-12-24T04:55:04Z",
+      "lastUpdated": "2026-12-25T04:02:29Z",
       "homeTeam": {
         "id": 2573,
         "name": "Modena",
@@ -13414,7 +13398,7 @@
         "id": 2502,
         "startDate": "2026-08-21",
         "endDate": "2027-05-30",
-        "currentMatchday": 16,
+        "currentMatchday": 17,
         "winner": null
       },
       "id": 560706,
@@ -13423,7 +13407,7 @@
       "matchday": 17,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-24T00:20:28Z",
+      "lastUpdated": "2026-12-25T00:20:30Z",
       "homeTeam": {
         "id": 1076,
         "name": "Coventry City FC",
@@ -13491,7 +13475,7 @@
           "id": 2502,
           "startDate": "2026-08-21",
           "endDate": "2027-05-30",
-          "currentMatchday": 16,
+          "currentMatchday": 17,
           "winner": null
         },
         "standings": [
@@ -13970,7 +13954,7 @@
       "matchday": 6,
       "stage": "LEAGUE_STAGE",
       "group": null,
-      "lastUpdated": "2026-12-24T04:55:04Z",
+      "lastUpdated": "2026-12-25T04:02:29Z",
       "homeTeam": {
         "id": 3345,
         "name": "Arezzo",
@@ -14135,7 +14119,7 @@
       "matchday": 6,
       "stage": "LEAGUE_STAGE",
       "group": null,
-      "lastUpdated": "2026-12-24T04:55:04Z",
+      "lastUpdated": "2026-12-25T04:02:29Z",
       "homeTeam": {
         "id": 3257,
         "name": "Catanzaro",
@@ -14300,7 +14284,7 @@
       "matchday": 6,
       "stage": "LEAGUE_STAGE",
       "group": null,
-      "lastUpdated": "2026-12-24T04:55:04Z",
+      "lastUpdated": "2026-12-25T04:02:29Z",
       "homeTeam": {
         "id": 4050,
         "name": "Cremonese",
@@ -14465,7 +14449,7 @@
       "matchday": 6,
       "stage": "LEAGUE_STAGE",
       "group": null,
-      "lastUpdated": "2026-12-24T04:55:04Z",
+      "lastUpdated": "2026-12-25T04:02:29Z",
       "homeTeam": {
         "id": 3991,
         "name": "Mantova",
@@ -14630,7 +14614,7 @@
       "matchday": 6,
       "stage": "LEAGUE_STAGE",
       "group": null,
-      "lastUpdated": "2026-12-24T04:55:04Z",
+      "lastUpdated": "2026-12-25T04:02:29Z",
       "homeTeam": {
         "id": 11139,
         "name": "Sudtirol",
@@ -14795,7 +14779,7 @@
       "matchday": 6,
       "stage": "LEAGUE_STAGE",
       "group": null,
-      "lastUpdated": "2026-12-24T04:55:04Z",
+      "lastUpdated": "2026-12-25T04:02:29Z",
       "homeTeam": {
         "id": 11137,
         "name": "Virtus Entella",
@@ -14960,7 +14944,7 @@
       "matchday": 16,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-24T00:20:28Z",
+      "lastUpdated": "2026-12-25T00:20:30Z",
       "homeTeam": {
         "id": 5530,
         "name": "CD Santa Clara",
@@ -15469,7 +15453,7 @@
       "matchday": 6,
       "stage": "LEAGUE_STAGE",
       "group": null,
-      "lastUpdated": "2026-12-24T04:55:04Z",
+      "lastUpdated": "2026-12-25T04:02:29Z",
       "homeTeam": {
         "id": 3337,
         "name": "Cesena",
@@ -15625,7 +15609,7 @@
         "id": 2502,
         "startDate": "2026-08-21",
         "endDate": "2027-05-30",
-        "currentMatchday": 16,
+        "currentMatchday": 17,
         "winner": null
       },
       "id": 560703,
@@ -15634,7 +15618,7 @@
       "matchday": 17,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-24T00:20:28Z",
+      "lastUpdated": "2026-12-25T00:20:30Z",
       "homeTeam": {
         "id": 66,
         "name": "Manchester United FC",
@@ -15702,7 +15686,7 @@
           "id": 2502,
           "startDate": "2026-08-21",
           "endDate": "2027-05-30",
-          "currentMatchday": 16,
+          "currentMatchday": 17,
           "winner": null
         },
         "standings": [
@@ -16181,7 +16165,7 @@
       "matchday": 6,
       "stage": "LEAGUE_STAGE",
       "group": null,
-      "lastUpdated": "2026-12-24T04:55:04Z",
+      "lastUpdated": "2026-12-25T04:02:29Z",
       "homeTeam": {
         "id": 2734,
         "name": "Sampdoria",
@@ -16337,7 +16321,7 @@
         "id": 2502,
         "startDate": "2026-08-21",
         "endDate": "2027-05-30",
-        "currentMatchday": 16,
+        "currentMatchday": 17,
         "winner": null
       },
       "id": 560704,
@@ -16346,7 +16330,7 @@
       "matchday": 17,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-24T00:20:28Z",
+      "lastUpdated": "2026-12-25T00:20:30Z",
       "homeTeam": {
         "id": 354,
         "name": "Crystal Palace FC",
@@ -16414,7 +16398,7 @@
           "id": 2502,
           "startDate": "2026-08-21",
           "endDate": "2027-05-30",
-          "currentMatchday": 16,
+          "currentMatchday": 17,
           "winner": null
         },
         "standings": [
@@ -16893,7 +16877,7 @@
       "matchday": 16,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-24T00:20:28Z",
+      "lastUpdated": "2026-12-25T00:20:30Z",
       "homeTeam": {
         "id": 5575,
         "name": "CS Marítimo",
@@ -17402,7 +17386,7 @@
       "matchday": 16,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-24T00:20:28Z",
+      "lastUpdated": "2026-12-25T00:20:30Z",
       "homeTeam": {
         "id": 5533,
         "name": "Gil Vicente FC",
@@ -17911,7 +17895,7 @@
       "matchday": 16,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-24T00:20:28Z",
+      "lastUpdated": "2026-12-25T00:20:30Z",
       "homeTeam": {
         "id": 503,
         "name": "FC Porto",
@@ -19043,7 +19027,7 @@
       "matchday": 16,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-24T00:20:28Z",
+      "lastUpdated": "2026-12-25T00:20:30Z",
       "homeTeam": {
         "id": 6618,
         "name": "Casa Pia AC",
@@ -19543,7 +19527,7 @@
         "id": 2502,
         "startDate": "2026-08-21",
         "endDate": "2027-05-30",
-        "currentMatchday": 16,
+        "currentMatchday": 17,
         "winner": null
       },
       "id": 560716,
@@ -19552,7 +19536,7 @@
       "matchday": 18,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-24T00:20:28Z",
+      "lastUpdated": "2026-12-25T00:20:30Z",
       "homeTeam": {
         "id": 322,
         "name": "Hull City AFC",
@@ -19620,7 +19604,7 @@
           "id": 2502,
           "startDate": "2026-08-21",
           "endDate": "2027-05-30",
-          "currentMatchday": 16,
+          "currentMatchday": 17,
           "winner": null
         },
         "standings": [
@@ -20090,7 +20074,7 @@
         "id": 2502,
         "startDate": "2026-08-21",
         "endDate": "2027-05-30",
-        "currentMatchday": 16,
+        "currentMatchday": 17,
         "winner": null
       },
       "id": 560719,
@@ -20099,7 +20083,7 @@
       "matchday": 18,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-24T00:20:28Z",
+      "lastUpdated": "2026-12-25T00:20:30Z",
       "homeTeam": {
         "id": 73,
         "name": "Tottenham Hotspur FC",
@@ -20167,7 +20151,7 @@
           "id": 2502,
           "startDate": "2026-08-21",
           "endDate": "2027-05-30",
-          "currentMatchday": 16,
+          "currentMatchday": 17,
           "winner": null
         },
         "standings": [
@@ -26867,7 +26851,7 @@
         "id": 2502,
         "startDate": "2026-08-21",
         "endDate": "2027-05-30",
-        "currentMatchday": 16,
+        "currentMatchday": 17,
         "winner": null
       },
       "id": 560720,
@@ -26876,7 +26860,7 @@
       "matchday": 18,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-24T00:20:28Z",
+      "lastUpdated": "2026-12-25T00:20:30Z",
       "homeTeam": {
         "id": 62,
         "name": "Everton FC",
@@ -26944,7 +26928,7 @@
           "id": 2502,
           "startDate": "2026-08-21",
           "endDate": "2027-05-30",
-          "currentMatchday": 16,
+          "currentMatchday": 17,
           "winner": null
         },
         "standings": [
@@ -28046,7 +28030,7 @@
       "matchday": 16,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-24T00:20:28Z",
+      "lastUpdated": "2026-12-25T00:20:30Z",
       "homeTeam": {
         "id": 1903,
         "name": "Sport Lisboa e Benfica",
@@ -28546,7 +28530,7 @@
         "id": 2502,
         "startDate": "2026-08-21",
         "endDate": "2027-05-30",
-        "currentMatchday": 16,
+        "currentMatchday": 17,
         "winner": null
       },
       "id": 560712,
@@ -28555,7 +28539,7 @@
       "matchday": 18,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-24T01:32:00Z",
+      "lastUpdated": "2026-12-25T00:20:30Z",
       "homeTeam": {
         "id": 63,
         "name": "Fulham FC",
@@ -28623,7 +28607,7 @@
           "id": 2502,
           "startDate": "2026-08-21",
           "endDate": "2027-05-30",
-          "currentMatchday": 16,
+          "currentMatchday": 17,
           "winner": null
         },
         "standings": [
@@ -29093,7 +29077,7 @@
         "id": 2502,
         "startDate": "2026-08-21",
         "endDate": "2027-05-30",
-        "currentMatchday": 16,
+        "currentMatchday": 17,
         "winner": null
       },
       "id": 560713,
@@ -29102,7 +29086,7 @@
       "matchday": 18,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-24T01:32:00Z",
+      "lastUpdated": "2026-12-25T00:20:30Z",
       "homeTeam": {
         "id": 1076,
         "name": "Coventry City FC",
@@ -29170,7 +29154,7 @@
           "id": 2502,
           "startDate": "2026-08-21",
           "endDate": "2027-05-30",
-          "currentMatchday": 16,
+          "currentMatchday": 17,
           "winner": null
         },
         "standings": [
@@ -29640,7 +29624,7 @@
         "id": 2502,
         "startDate": "2026-08-21",
         "endDate": "2027-05-30",
-        "currentMatchday": 16,
+        "currentMatchday": 17,
         "winner": null
       },
       "id": 560715,
@@ -29649,7 +29633,7 @@
       "matchday": 18,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-24T01:32:00Z",
+      "lastUpdated": "2026-12-25T00:20:30Z",
       "homeTeam": {
         "id": 67,
         "name": "Newcastle United FC",
@@ -29717,7 +29701,7 @@
           "id": 2502,
           "startDate": "2026-08-21",
           "endDate": "2027-05-30",
-          "currentMatchday": 16,
+          "currentMatchday": 17,
           "winner": null
         },
         "standings": [
@@ -30187,7 +30171,7 @@
         "id": 2502,
         "startDate": "2026-08-21",
         "endDate": "2027-05-30",
-        "currentMatchday": 16,
+        "currentMatchday": 17,
         "winner": null
       },
       "id": 560717,
@@ -30196,7 +30180,7 @@
       "matchday": 18,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-24T01:32:00Z",
+      "lastUpdated": "2026-12-25T00:20:30Z",
       "homeTeam": {
         "id": 66,
         "name": "Manchester United FC",
@@ -30264,7 +30248,7 @@
           "id": 2502,
           "startDate": "2026-08-21",
           "endDate": "2027-05-30",
-          "currentMatchday": 16,
+          "currentMatchday": 17,
           "winner": null
         },
         "standings": [
@@ -30734,7 +30718,7 @@
         "id": 2502,
         "startDate": "2026-08-21",
         "endDate": "2027-05-30",
-        "currentMatchday": 16,
+        "currentMatchday": 17,
         "winner": null
       },
       "id": 560721,
@@ -30743,7 +30727,7 @@
       "matchday": 18,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-24T01:32:00Z",
+      "lastUpdated": "2026-12-25T00:20:30Z",
       "homeTeam": {
         "id": 354,
         "name": "Crystal Palace FC",
@@ -30811,7 +30795,7 @@
           "id": 2502,
           "startDate": "2026-08-21",
           "endDate": "2027-05-30",
-          "currentMatchday": 16,
+          "currentMatchday": 17,
           "winner": null
         },
         "standings": [
@@ -31281,7 +31265,7 @@
         "id": 2502,
         "startDate": "2026-08-21",
         "endDate": "2027-05-30",
-        "currentMatchday": 16,
+        "currentMatchday": 17,
         "winner": null
       },
       "id": 560714,
@@ -31290,7 +31274,7 @@
       "matchday": 18,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-24T01:32:01Z",
+      "lastUpdated": "2026-12-25T00:20:30Z",
       "homeTeam": {
         "id": 58,
         "name": "Aston Villa FC",
@@ -31358,7 +31342,7 @@
           "id": 2502,
           "startDate": "2026-08-21",
           "endDate": "2027-05-30",
-          "currentMatchday": 16,
+          "currentMatchday": 17,
           "winner": null
         },
         "standings": [
@@ -31828,7 +31812,7 @@
         "id": 2502,
         "startDate": "2026-08-21",
         "endDate": "2027-05-30",
-        "currentMatchday": 16,
+        "currentMatchday": 17,
         "winner": null
       },
       "id": 560718,
@@ -31837,7 +31821,7 @@
       "matchday": 18,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-24T01:32:01Z",
+      "lastUpdated": "2026-12-25T00:20:30Z",
       "homeTeam": {
         "id": 349,
         "name": "Ipswich Town FC",
@@ -31905,7 +31889,7 @@
           "id": 2502,
           "startDate": "2026-08-21",
           "endDate": "2027-05-30",
-          "currentMatchday": 16,
+          "currentMatchday": 17,
           "winner": null
         },
         "standings": [
@@ -32384,7 +32368,7 @@
       "matchday": 16,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-24T01:32:01Z",
+      "lastUpdated": "2026-12-25T00:20:30Z",
       "homeTeam": {
         "id": 582,
         "name": "GD Estoril Praia",
@@ -32865,6 +32849,519 @@
         "home": null,
         "away": null
       }
+    },
+    {
+      "area": {
+        "id": 21231,
+        "name": "Saudi Arabia",
+        "code": "KSA",
+        "flag": "https://a.espncdn.com/i/leaguelogos/soccer/500/2488.png"
+      },
+      "competition": {
+        "id": 307,
+        "name": "Saudi Pro League",
+        "code": "KSA",
+        "type": "CUP",
+        "emblem": "https://a.espncdn.com/i/leaguelogos/soccer/500/2488.png"
+      },
+      "season": {
+        "id": 2026,
+        "startDate": "2026-07-01",
+        "endDate": "2027-05-31",
+        "currentMatchday": 6,
+        "winner": null
+      },
+      "id": 401900844,
+      "utcDate": "2026-12-31T13:10:00Z",
+      "status": "TIMED",
+      "matchday": 6,
+      "stage": "LEAGUE_STAGE",
+      "group": null,
+      "lastUpdated": "2026-12-25T04:02:33Z",
+      "homeTeam": {
+        "id": 8363,
+        "name": "Al Ettifaq",
+        "shortName": "Al Ettifaq",
+        "tla": "ETT",
+        "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/8363.png"
+      },
+      "awayTeam": {
+        "id": 21827,
+        "name": "Al Fayha",
+        "shortName": "Al Fayha",
+        "tla": "FAY",
+        "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/21827.png"
+      },
+      "score": {
+        "winner": null,
+        "duration": "REGULAR",
+        "fullTime": {
+          "home": null,
+          "away": null
+        },
+        "halfTime": {
+          "home": null,
+          "away": null
+        },
+        "halftime": {
+          "home": null,
+          "away": null
+        },
+        "fulltime": {
+          "home": null,
+          "away": null
+        },
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      },
+      "odds": {
+        "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+      },
+      "venue": "Prince Mohammed Bin Fahd Stadium",
+      "referees": [],
+      "app_standings": {
+        "filters": {
+          "season": "2026"
+        },
+        "area": {
+          "id": 21231,
+          "name": "Saudi Arabia",
+          "code": "KSA",
+          "flag": "https://a.espncdn.com/i/leaguelogos/soccer/500/2488.png"
+        },
+        "competition": {
+          "id": 307,
+          "name": "Saudi Pro League",
+          "code": "KSA",
+          "type": "CUP",
+          "emblem": "https://a.espncdn.com/i/leaguelogos/soccer/500/2488.png"
+        },
+        "season": {
+          "id": 2026,
+          "startDate": "2026-07-01",
+          "endDate": "2027-05-31",
+          "currentMatchday": 6,
+          "winner": null
+        },
+        "standings": [
+          {
+            "stage": "LEAGUE_STAGE",
+            "type": "TOTAL",
+            "group": "League phase",
+            "table": []
+          }
+        ]
+      },
+      "onde_assistir_br": [
+        "Band",
+        "BandSports",
+        "Sportv",
+        "Canal GOAT"
+      ],
+      "app_broadcast_br": [
+        "Band",
+        "BandSports",
+        "Sportv",
+        "Canal GOAT"
+      ],
+      "fixture": {
+        "id": 401900844,
+        "referee": "",
+        "timezone": "UTC",
+        "date": "2026-12-31T13:10:00Z",
+        "timestamp": 1798722600,
+        "periods": {
+          "first": null,
+          "second": null
+        },
+        "venue": {
+          "id": null,
+          "name": "Prince Mohammed Bin Fahd Stadium",
+          "city": "Dammam"
+        },
+        "status": {
+          "long": "Not Started",
+          "short": "NS",
+          "elapsed": null,
+          "extra": null
+        }
+      },
+      "league": {
+        "id": 307,
+        "name": "Saudi Pro League",
+        "country": "Saudi Arabia",
+        "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2488.png",
+        "flag": "https://a.espncdn.com/i/leaguelogos/soccer/500/2488.png",
+        "season": 2026,
+        "round": "Regular Season - 6",
+        "standings": true
+      },
+      "teams": {
+        "home": {
+          "id": 8363,
+          "name": "Al Ettifaq",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/8363.png",
+          "winner": null
+        },
+        "away": {
+          "id": 21827,
+          "name": "Al Fayha",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21827.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "area": {
+        "id": 21231,
+        "name": "Saudi Arabia",
+        "code": "KSA",
+        "flag": "https://a.espncdn.com/i/leaguelogos/soccer/500/2488.png"
+      },
+      "competition": {
+        "id": 307,
+        "name": "Saudi Pro League",
+        "code": "KSA",
+        "type": "CUP",
+        "emblem": "https://a.espncdn.com/i/leaguelogos/soccer/500/2488.png"
+      },
+      "season": {
+        "id": 2026,
+        "startDate": "2026-07-01",
+        "endDate": "2027-05-31",
+        "currentMatchday": 6,
+        "winner": null
+      },
+      "id": 401900842,
+      "utcDate": "2026-12-31T15:10:00Z",
+      "status": "TIMED",
+      "matchday": 6,
+      "stage": "LEAGUE_STAGE",
+      "group": null,
+      "lastUpdated": "2026-12-25T04:02:33Z",
+      "homeTeam": {
+        "id": 22028,
+        "name": "Al Kholood",
+        "shortName": "Al Kholood",
+        "tla": "KHO",
+        "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/22028.png"
+      },
+      "awayTeam": {
+        "id": 21964,
+        "name": "Al Hazem",
+        "shortName": "Al Hazem",
+        "tla": "HAZ",
+        "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/21964.png"
+      },
+      "score": {
+        "winner": null,
+        "duration": "REGULAR",
+        "fullTime": {
+          "home": null,
+          "away": null
+        },
+        "halfTime": {
+          "home": null,
+          "away": null
+        },
+        "halftime": {
+          "home": null,
+          "away": null
+        },
+        "fulltime": {
+          "home": null,
+          "away": null
+        },
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      },
+      "odds": {
+        "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+      },
+      "venue": "Al-Hazm Club Stadium",
+      "referees": [],
+      "app_standings": {
+        "filters": {
+          "season": "2026"
+        },
+        "area": {
+          "id": 21231,
+          "name": "Saudi Arabia",
+          "code": "KSA",
+          "flag": "https://a.espncdn.com/i/leaguelogos/soccer/500/2488.png"
+        },
+        "competition": {
+          "id": 307,
+          "name": "Saudi Pro League",
+          "code": "KSA",
+          "type": "CUP",
+          "emblem": "https://a.espncdn.com/i/leaguelogos/soccer/500/2488.png"
+        },
+        "season": {
+          "id": 2026,
+          "startDate": "2026-07-01",
+          "endDate": "2027-05-31",
+          "currentMatchday": 6,
+          "winner": null
+        },
+        "standings": [
+          {
+            "stage": "LEAGUE_STAGE",
+            "type": "TOTAL",
+            "group": "League phase",
+            "table": []
+          }
+        ]
+      },
+      "onde_assistir_br": [
+        "Band",
+        "BandSports",
+        "Sportv",
+        "Canal GOAT"
+      ],
+      "app_broadcast_br": [
+        "Band",
+        "BandSports",
+        "Sportv",
+        "Canal GOAT"
+      ],
+      "fixture": {
+        "id": 401900842,
+        "referee": "",
+        "timezone": "UTC",
+        "date": "2026-12-31T15:10:00Z",
+        "timestamp": 1798729800,
+        "periods": {
+          "first": null,
+          "second": null
+        },
+        "venue": {
+          "id": null,
+          "name": "Al-Hazm Club Stadium",
+          "city": "Al-Rass"
+        },
+        "status": {
+          "long": "Not Started",
+          "short": "NS",
+          "elapsed": null,
+          "extra": null
+        }
+      },
+      "league": {
+        "id": 307,
+        "name": "Saudi Pro League",
+        "country": "Saudi Arabia",
+        "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2488.png",
+        "flag": "https://a.espncdn.com/i/leaguelogos/soccer/500/2488.png",
+        "season": 2026,
+        "round": "Regular Season - 6",
+        "standings": true
+      },
+      "teams": {
+        "home": {
+          "id": 22028,
+          "name": "Al Kholood",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/22028.png",
+          "winner": null
+        },
+        "away": {
+          "id": 21964,
+          "name": "Al Hazem",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21964.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "area": {
+        "id": 21231,
+        "name": "Saudi Arabia",
+        "code": "KSA",
+        "flag": "https://a.espncdn.com/i/leaguelogos/soccer/500/2488.png"
+      },
+      "competition": {
+        "id": 307,
+        "name": "Saudi Pro League",
+        "code": "KSA",
+        "type": "CUP",
+        "emblem": "https://a.espncdn.com/i/leaguelogos/soccer/500/2488.png"
+      },
+      "season": {
+        "id": 2026,
+        "startDate": "2026-07-01",
+        "endDate": "2027-05-31",
+        "currentMatchday": 6,
+        "winner": null
+      },
+      "id": 401900843,
+      "utcDate": "2026-12-31T17:00:00Z",
+      "status": "TIMED",
+      "matchday": 6,
+      "stage": "LEAGUE_STAGE",
+      "group": null,
+      "lastUpdated": "2026-12-25T04:02:33Z",
+      "homeTeam": {
+        "id": 2276,
+        "name": "Al Ittihad",
+        "shortName": "Al Ittihad",
+        "tla": "ITT",
+        "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/2276.png"
+      },
+      "awayTeam": {
+        "id": 18459,
+        "name": "Al Taawoun",
+        "shortName": "Al Taawoun",
+        "tla": "TAA",
+        "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/18459.png"
+      },
+      "score": {
+        "winner": null,
+        "duration": "REGULAR",
+        "fullTime": {
+          "home": null,
+          "away": null
+        },
+        "halfTime": {
+          "home": null,
+          "away": null
+        },
+        "halftime": {
+          "home": null,
+          "away": null
+        },
+        "fulltime": {
+          "home": null,
+          "away": null
+        },
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      },
+      "odds": {
+        "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+      },
+      "venue": "Prince Abdullah Al-Faisal Stadium",
+      "referees": [],
+      "app_standings": {
+        "filters": {
+          "season": "2026"
+        },
+        "area": {
+          "id": 21231,
+          "name": "Saudi Arabia",
+          "code": "KSA",
+          "flag": "https://a.espncdn.com/i/leaguelogos/soccer/500/2488.png"
+        },
+        "competition": {
+          "id": 307,
+          "name": "Saudi Pro League",
+          "code": "KSA",
+          "type": "CUP",
+          "emblem": "https://a.espncdn.com/i/leaguelogos/soccer/500/2488.png"
+        },
+        "season": {
+          "id": 2026,
+          "startDate": "2026-07-01",
+          "endDate": "2027-05-31",
+          "currentMatchday": 6,
+          "winner": null
+        },
+        "standings": [
+          {
+            "stage": "LEAGUE_STAGE",
+            "type": "TOTAL",
+            "group": "League phase",
+            "table": []
+          }
+        ]
+      },
+      "onde_assistir_br": [
+        "Band",
+        "BandSports",
+        "Sportv",
+        "Canal GOAT"
+      ],
+      "app_broadcast_br": [
+        "Band",
+        "BandSports",
+        "Sportv",
+        "Canal GOAT"
+      ],
+      "fixture": {
+        "id": 401900843,
+        "referee": "",
+        "timezone": "UTC",
+        "date": "2026-12-31T17:00:00Z",
+        "timestamp": 1798736400,
+        "periods": {
+          "first": null,
+          "second": null
+        },
+        "venue": {
+          "id": null,
+          "name": "Prince Abdullah Al-Faisal Stadium",
+          "city": "Jeddah"
+        },
+        "status": {
+          "long": "Not Started",
+          "short": "NS",
+          "elapsed": null,
+          "extra": null
+        }
+      },
+      "league": {
+        "id": 307,
+        "name": "Saudi Pro League",
+        "country": "Saudi Arabia",
+        "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/2488.png",
+        "flag": "https://a.espncdn.com/i/leaguelogos/soccer/500/2488.png",
+        "season": 2026,
+        "round": "Regular Season - 6",
+        "standings": true
+      },
+      "teams": {
+        "home": {
+          "id": 2276,
+          "name": "Al Ittihad",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2276.png",
+          "winner": null
+        },
+        "away": {
+          "id": 18459,
+          "name": "Al Taawoun",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/18459.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      }
     }
   ],
   "CLASSIFICACAO_POR_LIGA": {
@@ -32889,7 +33386,7 @@
         "id": 2502,
         "startDate": "2026-08-21",
         "endDate": "2027-05-30",
-        "currentMatchday": 16,
+        "currentMatchday": 17,
         "winner": null
       },
       "standings": [
@@ -34149,7 +34646,7 @@
       ]
     }
   },
-  "calendario_data": "2026-12-24",
-  "updated_at": "2026-12-24T04:55:28.658Z",
-  "sports_updated_at": "2026-12-24T04:55:28.658Z"
+  "calendario_data": "2026-12-25",
+  "updated_at": "2026-12-25T04:02:57.905Z",
+  "sports_updated_at": "2026-12-25T04:02:57.905Z"
 }
