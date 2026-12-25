@@ -27,7 +27,7 @@
       "matchday": 17,
       "stage": "LEAGUE_STAGE",
       "group": null,
-      "lastUpdated": "2026-12-25T15:44:50Z",
+      "lastUpdated": "2026-12-25T20:55:32Z",
       "homeTeam": {
         "id": 139215,
         "name": "Chainat Hornbill",
@@ -188,7 +188,7 @@
       "matchday": 12,
       "stage": "LEAGUE_STAGE",
       "group": null,
-      "lastUpdated": "2026-12-25T15:44:50Z",
+      "lastUpdated": "2026-12-25T20:55:32Z",
       "homeTeam": {
         "id": 139863,
         "name": "CA Bizertin",
@@ -345,11 +345,11 @@
       },
       "id": 2547287,
       "utcDate": "2026-12-25T15:00:00Z",
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "matchday": 16,
       "stage": "LEAGUE_STAGE",
       "group": null,
-      "lastUpdated": "2026-12-25T15:44:50Z",
+      "lastUpdated": "2026-12-25T20:55:32Z",
       "homeTeam": {
         "id": 156311,
         "name": "Port City FC",
@@ -365,10 +365,10 @@
         "crest": "https://r2.thesportsdb.com/images/media/team/badge/pocrul1758086842.png"
       },
       "score": {
-        "winner": null,
+        "winner": "HOME_TEAM",
         "duration": "REGULAR",
         "fullTime": {
-          "home": 0,
+          "home": 1,
           "away": 0
         },
         "halfTime": {
@@ -380,7 +380,7 @@
           "away": null
         },
         "fulltime": {
-          "home": 0,
+          "home": 1,
           "away": 0
         },
         "extratime": {
@@ -448,9 +448,9 @@
           "city": null
         },
         "status": {
-          "long": "In Play",
-          "short": "1H",
-          "elapsed": 44,
+          "long": "Match Finished",
+          "short": "FT",
+          "elapsed": null,
           "extra": null
         }
       },
@@ -469,17 +469,17 @@
           "id": 156311,
           "name": "Port City FC",
           "logo": "https://r2.thesportsdb.com/images/media/team/badge/6ay3eg1784910803.png",
-          "winner": null
+          "winner": true
         },
         "away": {
           "id": 153203,
           "name": "Swedru All Blacks",
           "logo": "https://r2.thesportsdb.com/images/media/team/badge/pocrul1758086842.png",
-          "winner": null
+          "winner": false
         }
       },
       "goals": {
-        "home": 0,
+        "home": 1,
         "away": 0
       }
     }
@@ -34353,5 +34353,5 @@
     }
   },
   "calendario_data": "2026-12-25",
-  "updated_at": "2026-12-25T15:44:50.364Z"
+  "updated_at": "2026-12-25T20:55:32.595Z"
 }
