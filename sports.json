@@ -23,11 +23,11 @@
       },
       "id": 2547000,
       "utcDate": "2026-12-25T12:00:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "matchday": 17,
       "stage": "LEAGUE_STAGE",
       "group": null,
-      "lastUpdated": "2026-12-25T08:08:19Z",
+      "lastUpdated": "2026-12-25T15:44:50Z",
       "homeTeam": {
         "id": 139215,
         "name": "Chainat Hornbill",
@@ -43,11 +43,11 @@
         "crest": "https://r2.thesportsdb.com/images/media/team/badge/1y75s91582396479.png"
       },
       "score": {
-        "winner": null,
+        "winner": "HOME_TEAM",
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 2,
+          "away": 0
         },
         "halfTime": {
           "home": null,
@@ -58,8 +58,8 @@
           "away": null
         },
         "fulltime": {
-          "home": null,
-          "away": null
+          "home": 2,
+          "away": 0
         },
         "extratime": {
           "home": null,
@@ -126,8 +126,8 @@
           "city": null
         },
         "status": {
-          "long": "Not Started",
-          "short": "NS",
+          "long": "Match Finished",
+          "short": "FT",
           "elapsed": null,
           "extra": null
         }
@@ -147,18 +147,18 @@
           "id": 139215,
           "name": "Chainat Hornbill",
           "logo": "https://r2.thesportsdb.com/images/media/team/badge/7481ke1748657798.png",
-          "winner": null
+          "winner": true
         },
         "away": {
           "id": 139233,
           "name": "Police Tero",
           "logo": "https://r2.thesportsdb.com/images/media/team/badge/1y75s91582396479.png",
-          "winner": null
+          "winner": false
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 2,
+        "away": 0
       }
     },
     {
@@ -184,11 +184,11 @@
       },
       "id": 2553707,
       "utcDate": "2026-12-25T13:00:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "matchday": 12,
       "stage": "LEAGUE_STAGE",
       "group": null,
-      "lastUpdated": "2026-12-25T08:08:19Z",
+      "lastUpdated": "2026-12-25T15:44:50Z",
       "homeTeam": {
         "id": 139863,
         "name": "CA Bizertin",
@@ -204,11 +204,11 @@
         "crest": "https://r2.thesportsdb.com/images/media/team/badge/r0o21i1791695547.png"
       },
       "score": {
-        "winner": null,
+        "winner": "DRAW",
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 0
         },
         "halfTime": {
           "home": null,
@@ -219,8 +219,8 @@
           "away": null
         },
         "fulltime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 0
         },
         "extratime": {
           "home": null,
@@ -287,8 +287,8 @@
           "city": null
         },
         "status": {
-          "long": "Not Started",
-          "short": "NS",
+          "long": "Match Finished",
+          "short": "FT",
           "elapsed": null,
           "extra": null
         }
@@ -318,8 +318,8 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 0
       }
     },
     {
@@ -345,11 +345,11 @@
       },
       "id": 2547287,
       "utcDate": "2026-12-25T15:00:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "matchday": 16,
       "stage": "LEAGUE_STAGE",
       "group": null,
-      "lastUpdated": "2026-12-25T08:08:19Z",
+      "lastUpdated": "2026-12-25T15:44:50Z",
       "homeTeam": {
         "id": 156311,
         "name": "Port City FC",
@@ -368,8 +368,8 @@
         "winner": null,
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 0
         },
         "halfTime": {
           "home": null,
@@ -380,8 +380,8 @@
           "away": null
         },
         "fulltime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 0
         },
         "extratime": {
           "home": null,
@@ -448,9 +448,9 @@
           "city": null
         },
         "status": {
-          "long": "Not Started",
-          "short": "NS",
-          "elapsed": null,
+          "long": "In Play",
+          "short": "1H",
+          "elapsed": 44,
           "extra": null
         }
       },
@@ -479,8 +479,8 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 0
       }
     }
   ],
@@ -34353,5 +34353,5 @@
     }
   },
   "calendario_data": "2026-12-25",
-  "updated_at": "2026-12-25T08:08:19.609Z"
+  "updated_at": "2026-12-25T15:44:50.364Z"
 }
