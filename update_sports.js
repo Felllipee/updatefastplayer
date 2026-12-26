@@ -602,8 +602,9 @@ function publishCatalogCopies() {
         }
         console.log('Copias do catalogo publicadas:', staged.replace(/\n/g, ', '));
     } catch (e) {
-        console.error('ERRO ao publicar copias do catalogo:', e.message);
-        process.exit(1);
+        // GITHUB_TOKEN nao escreve em .github/workflows; nao derruba a
+        // automacao por isso (sports.json da raiz segue atualizado).
+        console.warn('Aviso: nao foi possivel publicar copias em .github/workflows:', e.message);
     }
 }
 
