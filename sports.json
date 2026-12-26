@@ -27,7 +27,7 @@
       "matchday": 17,
       "stage": "LEAGUE_STAGE",
       "group": null,
-      "lastUpdated": "2026-12-25T20:55:32Z",
+      "lastUpdated": "2026-12-26T01:11:16Z",
       "homeTeam": {
         "id": 139215,
         "name": "Chainat Hornbill",
@@ -188,7 +188,7 @@
       "matchday": 12,
       "stage": "LEAGUE_STAGE",
       "group": null,
-      "lastUpdated": "2026-12-25T20:55:32Z",
+      "lastUpdated": "2026-12-26T01:11:16Z",
       "homeTeam": {
         "id": 139863,
         "name": "CA Bizertin",
@@ -349,7 +349,7 @@
       "matchday": 16,
       "stage": "LEAGUE_STAGE",
       "group": null,
-      "lastUpdated": "2026-12-25T20:55:32Z",
+      "lastUpdated": "2026-12-26T01:11:16Z",
       "homeTeam": {
         "id": 156311,
         "name": "Port City FC",
@@ -34353,5 +34353,5 @@
     }
   },
   "calendario_data": "2026-12-25",
-  "updated_at": "2026-12-25T20:55:32.595Z"
+  "updated_at": "2026-12-26T01:11:16.738Z"
 }
