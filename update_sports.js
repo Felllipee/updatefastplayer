@@ -596,14 +596,17 @@ function publishCatalogCopies() {
         try {
             run('git push');
         } catch (e) {
-            run('git fetch origin main');
-            run('git rebase origin/main');
-            run('git push');
+            // GITHUB_TOKEN nao escreve em .github/workflows. Desfaz o
+            // commit local das copias e mantem so o sports.json da raiz
+            // modificado, para o passo de commit do workflow publicar.
+            const sports = fs.readFileSync(SPORTS_JSON_PATH);
+            run('git reset --hard HEAD~1');
+            fs.writeFileSync(SPORTS_JSON_PATH, sports);
+            console.warn('Aviso: copias em .github/workflows nao publicadas (sem permissao); sports.json da raiz segue para o commit do workflow.');
+            return;
         }
         console.log('Copias do catalogo publicadas:', staged.replace(/\n/g, ', '));
     } catch (e) {
-        // GITHUB_TOKEN nao escreve em .github/workflows; nao derruba a
-        // automacao por isso (sports.json da raiz segue atualizado).
         console.warn('Aviso: nao foi possivel publicar copias em .github/workflows:', e.message);
     }
 }
