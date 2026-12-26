@@ -27,7 +27,7 @@
       "matchday": 17,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-26T13:47:00Z",
+      "lastUpdated": "2026-12-26T14:04:04Z",
       "homeTeam": {
         "id": 58,
         "name": "Aston Villa FC",
@@ -496,7 +496,7 @@
         "status": {
           "long": "In Play",
           "short": "1H",
-          "elapsed": 79,
+          "elapsed": 96,
           "extra": null
         }
       },
@@ -552,11 +552,11 @@
       },
       "id": 562025,
       "utcDate": "2026-12-26T12:30:00Z",
-      "status": "SCHEDULED",
+      "status": "IN_PLAY",
       "matchday": 23,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-20T01:32:00Z",
+      "lastUpdated": "2026-12-26T14:05:32Z",
       "homeTeam": {
         "id": 60,
         "name": "Bolton Wanderers FC",
@@ -572,23 +572,23 @@
         "crest": "https://crests.football-data.org/328.png"
       },
       "score": {
-        "winner": null,
+        "winner": "DRAW",
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 1
         },
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 0
         },
         "halftime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 0
         },
         "fulltime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 1
         },
         "extratime": {
           "home": null,
@@ -1099,9 +1099,9 @@
           "city": "Bolton"
         },
         "status": {
-          "long": "Not Started",
-          "short": "NS",
-          "elapsed": null,
+          "long": "In Play",
+          "short": "1H",
+          "elapsed": 96,
           "extra": null
         }
       },
@@ -1130,8 +1130,8 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 1
       }
     },
     {
@@ -1157,11 +1157,11 @@
       },
       "id": 562026,
       "utcDate": "2026-12-26T12:30:00Z",
-      "status": "SCHEDULED",
+      "status": "IN_PLAY",
       "matchday": 23,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-20T01:32:00Z",
+      "lastUpdated": "2026-12-26T14:05:04Z",
       "homeTeam": {
         "id": 356,
         "name": "Sheffield United FC",
@@ -1177,23 +1177,23 @@
         "crest": "https://crests.football-data.org/343.png"
       },
       "score": {
-        "winner": null,
+        "winner": "HOME_TEAM",
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 0
         },
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 0
         },
         "halftime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 0
         },
         "fulltime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 0
         },
         "extratime": {
           "home": null,
@@ -1704,9 +1704,9 @@
           "city": "Sheffield"
         },
         "status": {
-          "long": "Not Started",
-          "short": "NS",
-          "elapsed": null,
+          "long": "In Play",
+          "short": "1H",
+          "elapsed": 96,
           "extra": null
         }
       },
@@ -1725,18 +1725,18 @@
           "id": 356,
           "name": "Sheffield United FC",
           "logo": "https://crests.football-data.org/356.png",
-          "winner": null
+          "winner": true
         },
         "away": {
           "id": 343,
           "name": "Middlesbrough FC",
           "logo": "https://crests.football-data.org/343.png",
-          "winner": null
+          "winner": false
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 0
       }
     },
     {
@@ -9862,7 +9862,7 @@
       "matchday": 6,
       "stage": "LEAGUE_STAGE",
       "group": null,
-      "lastUpdated": "2026-12-26T13:48:54Z",
+      "lastUpdated": "2026-12-26T14:06:22Z",
       "homeTeam": {
         "id": 265,
         "name": "Dunfermline Athletic",
@@ -9998,7 +9998,7 @@
       "matchday": 6,
       "stage": "LEAGUE_STAGE",
       "group": null,
-      "lastUpdated": "2026-12-26T13:48:54Z",
+      "lastUpdated": "2026-12-26T14:06:22Z",
       "homeTeam": {
         "id": 259,
         "name": "Livingston",
@@ -10134,7 +10134,7 @@
       "matchday": 6,
       "stage": "LEAGUE_STAGE",
       "group": null,
-      "lastUpdated": "2026-12-26T13:48:54Z",
+      "lastUpdated": "2026-12-26T14:06:22Z",
       "homeTeam": {
         "id": 247,
         "name": "Partick Thistle",
@@ -10270,7 +10270,7 @@
       "matchday": 6,
       "stage": "LEAGUE_STAGE",
       "group": null,
-      "lastUpdated": "2026-12-26T13:48:54Z",
+      "lastUpdated": "2026-12-26T14:06:22Z",
       "homeTeam": {
         "id": 4055,
         "name": "US Avellino",
@@ -50899,5 +50899,5 @@
     }
   },
   "calendario_data": "2026-12-26",
-  "updated_at": "2026-12-26T13:49:09.229Z"
+  "updated_at": "2026-12-26T14:06:36.935Z"
 }
