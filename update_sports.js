@@ -578,6 +578,17 @@ function publishCatalogCopies() {
     try {
         run('git config --local user.email "action@github.com"');
         run('git config --local user.name "GitHub Action"');
+        // Se a main andou durante a execucao, reaplica os JSON gerados
+        // sobre a main nova (sem rebase, que conflita no sports.json).
+        run('git fetch origin main');
+        const behind = Number(run('git rev-list --count HEAD..origin/main') || 0);
+        if (behind > 0) {
+            const files = ['sports.json', '.github/workflows/sports.json', '.github/workflows/update.json'];
+            const saved = files.map(f => [f, fs.readFileSync(path.join(__dirname, f))]);
+            run('git reset --hard origin/main');
+            for (const [f, content] of saved) fs.writeFileSync(path.join(__dirname, f), content);
+            console.log(`Main avancou ${behind} commit(s); copias reaplicadas sobre a main nova.`);
+        }
         run('git add sports.json .github/workflows/sports.json .github/workflows/update.json');
         const staged = run('git diff --cached --name-only');
         if (!staged) { console.log('Copias do catalogo ja sincronizadas; nada a commitar.'); return; }
