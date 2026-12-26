@@ -1,6 +1,7 @@
 const fs = require('fs');
 const https = require('https');
 const path = require('path');
+const { execSync } = require('child_process');
 
 // Configurações
 const API_KEY = process.env.FOOTBALL_DATA_KEY; // secret no GitHub Actions
@@ -567,6 +568,34 @@ function toLegacyMatch(match) {
     };
 }
 
+// O passo de commit do workflow so faz "git add sports.json"; as copias
+// .github/workflows/sports.json e update.json (que a tela de atualizacao
+// do app le) ficavam velhas e com app_standings em objeto, derrubando o
+// app. Por isso o proprio script commita as tres copias na Action.
+function publishCatalogCopies() {
+    if (process.env.GITHUB_ACTIONS !== 'true') return;
+    const run = (cmd) => execSync(cmd, { cwd: __dirname, stdio: 'pipe' }).toString().trim();
+    try {
+        run('git config --local user.email "action@github.com"');
+        run('git config --local user.name "GitHub Action"');
+        run('git add sports.json .github/workflows/sports.json .github/workflows/update.json');
+        const staged = run('git diff --cached --name-only');
+        if (!staged) { console.log('Copias do catalogo ja sincronizadas; nada a commitar.'); return; }
+        run('git commit -m "Sync sports catalog copies (app_standings array)"');
+        try {
+            run('git push');
+        } catch (e) {
+            run('git fetch origin main');
+            run('git rebase origin/main');
+            run('git push');
+        }
+        console.log('Copias do catalogo publicadas:', staged.replace(/\n/g, ', '));
+    } catch (e) {
+        console.error('ERRO ao publicar copias do catalogo:', e.message);
+        process.exit(1);
+    }
+}
+
 async function updateSportsData() {
     const dateStr = getTodayDateStringBR();
     try {
@@ -796,6 +825,10 @@ async function updateSportsData() {
                 appData.CLASSIFICACAO_POR_LIGA = classificacaoPorLiga;
                 appData.calendario_data = calendarioData;
                 appData.sports_updated_at = updateData.updated_at;
+                // URL de download verificada (baixa o APK direto).
+                if (appData.ATUALIZACAO_APP && appData.ATUALIZACAO_APP.apkUrl === 'https://fastplayer.shop/baixar-apk') {
+                    appData.ATUALIZACAO_APP.apkUrl = 'https://fastplayer.shop/baixar-apk/';
+                }
                 fs.writeFileSync(APP_UPDATE_JSON_PATH, JSON.stringify(appData, null, 2), 'utf8');
                 console.log('Sucesso: JOGOS_ESPORTES atualizado dentro do update.json do app.');
             } else {
@@ -804,6 +837,8 @@ async function updateSportsData() {
         } catch (e) {
             console.warn('Nao foi possivel atualizar o update.json do app:', e.message);
         }
+
+        publishCatalogCopies();
     } catch (error) {
         console.error("Erro fatal:", error);
         process.exit(1);
