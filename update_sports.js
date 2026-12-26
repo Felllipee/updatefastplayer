@@ -455,6 +455,23 @@ function fetchTsdbMatches(dateStr) {
 // Compatibilidade com o formato antigo do aplicativo (api-sports):
 // mantem os campos novos da football-data.org e adiciona fixture/league/teams/goals,
 // para o catalogo funcionar nas versoes novas e antigas do app.
+
+// O app espera app_standings como LISTA (array). A football-data.org
+// devolve um objeto {filters, area, competition, season, standings:[...]};
+// enviar o objeto derruba a verificacao no app ("Expected start of the
+// array '[', but had '{'"). Normaliza sempre para a lista interna.
+function standingsArray(value, match) {
+    if (Array.isArray(value)) return value;
+    if (value && Array.isArray(value.standings)) return value.standings;
+    return [{ stage: (match && match.stage) || 'LEAGUE_STAGE', type: 'TOTAL', group: 'League phase', table: [] }];
+}
+function normalizeAppStandings(matches) {
+    for (const match of matches || []) {
+        match.app_standings = standingsArray(match.app_standings, match);
+    }
+    return matches;
+}
+
 function toLegacyMatch(match) {
     const statusMap = {
         FINISHED: { long: 'Match Finished', short: 'FT' },
@@ -605,16 +622,9 @@ async function updateSportsData() {
         }
 
         for (const match of filteredMatches) {
-            // Nunca null: ontem app_standings era sempre objeto; EL/ECL nao
-            // tem tabela na football-data.org, entao monta o mesmo formato
-            // com tabela vazia em vez de null (null derruba o catalogo no app).
-            match.app_standings = standingsCache[match.competition.code] || {
-                filters: { season: String(match.season.startDate).slice(0, 4) },
-                area: match.area,
-                competition: match.competition,
-                season: match.season,
-                standings: [{ stage: match.stage || 'LEAGUE_STAGE', type: 'TOTAL', group: 'League phase', table: [] }]
-            };
+            // app_standings tem que ser LISTA no app; standingsArray extrai
+            // a lista da resposta e usa tabela vazia quando nao ha tabela.
+            match.app_standings = standingsArray(standingsCache[match.competition.code], match);
             // Onde assistir no Brasil (tabela manual, a API não informa)
             match.onde_assistir_br = BROADCAST_BR[match.competition.code] || [];
             match.app_broadcast_br = match.onde_assistir_br;
@@ -689,13 +699,7 @@ async function updateSportsData() {
                 standingsCache[code] = await fetchFootballData(`/v4/competitions/${code}/standings`);
             }
             for (const match of calendarMatches) {
-                match.app_standings = standingsCache[match.competition.code] || {
-                    filters: { season: String(match.season.startDate).slice(0, 4) },
-                    area: match.area,
-                    competition: match.competition,
-                    season: match.season,
-                    standings: [{ stage: match.stage || 'LEAGUE_STAGE', type: 'TOTAL', group: 'League phase', table: [] }]
-                };
+                match.app_standings = standingsArray(standingsCache[match.competition.code], match);
                 match.onde_assistir_br = BROADCAST_BR[match.competition.code] || [];
                 match.app_broadcast_br = match.onde_assistir_br;
             }
@@ -720,6 +724,9 @@ async function updateSportsData() {
             }
             calendarMatches.sort((a, b) => new Date(a.utcDate) - new Date(b.utcDate));
         }
+
+        normalizeAppStandings(filteredMatches);
+        normalizeAppStandings(calendarMatches);
 
         // Classificacao agregada por liga (a tela Classificacao le daqui;
         // app_standings continua em cada jogo, como o app ja espera).
