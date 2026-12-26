@@ -471,6 +471,17 @@ function normalizeAppStandings(matches) {
     }
     return matches;
 }
+// Trava definitiva: se algum app_standings nao for lista, falha sem
+// escrever nada (preserva o catalogo bom anterior em vez de derrubar o app).
+function assertAppStandingsArrays(...lists) {
+    for (const list of lists) {
+        for (const match of list || []) {
+            if (!Array.isArray(match.app_standings)) {
+                throw new Error(`app_standings nao e lista no jogo ${match.id}; abortando sem escrever.`);
+            }
+        }
+    }
+}
 
 function toLegacyMatch(match) {
     const statusMap = {
@@ -727,6 +738,7 @@ async function updateSportsData() {
 
         normalizeAppStandings(filteredMatches);
         normalizeAppStandings(calendarMatches);
+        assertAppStandingsArrays(filteredMatches, calendarMatches);
 
         // Classificacao agregada por liga (a tela Classificacao le daqui;
         // app_standings continua em cada jogo, como o app ja espera).
