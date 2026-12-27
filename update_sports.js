@@ -1,14 +1,13 @@
 const fs = require('fs');
 const https = require('https');
 const path = require('path');
-const { execSync } = require('child_process');
 
 // Configurações
 const API_KEY = process.env.FOOTBALL_DATA_KEY; // secret no GitHub Actions
 const BASE_URL = 'api.football-data.org';
 const SPORTS_JSON_PATH = path.join(__dirname, 'sports.json');
-const WORKFLOWS_SPORTS_PATH = path.join(__dirname, '.github', 'workflows', 'sports.json');
-const APP_UPDATE_JSON_PATH = path.join(__dirname, '.github', 'workflows', 'update.json');
+// Jogos vivem somente no sports.json da raiz. O update.json do app e
+// arquivo pequeno de configuracao e nunca deve receber o catalogo.
 
 // Competições disponíveis no plano gratuito da football-data.org.
 // ATENÇÃO: o plano gratuito NÃO cobre Europa League (EL) nem Conference
@@ -568,49 +567,6 @@ function toLegacyMatch(match) {
     };
 }
 
-// O passo de commit do workflow so faz "git add sports.json"; as copias
-// .github/workflows/sports.json e update.json (que a tela de atualizacao
-// do app le) ficavam velhas e com app_standings em objeto, derrubando o
-// app. Por isso o proprio script commita as tres copias na Action.
-function publishCatalogCopies() {
-    if (process.env.GITHUB_ACTIONS !== 'true') return;
-    const run = (cmd) => execSync(cmd, { cwd: __dirname, stdio: 'pipe' }).toString().trim();
-    try {
-        run('git config --local user.email "action@github.com"');
-        run('git config --local user.name "GitHub Action"');
-        // Se a main andou durante a execucao, reaplica os JSON gerados
-        // sobre a main nova (sem rebase, que conflita no sports.json).
-        run('git fetch origin main');
-        const behind = Number(run('git rev-list --count HEAD..origin/main') || 0);
-        if (behind > 0) {
-            const files = ['sports.json', '.github/workflows/sports.json', '.github/workflows/update.json'];
-            const saved = files.map(f => [f, fs.readFileSync(path.join(__dirname, f))]);
-            run('git reset --hard origin/main');
-            for (const [f, content] of saved) fs.writeFileSync(path.join(__dirname, f), content);
-            console.log(`Main avancou ${behind} commit(s); copias reaplicadas sobre a main nova.`);
-        }
-        run('git add sports.json .github/workflows/sports.json .github/workflows/update.json');
-        const staged = run('git diff --cached --name-only');
-        if (!staged) { console.log('Copias do catalogo ja sincronizadas; nada a commitar.'); return; }
-        run('git commit -m "Sync sports catalog copies (app_standings array)"');
-        try {
-            run('git push');
-        } catch (e) {
-            // GITHUB_TOKEN nao escreve em .github/workflows. Desfaz o
-            // commit local das copias e mantem so o sports.json da raiz
-            // modificado, para o passo de commit do workflow publicar.
-            const sports = fs.readFileSync(SPORTS_JSON_PATH);
-            run('git reset --hard HEAD~1');
-            fs.writeFileSync(SPORTS_JSON_PATH, sports);
-            console.warn('Aviso: copias em .github/workflows nao publicadas (sem permissao); sports.json da raiz segue para o commit do workflow.');
-            return;
-        }
-        console.log('Copias do catalogo publicadas:', staged.replace(/\n/g, ', '));
-    } catch (e) {
-        console.warn('Aviso: nao foi possivel publicar copias em .github/workflows:', e.message);
-    }
-}
-
 async function updateSportsData() {
     const dateStr = getTodayDateStringBR();
     try {
@@ -822,38 +778,6 @@ async function updateSportsData() {
         fs.writeFileSync(SPORTS_JSON_PATH, JSON.stringify(updateData, null, 2), 'utf8');
         console.log(`Sucesso: sports.json atualizado (${filteredMatches.length} jogos).`);
 
-        // O aplicativo tambem pode ler os jogos de outros caminhos ja usados no repo.
-        // Grava o mesmo catalogo nesses caminhos para o app nao ficar vazio.
-        try {
-            fs.mkdirSync(path.dirname(WORKFLOWS_SPORTS_PATH), { recursive: true });
-            fs.writeFileSync(WORKFLOWS_SPORTS_PATH, JSON.stringify(updateData, null, 2), 'utf8');
-            console.log('Sucesso: .github/workflows/sports.json atualizado.');
-        } catch (e) {
-            console.warn('Nao foi possivel atualizar .github/workflows/sports.json:', e.message);
-        }
-
-        try {
-            if (fs.existsSync(APP_UPDATE_JSON_PATH)) {
-                const appData = JSON.parse(fs.readFileSync(APP_UPDATE_JSON_PATH, 'utf8'));
-                appData.JOGOS_ESPORTES = filteredMatches;
-                appData.CALENDARIO_7_DIAS = calendarMatches;
-                appData.CLASSIFICACAO_POR_LIGA = classificacaoPorLiga;
-                appData.calendario_data = calendarioData;
-                appData.sports_updated_at = updateData.updated_at;
-                // URL de download verificada (baixa o APK direto).
-                if (appData.ATUALIZACAO_APP && appData.ATUALIZACAO_APP.apkUrl === 'https://fastplayer.shop/baixar-apk') {
-                    appData.ATUALIZACAO_APP.apkUrl = 'https://fastplayer.shop/baixar-apk/';
-                }
-                fs.writeFileSync(APP_UPDATE_JSON_PATH, JSON.stringify(appData, null, 2), 'utf8');
-                console.log('Sucesso: JOGOS_ESPORTES atualizado dentro do update.json do app.');
-            } else {
-                console.warn('update.json do app nao encontrado; pulando essa copia.');
-            }
-        } catch (e) {
-            console.warn('Nao foi possivel atualizar o update.json do app:', e.message);
-        }
-
-        publishCatalogCopies();
     } catch (error) {
         console.error("Erro fatal:", error);
         process.exit(1);
