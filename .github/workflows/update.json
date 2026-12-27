@@ -197,9 +197,10 @@
     "title": "📢 Atualização Disponível!"
   },
   "CONFIG_SERVIDOR": {
-    "serverUrl": "http://virello.win",
+    "serverUrl": "http://supercdn.cc",
     "serverUrls": [
-      "http://virello.win",
+      "http://supercdn.cc",
+      "http://supercdn.lat",
       "http://eagdns.lat",
       "http://lunarsv.top",
       "http://geralcdn.xyz"
