@@ -27,7 +27,7 @@
       "matchday": 16,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-27T00:20:30Z",
+      "lastUpdated": "2026-12-28T00:20:29Z",
       "homeTeam": {
         "id": 5575,
         "name": "CS Marítimo",
@@ -73,7 +73,14 @@
       "odds": {
         "msg": "Activate Odds-Package in User-Panel to retrieve odds."
       },
-      "referees": [],
+      "referees": [
+        {
+          "id": 242513,
+          "name": "Miguel Fonseca",
+          "type": "REFEREE",
+          "nationality": "Portugal"
+        }
+      ],
       "app_standings": [
         {
           "stage": "REGULAR_SEASON",
@@ -435,7 +442,7 @@
       ],
       "fixture": {
         "id": 567399,
-        "referee": "",
+        "referee": "Miguel Fonseca",
         "timezone": "UTC",
         "date": "2026-12-28T18:00:00Z",
         "timestamp": 1798480800,
@@ -511,7 +518,7 @@
       "matchday": 16,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-27T00:20:30Z",
+      "lastUpdated": "2026-12-28T00:20:29Z",
       "homeTeam": {
         "id": 5533,
         "name": "Gil Vicente FC",
@@ -557,7 +564,14 @@
       "odds": {
         "msg": "Activate Odds-Package in User-Panel to retrieve odds."
       },
-      "referees": [],
+      "referees": [
+        {
+          "id": 220577,
+          "name": "João Gonçalves",
+          "type": "REFEREE",
+          "nationality": "Portugal"
+        }
+      ],
       "app_standings": [
         {
           "stage": "REGULAR_SEASON",
@@ -919,7 +933,7 @@
       ],
       "fixture": {
         "id": 567398,
-        "referee": "",
+        "referee": "João Gonçalves",
         "timezone": "UTC",
         "date": "2026-12-28T18:45:00Z",
         "timestamp": 1798483500,
@@ -995,7 +1009,7 @@
       "matchday": 16,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-27T00:20:30Z",
+      "lastUpdated": "2026-12-28T00:20:29Z",
       "homeTeam": {
         "id": 503,
         "name": "FC Porto",
@@ -47250,5 +47264,5 @@
     }
   },
   "calendario_data": "2026-12-28",
-  "updated_at": "2026-12-28T04:08:02.649Z"
+  "updated_at": "2026-12-28T18:13:55.292Z"
 }
