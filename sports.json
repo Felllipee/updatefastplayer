@@ -27,7 +27,7 @@
       "matchday": 6,
       "stage": "LEAGUE_STAGE",
       "group": null,
-      "lastUpdated": "2026-12-27T20:40:53Z",
+      "lastUpdated": "2026-12-28T00:19:01Z",
       "homeTeam": {
         "id": 2573,
         "name": "Modena",
@@ -167,7 +167,7 @@
       "matchday": 17,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-27T16:00:52Z",
+      "lastUpdated": "2026-12-27T23:25:13Z",
       "homeTeam": {
         "id": 1076,
         "name": "Coventry City FC",
@@ -696,7 +696,7 @@
       "matchday": 6,
       "stage": "LEAGUE_STAGE",
       "group": null,
-      "lastUpdated": "2026-12-27T20:40:53Z",
+      "lastUpdated": "2026-12-28T00:19:01Z",
       "homeTeam": {
         "id": 3345,
         "name": "Arezzo",
@@ -836,7 +836,7 @@
       "matchday": 6,
       "stage": "LEAGUE_STAGE",
       "group": null,
-      "lastUpdated": "2026-12-27T20:40:53Z",
+      "lastUpdated": "2026-12-28T00:19:01Z",
       "homeTeam": {
         "id": 3257,
         "name": "Catanzaro",
@@ -976,7 +976,7 @@
       "matchday": 6,
       "stage": "LEAGUE_STAGE",
       "group": null,
-      "lastUpdated": "2026-12-27T20:40:53Z",
+      "lastUpdated": "2026-12-28T00:19:01Z",
       "homeTeam": {
         "id": 4050,
         "name": "Cremonese",
@@ -1116,7 +1116,7 @@
       "matchday": 6,
       "stage": "LEAGUE_STAGE",
       "group": null,
-      "lastUpdated": "2026-12-27T20:40:53Z",
+      "lastUpdated": "2026-12-28T00:19:01Z",
       "homeTeam": {
         "id": 3991,
         "name": "Mantova",
@@ -1256,7 +1256,7 @@
       "matchday": 6,
       "stage": "LEAGUE_STAGE",
       "group": null,
-      "lastUpdated": "2026-12-27T20:40:53Z",
+      "lastUpdated": "2026-12-28T00:19:01Z",
       "homeTeam": {
         "id": 11139,
         "name": "Sudtirol",
@@ -1396,7 +1396,7 @@
       "matchday": 6,
       "stage": "LEAGUE_STAGE",
       "group": null,
-      "lastUpdated": "2026-12-27T20:40:53Z",
+      "lastUpdated": "2026-12-28T00:19:01Z",
       "homeTeam": {
         "id": 11137,
         "name": "Virtus Entella",
@@ -2027,7 +2027,7 @@
       "matchday": 6,
       "stage": "LEAGUE_STAGE",
       "group": null,
-      "lastUpdated": "2026-12-27T20:40:53Z",
+      "lastUpdated": "2026-12-28T00:19:01Z",
       "homeTeam": {
         "id": 3337,
         "name": "Cesena",
@@ -2167,7 +2167,7 @@
       "matchday": 17,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-27T18:28:36Z",
+      "lastUpdated": "2026-12-27T23:25:13Z",
       "homeTeam": {
         "id": 66,
         "name": "Manchester United FC",
@@ -2696,7 +2696,7 @@
       "matchday": 6,
       "stage": "LEAGUE_STAGE",
       "group": null,
-      "lastUpdated": "2026-12-27T20:40:53Z",
+      "lastUpdated": "2026-12-28T00:19:01Z",
       "homeTeam": {
         "id": 2734,
         "name": "Sampdoria",
@@ -2832,11 +2832,11 @@
       },
       "id": 560704,
       "utcDate": "2026-12-27T19:00:00Z",
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "matchday": 17,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-27T20:38:44Z",
+      "lastUpdated": "2026-12-27T23:25:13Z",
       "homeTeam": {
         "id": 354,
         "name": "Crystal Palace FC",
@@ -2852,10 +2852,10 @@
         "crest": "https://crests.football-data.org/57.png"
       },
       "score": {
-        "winner": "AWAY_TEAM",
+        "winner": "DRAW",
         "duration": "REGULAR",
         "fullTime": {
-          "home": 0,
+          "home": 1,
           "away": 1
         },
         "halfTime": {
@@ -2867,7 +2867,7 @@
           "away": 0
         },
         "fulltime": {
-          "home": 0,
+          "home": 1,
           "away": 1
         },
         "extratime": {
@@ -3303,9 +3303,9 @@
           "city": "London"
         },
         "status": {
-          "long": "In Play",
-          "short": "1H",
-          "elapsed": 101,
+          "long": "Match Finished",
+          "short": "FT",
+          "elapsed": null,
           "extra": null
         }
       },
@@ -3324,17 +3324,17 @@
           "id": 354,
           "name": "Crystal Palace FC",
           "logo": "https://crests.football-data.org/354.png",
-          "winner": false
+          "winner": null
         },
         "away": {
           "id": 57,
           "name": "Arsenal FC",
           "logo": "https://crests.football-data.org/57.png",
-          "winner": true
+          "winner": null
         }
       },
       "goals": {
-        "home": 0,
+        "home": 1,
         "away": 1
       }
     }
@@ -43690,5 +43690,5 @@
     }
   },
   "calendario_data": "2026-12-27",
-  "updated_at": "2026-12-27T20:41:07.495Z"
+  "updated_at": "2026-12-28T00:19:16.223Z"
 }
