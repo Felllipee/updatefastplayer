@@ -23,11 +23,11 @@
       },
       "id": 567399,
       "utcDate": "2026-12-28T18:00:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "matchday": 16,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-28T00:20:29Z",
+      "lastUpdated": "2026-12-29T00:20:29Z",
       "homeTeam": {
         "id": 5575,
         "name": "CS Marítimo",
@@ -43,23 +43,23 @@
         "crest": "https://crests.football-data.org/5613.png"
       },
       "score": {
-        "winner": null,
+        "winner": "AWAY_TEAM",
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 2
         },
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 0
         },
         "halftime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 0
         },
         "fulltime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 2
         },
         "extratime": {
           "home": null,
@@ -96,15 +96,15 @@
                 "tla": "FCP",
                 "crest": "https://crests.football-data.org/503.png"
               },
-              "playedGames": 15,
+              "playedGames": 16,
               "form": null,
-              "won": 14,
+              "won": 15,
               "draw": 1,
               "lost": 0,
-              "points": 43,
-              "goalsFor": 38,
-              "goalsAgainst": 12,
-              "goalDifference": 26
+              "points": 46,
+              "goalsFor": 41,
+              "goalsAgainst": 13,
+              "goalDifference": 28
             },
             {
               "position": 2,
@@ -172,15 +172,15 @@
                 "tla": "SCB",
                 "crest": "https://crests.football-data.org/5613.png"
               },
-              "playedGames": 15,
+              "playedGames": 16,
               "form": null,
-              "won": 7,
+              "won": 8,
               "draw": 3,
               "lost": 5,
-              "points": 24,
-              "goalsFor": 22,
+              "points": 27,
+              "goalsFor": 24,
               "goalsAgainst": 19,
-              "goalDifference": 3
+              "goalDifference": 5
             },
             {
               "position": 6,
@@ -191,14 +191,14 @@
                 "tla": "GIL",
                 "crest": "https://crests.football-data.org/5533.png"
               },
-              "playedGames": 15,
+              "playedGames": 16,
               "form": null,
               "won": 7,
-              "draw": 3,
+              "draw": 4,
               "lost": 5,
-              "points": 24,
-              "goalsFor": 15,
-              "goalsAgainst": 14,
+              "points": 25,
+              "goalsFor": 16,
+              "goalsAgainst": 15,
               "goalDifference": 1
             },
             {
@@ -210,14 +210,14 @@
                 "tla": "FCA",
                 "crest": "https://crests.football-data.org/712.png"
               },
-              "playedGames": 15,
+              "playedGames": 16,
               "form": null,
               "won": 6,
-              "draw": 5,
+              "draw": 6,
               "lost": 4,
-              "points": 23,
-              "goalsFor": 17,
-              "goalsAgainst": 13,
+              "points": 24,
+              "goalsFor": 18,
+              "goalsAgainst": 14,
               "goalDifference": 4
             },
             {
@@ -286,15 +286,15 @@
                 "tla": "CDN",
                 "crest": "https://crests.football-data.org/5529.png"
               },
-              "playedGames": 15,
+              "playedGames": 16,
               "form": null,
               "won": 5,
               "draw": 2,
-              "lost": 8,
+              "lost": 9,
               "points": 17,
-              "goalsFor": 15,
-              "goalsAgainst": 25,
-              "goalDifference": -10
+              "goalsFor": 16,
+              "goalsAgainst": 28,
+              "goalDifference": -12
             },
             {
               "position": 12,
@@ -400,15 +400,15 @@
                 "tla": "CSM",
                 "crest": "https://crests.football-data.org/5575.png"
               },
-              "playedGames": 14,
+              "playedGames": 15,
               "form": null,
               "won": 2,
               "draw": 3,
-              "lost": 9,
+              "lost": 10,
               "points": 9,
               "goalsFor": 14,
-              "goalsAgainst": 29,
-              "goalDifference": -15
+              "goalsAgainst": 31,
+              "goalDifference": -17
             },
             {
               "position": 18,
@@ -456,8 +456,8 @@
           "city": "Funchal"
         },
         "status": {
-          "long": "Not Started",
-          "short": "NS",
+          "long": "Match Finished",
+          "short": "FT",
           "elapsed": null,
           "extra": null
         }
@@ -477,18 +477,18 @@
           "id": 5575,
           "name": "CS Marítimo",
           "logo": "https://crests.football-data.org/5575.png",
-          "winner": null
+          "winner": false
         },
         "away": {
           "id": 5613,
           "name": "Sporting Clube de Braga",
           "logo": "https://crests.football-data.org/5613.png",
-          "winner": null
+          "winner": true
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 2
       }
     },
     {
@@ -514,11 +514,11 @@
       },
       "id": 567398,
       "utcDate": "2026-12-28T18:45:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "matchday": 16,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-28T00:20:29Z",
+      "lastUpdated": "2026-12-29T00:20:29Z",
       "homeTeam": {
         "id": 5533,
         "name": "Gil Vicente FC",
@@ -534,23 +534,23 @@
         "crest": "https://crests.football-data.org/712.png"
       },
       "score": {
-        "winner": null,
+        "winner": "DRAW",
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 1
         },
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 1
         },
         "halftime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 1
         },
         "fulltime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 1
         },
         "extratime": {
           "home": null,
@@ -587,15 +587,15 @@
                 "tla": "FCP",
                 "crest": "https://crests.football-data.org/503.png"
               },
-              "playedGames": 15,
+              "playedGames": 16,
               "form": null,
-              "won": 14,
+              "won": 15,
               "draw": 1,
               "lost": 0,
-              "points": 43,
-              "goalsFor": 38,
-              "goalsAgainst": 12,
-              "goalDifference": 26
+              "points": 46,
+              "goalsFor": 41,
+              "goalsAgainst": 13,
+              "goalDifference": 28
             },
             {
               "position": 2,
@@ -663,15 +663,15 @@
                 "tla": "SCB",
                 "crest": "https://crests.football-data.org/5613.png"
               },
-              "playedGames": 15,
+              "playedGames": 16,
               "form": null,
-              "won": 7,
+              "won": 8,
               "draw": 3,
               "lost": 5,
-              "points": 24,
-              "goalsFor": 22,
+              "points": 27,
+              "goalsFor": 24,
               "goalsAgainst": 19,
-              "goalDifference": 3
+              "goalDifference": 5
             },
             {
               "position": 6,
@@ -682,14 +682,14 @@
                 "tla": "GIL",
                 "crest": "https://crests.football-data.org/5533.png"
               },
-              "playedGames": 15,
+              "playedGames": 16,
               "form": null,
               "won": 7,
-              "draw": 3,
+              "draw": 4,
               "lost": 5,
-              "points": 24,
-              "goalsFor": 15,
-              "goalsAgainst": 14,
+              "points": 25,
+              "goalsFor": 16,
+              "goalsAgainst": 15,
               "goalDifference": 1
             },
             {
@@ -701,14 +701,14 @@
                 "tla": "FCA",
                 "crest": "https://crests.football-data.org/712.png"
               },
-              "playedGames": 15,
+              "playedGames": 16,
               "form": null,
               "won": 6,
-              "draw": 5,
+              "draw": 6,
               "lost": 4,
-              "points": 23,
-              "goalsFor": 17,
-              "goalsAgainst": 13,
+              "points": 24,
+              "goalsFor": 18,
+              "goalsAgainst": 14,
               "goalDifference": 4
             },
             {
@@ -777,15 +777,15 @@
                 "tla": "CDN",
                 "crest": "https://crests.football-data.org/5529.png"
               },
-              "playedGames": 15,
+              "playedGames": 16,
               "form": null,
               "won": 5,
               "draw": 2,
-              "lost": 8,
+              "lost": 9,
               "points": 17,
-              "goalsFor": 15,
-              "goalsAgainst": 25,
-              "goalDifference": -10
+              "goalsFor": 16,
+              "goalsAgainst": 28,
+              "goalDifference": -12
             },
             {
               "position": 12,
@@ -891,15 +891,15 @@
                 "tla": "CSM",
                 "crest": "https://crests.football-data.org/5575.png"
               },
-              "playedGames": 14,
+              "playedGames": 15,
               "form": null,
               "won": 2,
               "draw": 3,
-              "lost": 9,
+              "lost": 10,
               "points": 9,
               "goalsFor": 14,
-              "goalsAgainst": 29,
-              "goalDifference": -15
+              "goalsAgainst": 31,
+              "goalDifference": -17
             },
             {
               "position": 18,
@@ -947,8 +947,8 @@
           "city": "Barcelos"
         },
         "status": {
-          "long": "Not Started",
-          "short": "NS",
+          "long": "Match Finished",
+          "short": "FT",
           "elapsed": null,
           "extra": null
         }
@@ -978,8 +978,8 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 1
       }
     },
     {
@@ -1005,11 +1005,11 @@
       },
       "id": 567394,
       "utcDate": "2026-12-28T20:45:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "matchday": 16,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-28T00:20:29Z",
+      "lastUpdated": "2026-12-29T00:20:29Z",
       "homeTeam": {
         "id": 503,
         "name": "FC Porto",
@@ -1025,23 +1025,23 @@
         "crest": "https://crests.football-data.org/5529.png"
       },
       "score": {
-        "winner": null,
+        "winner": "HOME_TEAM",
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 3,
+          "away": 1
         },
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 2,
+          "away": 1
         },
         "halftime": {
-          "home": null,
-          "away": null
+          "home": 2,
+          "away": 1
         },
         "fulltime": {
-          "home": null,
-          "away": null
+          "home": 3,
+          "away": 1
         },
         "extratime": {
           "home": null,
@@ -1055,7 +1055,14 @@
       "odds": {
         "msg": "Activate Odds-Package in User-Panel to retrieve odds."
       },
-      "referees": [],
+      "referees": [
+        {
+          "id": 38806,
+          "name": "João Pinheiro",
+          "type": "REFEREE",
+          "nationality": "Portugal"
+        }
+      ],
       "app_standings": [
         {
           "stage": "REGULAR_SEASON",
@@ -1071,15 +1078,15 @@
                 "tla": "FCP",
                 "crest": "https://crests.football-data.org/503.png"
               },
-              "playedGames": 15,
+              "playedGames": 16,
               "form": null,
-              "won": 14,
+              "won": 15,
               "draw": 1,
               "lost": 0,
-              "points": 43,
-              "goalsFor": 38,
-              "goalsAgainst": 12,
-              "goalDifference": 26
+              "points": 46,
+              "goalsFor": 41,
+              "goalsAgainst": 13,
+              "goalDifference": 28
             },
             {
               "position": 2,
@@ -1147,15 +1154,15 @@
                 "tla": "SCB",
                 "crest": "https://crests.football-data.org/5613.png"
               },
-              "playedGames": 15,
+              "playedGames": 16,
               "form": null,
-              "won": 7,
+              "won": 8,
               "draw": 3,
               "lost": 5,
-              "points": 24,
-              "goalsFor": 22,
+              "points": 27,
+              "goalsFor": 24,
               "goalsAgainst": 19,
-              "goalDifference": 3
+              "goalDifference": 5
             },
             {
               "position": 6,
@@ -1166,14 +1173,14 @@
                 "tla": "GIL",
                 "crest": "https://crests.football-data.org/5533.png"
               },
-              "playedGames": 15,
+              "playedGames": 16,
               "form": null,
               "won": 7,
-              "draw": 3,
+              "draw": 4,
               "lost": 5,
-              "points": 24,
-              "goalsFor": 15,
-              "goalsAgainst": 14,
+              "points": 25,
+              "goalsFor": 16,
+              "goalsAgainst": 15,
               "goalDifference": 1
             },
             {
@@ -1185,14 +1192,14 @@
                 "tla": "FCA",
                 "crest": "https://crests.football-data.org/712.png"
               },
-              "playedGames": 15,
+              "playedGames": 16,
               "form": null,
               "won": 6,
-              "draw": 5,
+              "draw": 6,
               "lost": 4,
-              "points": 23,
-              "goalsFor": 17,
-              "goalsAgainst": 13,
+              "points": 24,
+              "goalsFor": 18,
+              "goalsAgainst": 14,
               "goalDifference": 4
             },
             {
@@ -1261,15 +1268,15 @@
                 "tla": "CDN",
                 "crest": "https://crests.football-data.org/5529.png"
               },
-              "playedGames": 15,
+              "playedGames": 16,
               "form": null,
               "won": 5,
               "draw": 2,
-              "lost": 8,
+              "lost": 9,
               "points": 17,
-              "goalsFor": 15,
-              "goalsAgainst": 25,
-              "goalDifference": -10
+              "goalsFor": 16,
+              "goalsAgainst": 28,
+              "goalDifference": -12
             },
             {
               "position": 12,
@@ -1375,15 +1382,15 @@
                 "tla": "CSM",
                 "crest": "https://crests.football-data.org/5575.png"
               },
-              "playedGames": 14,
+              "playedGames": 15,
               "form": null,
               "won": 2,
               "draw": 3,
-              "lost": 9,
+              "lost": 10,
               "points": 9,
               "goalsFor": 14,
-              "goalsAgainst": 29,
-              "goalDifference": -15
+              "goalsAgainst": 31,
+              "goalDifference": -17
             },
             {
               "position": 18,
@@ -1417,7 +1424,7 @@
       ],
       "fixture": {
         "id": 567394,
-        "referee": "",
+        "referee": "João Pinheiro",
         "timezone": "UTC",
         "date": "2026-12-28T20:45:00Z",
         "timestamp": 1798490700,
@@ -1431,8 +1438,8 @@
           "city": "Porto"
         },
         "status": {
-          "long": "Not Started",
-          "short": "NS",
+          "long": "Match Finished",
+          "short": "FT",
           "elapsed": null,
           "extra": null
         }
@@ -1452,18 +1459,18 @@
           "id": 503,
           "name": "FC Porto",
           "logo": "https://crests.football-data.org/503.png",
-          "winner": null
+          "winner": true
         },
         "away": {
           "id": 5529,
           "name": "CD Nacional",
           "logo": "https://crests.football-data.org/5529.png",
-          "winner": null
+          "winner": false
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 3,
+        "away": 1
       }
     }
   ],
@@ -46925,15 +46932,15 @@
                 "tla": "FCP",
                 "crest": "https://crests.football-data.org/503.png"
               },
-              "playedGames": 15,
+              "playedGames": 16,
               "form": null,
-              "won": 14,
+              "won": 15,
               "draw": 1,
               "lost": 0,
-              "points": 43,
-              "goalsFor": 38,
-              "goalsAgainst": 12,
-              "goalDifference": 26
+              "points": 46,
+              "goalsFor": 41,
+              "goalsAgainst": 13,
+              "goalDifference": 28
             },
             {
               "position": 2,
@@ -47001,15 +47008,15 @@
                 "tla": "SCB",
                 "crest": "https://crests.football-data.org/5613.png"
               },
-              "playedGames": 15,
+              "playedGames": 16,
               "form": null,
-              "won": 7,
+              "won": 8,
               "draw": 3,
               "lost": 5,
-              "points": 24,
-              "goalsFor": 22,
+              "points": 27,
+              "goalsFor": 24,
               "goalsAgainst": 19,
-              "goalDifference": 3
+              "goalDifference": 5
             },
             {
               "position": 6,
@@ -47020,14 +47027,14 @@
                 "tla": "GIL",
                 "crest": "https://crests.football-data.org/5533.png"
               },
-              "playedGames": 15,
+              "playedGames": 16,
               "form": null,
               "won": 7,
-              "draw": 3,
+              "draw": 4,
               "lost": 5,
-              "points": 24,
-              "goalsFor": 15,
-              "goalsAgainst": 14,
+              "points": 25,
+              "goalsFor": 16,
+              "goalsAgainst": 15,
               "goalDifference": 1
             },
             {
@@ -47039,14 +47046,14 @@
                 "tla": "FCA",
                 "crest": "https://crests.football-data.org/712.png"
               },
-              "playedGames": 15,
+              "playedGames": 16,
               "form": null,
               "won": 6,
-              "draw": 5,
+              "draw": 6,
               "lost": 4,
-              "points": 23,
-              "goalsFor": 17,
-              "goalsAgainst": 13,
+              "points": 24,
+              "goalsFor": 18,
+              "goalsAgainst": 14,
               "goalDifference": 4
             },
             {
@@ -47115,15 +47122,15 @@
                 "tla": "CDN",
                 "crest": "https://crests.football-data.org/5529.png"
               },
-              "playedGames": 15,
+              "playedGames": 16,
               "form": null,
               "won": 5,
               "draw": 2,
-              "lost": 8,
+              "lost": 9,
               "points": 17,
-              "goalsFor": 15,
-              "goalsAgainst": 25,
-              "goalDifference": -10
+              "goalsFor": 16,
+              "goalsAgainst": 28,
+              "goalDifference": -12
             },
             {
               "position": 12,
@@ -47229,15 +47236,15 @@
                 "tla": "CSM",
                 "crest": "https://crests.football-data.org/5575.png"
               },
-              "playedGames": 14,
+              "playedGames": 15,
               "form": null,
               "won": 2,
               "draw": 3,
-              "lost": 9,
+              "lost": 10,
               "points": 9,
               "goalsFor": 14,
-              "goalsAgainst": 29,
-              "goalDifference": -15
+              "goalsAgainst": 31,
+              "goalDifference": -17
             },
             {
               "position": 18,
@@ -47264,5 +47271,5 @@
     }
   },
   "calendario_data": "2026-12-28",
-  "updated_at": "2026-12-28T18:13:55.292Z"
+  "updated_at": "2026-12-29T01:54:14.244Z"
 }
