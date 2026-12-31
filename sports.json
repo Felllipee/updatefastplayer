@@ -23,11 +23,11 @@
       },
       "id": 401900844,
       "utcDate": "2026-12-31T13:10:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "matchday": 6,
       "stage": "LEAGUE_STAGE",
       "group": null,
-      "lastUpdated": "2026-12-31T06:18:16Z",
+      "lastUpdated": "2026-12-31T14:42:12Z",
       "homeTeam": {
         "id": 8363,
         "name": "Al Ettifaq",
@@ -46,8 +46,8 @@
         "winner": null,
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 2,
+          "away": 0
         },
         "halfTime": {
           "home": null,
@@ -58,8 +58,8 @@
           "away": null
         },
         "fulltime": {
-          "home": null,
-          "away": null
+          "home": 2,
+          "away": 0
         },
         "extratime": {
           "home": null,
@@ -111,9 +111,9 @@
           "city": "Dammam"
         },
         "status": {
-          "long": "Not Started",
-          "short": "NS",
-          "elapsed": null,
+          "long": "In Play",
+          "short": "1H",
+          "elapsed": 92,
           "extra": null
         }
       },
@@ -142,8 +142,8 @@
         }
       },
       "goals": {
-        "home": null,
-        "away": null
+        "home": 2,
+        "away": 0
       }
     },
     {
@@ -173,7 +173,7 @@
       "matchday": 6,
       "stage": "LEAGUE_STAGE",
       "group": null,
-      "lastUpdated": "2026-12-31T06:18:16Z",
+      "lastUpdated": "2026-12-31T14:42:12Z",
       "homeTeam": {
         "id": 22028,
         "name": "Al Kholood",
@@ -319,7 +319,7 @@
       "matchday": 6,
       "stage": "LEAGUE_STAGE",
       "group": null,
-      "lastUpdated": "2026-12-31T06:18:16Z",
+      "lastUpdated": "2026-12-31T14:42:12Z",
       "homeTeam": {
         "id": 2276,
         "name": "Al Ittihad",
@@ -43637,5 +43637,5 @@
     }
   },
   "calendario_data": "2026-12-31",
-  "updated_at": "2026-12-31T06:18:17.007Z"
+  "updated_at": "2026-12-31T14:42:12.489Z"
 }
