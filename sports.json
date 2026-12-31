@@ -27,7 +27,7 @@
       "matchday": 6,
       "stage": "LEAGUE_STAGE",
       "group": null,
-      "lastUpdated": "2026-12-31T03:59:33Z",
+      "lastUpdated": "2026-12-31T06:18:16Z",
       "homeTeam": {
         "id": 8363,
         "name": "Al Ettifaq",
@@ -173,7 +173,7 @@
       "matchday": 6,
       "stage": "LEAGUE_STAGE",
       "group": null,
-      "lastUpdated": "2026-12-31T03:59:33Z",
+      "lastUpdated": "2026-12-31T06:18:16Z",
       "homeTeam": {
         "id": 22028,
         "name": "Al Kholood",
@@ -319,7 +319,7 @@
       "matchday": 6,
       "stage": "LEAGUE_STAGE",
       "group": null,
-      "lastUpdated": "2026-12-31T03:59:33Z",
+      "lastUpdated": "2026-12-31T06:18:16Z",
       "homeTeam": {
         "id": 2276,
         "name": "Al Ittihad",
@@ -43637,5 +43637,5 @@
     }
   },
   "calendario_data": "2026-12-31",
-  "updated_at": "2026-12-31T04:01:47.541Z"
+  "updated_at": "2026-12-31T06:18:17.007Z"
 }
